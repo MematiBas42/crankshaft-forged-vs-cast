@@ -6,6 +6,8 @@ and a weighted decision with sensitivity analysis. 147 tests.
 
 ![Reference crankshaft model](figures/cover_render.png)
 
+**Animated walkthrough (Turkish, ~10 min):** https://mematibas42.github.io/crankshaft-forged-vs-cast/
+
 ## Result
 
 | | Forged steel | Cast ductile iron |
