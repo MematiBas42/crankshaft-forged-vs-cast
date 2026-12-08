@@ -1,0 +1,56 @@
+{
+ "key": "nakamura2026",
+ "source_file": "sources/txt/W_nakamura2026.txt",
+ "paper_type": "experimental + FE (industrial crankshaft line, Nissan/Daido)",
+ "tier": "peer-reviewed (MDPI Lubricants)",
+ "scope": {
+  "claim": "Friction in hot crankshaft forging dies; flash region vs product region; applied to a production crankshaft.",
+  "locator": "Abstract",
+  "quote": "Specifically, a Coulomb’s friction coefficient of 0.14 was assigned to the product shape region of the crankshaft die.",
+  "page": 1
+ },
+ "numbers": [
+  {
+   "what": "Flash region contact pressure, MPa",
+   "value": "0 300 200 500",
+   "section": 2,
+   "locator": "Table 3",
+   "quote": "| Crankshaft | Product shape region of the crankshaft die | 0–10 | 0–300 |\n| Flash | 15–25 | 200–500 |",
+   "page": 4
+  },
+  {
+   "what": "Die vs workpiece temperature, C",
+   "value": "200 1000",
+   "section": 2,
+   "locator": "Introduction",
+   "quote": "large temperature differentials between the die (200 °C) and the workpiece (1000 °C)",
+   "page": 2
+  },
+  {
+   "what": "Flash friction transition Coulomb 0.5 to shear 0.6",
+   "value": "0.5 0.6",
+   "section": 2,
+   "locator": "Conclusions",
+   "quote": "the friction coefficient in the high-sliding-distance area of the flash part of the die changed from Coulomb (0.5) to shear (0.6).",
+   "page": 20
+  },
+  {
+   "what": "Lubricant adhesion weight on production line, g/m2",
+   "value": "2 30",
+   "section": 2,
+   "locator": "Introduction",
+   "quote": "the lubricant adhesion weight was measured and found to range from 2 g/m2 to 30 g/m2",
+   "page": 2
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Constant Coulomb friction 0.14 predicts underfill in the counterweight; the high-friction model in the flash region gives full filling, matching the produced part.",
+   "quote": "Results of the analysis assuming a constant Coulomb’s friction coefficient (μ = 0.14), indicating underfill in the counterweight region.",
+   "page": 17
+  }
+ ],
+ "limitations": [
+  "Press capacity of the production line not reported; 20-40 % flash loss is quoted from their ref [2] (secondary, not used)."
+ ]
+}

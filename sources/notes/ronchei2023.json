@@ -1,0 +1,179 @@
+{
+ "key": "ronchei2023",
+ "source_file": "sources/txt/W_ronchei2023.txt",
+ "paper_type": "modelling",
+ "tier": "primary",
+ "scope": {
+  "claim": "Modelling study that re-analyses literature rotating-bending/torsion/biaxial infinite-life data (Endo & Yanase) of three ductile cast irons with micro-shrinkage porosity (EN-GJS-400-18, 600-3, 700-2) using the sqrt(area) model plus the Carpinteri critical-plane criterion; includes a prediction for a crankshaft-sized volume.",
+  "quote": "the fatigue behaviour of three ductile cast irons (DCIs) containing solidification defects (i.e., micro-shrinkage porosity) is simulated through the above a procedure",
+  "page": 1,
+  "locator": "Abstract"
+ },
+ "limitations": [
+  {
+   "claim": "No new tests and none of the three grades is a crankshaft grade (EN-GJS-800-2 is typical); specimens are 10 mm polished bars, so surface condition and casting skin of real crankshafts are not represented.",
+   "quote": "The small cylindrical smooth specimens, made by turning and milling from DCI large sections, were characterised by a diameter of the gauge section equal to 10 mm.",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  },
+  {
+   "claim": "Defect sizes come from a single rotating-bending specimen per grade (50 SEM fields of 0.5 mm2); the return period is tuned until mean error is zero, so the agreement is calibrated rather than independently validated; SEM could not resolve defects below 25 micrometres.",
+   "quote": "one specimen of each analysed DCI was employed for the analysis of the defects.",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  },
+  {
+   "claim": "Source-table anomalies: Table 1 lists P 0.23 wt% for EN-GJS-600-3 and S 0.11 wt% for EN-GJS-700-2, and Table 2 gives identical HV 318 for 600-3 and 700-2; these look like transcription errors from the original work (normal DCI has P <= ~0.05, S <= ~0.02). Torsional defect data were not available, so area-s-max was assumed equal to area-n-max.",
+   "quote": "Regarding torsional fatigue tests, measurements of the area of the largest micro-shrinkage porosity are not available in Refs [6,41].",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  },
+  {
+   "claim": "The 'typical crankshaft volume' of 7.90e9 mm3 (7.9 litres of metal) corresponds to a large engine crank, not a passenger-car crank; the size-effect numbers are an upper-bound illustration for automotive parts.",
+   "quote": "Moreover, also the typical volume of a crankshaft (that is,",
+   "page": 1,
+   "locator": "4. Defect Content Analysis and Return Period Optimisation"
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Solidification defects (micro-shrinkage porosity, inclusions) are preferential fatigue crack initiation sites and cause shorter life and more scatter in fatigue strength.",
+   "section": 9,
+   "quote": "the solidification defects represent the preferential fatigue crack initiation sites and, consequently, metals containing such defects experience not only shorter fatigue life but also a larger",
+   "page": 1,
+   "locator": "1. Introduction"
+  },
+  {
+   "claim": "In the examined ductile irons the largest micro-shrinkage porosity was usually where the fatigue crack nucleated.",
+   "section": 4,
+   "quote": "It was observed that the largest micro-shrinkage porosity was usually the preferential site for fatigue crack nucleation.",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  },
+  {
+   "claim": "Defects range from a few micrometres to a few millimetres, can be at surface or in the bulk, and cannot be entirely removed by casting process optimisation.",
+   "section": 4,
+   "quote": "even if such defects cannot be completely removed.",
+   "page": 1,
+   "locator": "1. Introduction"
+  },
+  {
+   "claim": "Fatigue limit of defective metals scales with Vickers hardness and defect size (sqrt-area model); the size of the biggest defect controls fatigue strength.",
+   "section": 4,
+   "quote": "the size of the biggest defect is the controlling parameter of material fatigue strength",
+   "page": 1,
+   "locator": "1. Introduction"
+  },
+  {
+   "claim": "Scaling the inspected volume to a crankshaft-size volume (larger volume means a larger expected maximum defect) lowers the predicted fatigue limit well below the specimen value for all three grades.",
+   "section": 6,
+   "quote": "the probability of finding larger defects increases within the volume.",
+   "page": 1,
+   "locator": "4. Defect Content Analysis and Return Period Optimisation"
+  },
+  {
+   "claim": "Using the defect-based fatigue limit gives more conservative predictions than using the measured fully reversed limit (77.78% vs 22.22% conservative for EN-GJS-400-18).",
+   "section": 6,
+   "quote": "77.78 % and 22.22 % of the results are conservative when σ w and σ a f , − 1 are, respectively, used in the fatigue endurance condition.",
+   "page": 1,
+   "locator": "5. Discussion of the Results"
+  },
+  {
+   "claim": "Ignoring defects gives non-conservative fatigue design; conclusion that defect effects must be included.",
+   "section": 9,
+   "quote": "it is crucial to take into account the influence of solidification defects on the fatigue strength assessment in order to avoid too non-conservative estimations",
+   "page": 1,
+   "locator": "6. Conclusions"
+  }
+ ],
+ "numbers": [
+  {
+   "what": "EN-GJS-400-18 DCI: UTS (MPa), elongation (%), HV, fully reversed fatigue limit (MPa, 1e7 cycles, rotating bending)",
+   "value": "418.0 MPa; 25.0 %; 186 HV; 205.0 MPa",
+   "section": 5,
+   "quote": "| EN-GJS-400-18 DCI | 418.0 | 25.0 | 186 | 205.0 |",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  },
+  {
+   "what": "EN-GJS-600-3 DCI: UTS (MPa), elongation (%), HV, fatigue limit (MPa)",
+   "value": "641.0 MPa; 14.1 %; 318 HV; 265.0 MPa",
+   "section": 5,
+   "quote": "| EN-GJS-600-3 DCI | 641.0 | 14.1 | 318 | 265.0 |",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  },
+  {
+   "what": "EN-GJS-700-2 DCI: UTS (MPa), elongation (%), HV, fatigue limit (MPa)",
+   "value": "734.0 MPa; 8.0 %; 318 HV; 280.0 MPa",
+   "section": 5,
+   "quote": "| EN-GJS-700-2 DCI | 734.0 | 8.0 | 318 | 280.0 |",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  },
+  {
+   "what": "Microstructure of the three DCIs: nodule fraction and matrix (%)",
+   "value": "14%; 46% ferrite; 40% pearlite",
+   "section": 4,
+   "quote": "a ferritic/pearlitic DCI with a typical bulls-eye structure of 14% graphite nodules in a matrix of 46% ferrite and 40% dark pearlite",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  },
+  {
+   "what": "Optimised expected maximum defect sqrt(area) (µm): 400-18, 600-3, 700-2",
+   "value": "145.15 µm; 230.62 µm; 220.61 µm",
+   "section": 4,
+   "quote": "145.15 µm for EN-GJS-400-18 DCI, 230.62 µm for EN-GJS-600-3 DCI and 220.61 µm for EN-GJS-700-2 DCI",
+   "page": 1,
+   "locator": "4. Defect Content Analysis and Return Period Optimisation"
+  },
+  {
+   "what": "Defect-adjusted fatigue limit at crankshaft-size volume (7.90e9 mm3), EN-GJS-400-18 (MPa, normal; shear)",
+   "value": "149.36 MPa; 126.05 MPa",
+   "section": 6,
+   "quote": "T n , c r a n k | 3.09·1011 | 7.90·109 | 149.36 | 126.05 |",
+   "page": 1,
+   "locator": "4. Defect Content Analysis and Return Period Optimisation"
+  },
+  {
+   "what": "Defect-adjusted fatigue limit at crankshaft-size volume, EN-GJS-600-3 (MPa, normal; shear)",
+   "value": "226.82 MPa; 191.43 MPa",
+   "section": 6,
+   "quote": "T n , c r a n k | 3.63·1011 | 7.90·109 | 226.82 | 191.43 |",
+   "page": 1,
+   "locator": "4. Defect Content Analysis and Return Period Optimisation"
+  },
+  {
+   "what": "Defect-adjusted fatigue limit at crankshaft-size volume, EN-GJS-700-2 (MPa, normal; shear)",
+   "value": "203.13 MPa; 171.44 MPa",
+   "section": 6,
+   "quote": "T n , c r a n k | 3.65·1011 | 7.90·109 | 203.13 | 171.44 |",
+   "page": 1,
+   "locator": "4. Defect Content Analysis and Return Period Optimisation"
+  },
+  {
+   "what": "Defect-adjusted fatigue limit at optimised return period, EN-GJS-400-18 (MPa)",
+   "value": "188.21 MPa",
+   "section": 6,
+   "quote": "T o p t | 2.64·102 | 6.75 | 188.21 | 158.84 |",
+   "page": 1,
+   "locator": "4. Defect Content Analysis and Return Period Optimisation"
+  },
+  {
+   "what": "Share of conservative predictions with defect-based fatigue limit vs measured limit, EN-GJS-700-2",
+   "value": "75.00%; 12.50%",
+   "section": 6,
+   "quote": "provides 75.00 % of conservative results, whereas only 12.50 % is obtained by employing σ a f , − 1 .",
+   "page": 1,
+   "locator": "5. Discussion of the Results"
+  },
+  {
+   "what": "Test loading ratio R of all fatigue tests",
+   "value": "R = -1",
+   "section": 6,
+   "quote": "were characterised by a loading ratio, R , equal to − 1 .",
+   "page": 1,
+   "locator": "3. Experimental Fatigue Data Examined"
+  }
+ ]
+}

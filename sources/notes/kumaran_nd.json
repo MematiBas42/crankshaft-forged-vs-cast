@@ -1,0 +1,132 @@
+{
+ "key": "kumaran_nd",
+ "source_file": "sources/txt/D_ngaile2006.txt",
+ "paper_type": "report",
+ "tier": "primary",
+ "scope": {
+  "claim": "FIERF final report (Kumaran & Ngaile, NC State, dated 6 Jan 2026 in the file): FE (DEFORM) preform design by geometrical-resemblance backtracking to reduce flash; cases AISI 1016 cross-joint, AISI 1035 three-lobe drive hub, scaled AL6061 lab tests, one Cornell Forge trial. Not a crankshaft; relevance is flash/material utilization and tooling loads.",
+  "quote": "The overall objective of this study is to develop preform design schemes for reducing flash in die forging.",
+  "page": 6
+ },
+ "limitations": [
+  {
+   "claim": "Material savings come from FE simulation of small parts (cross-joint, drive hub), no crankshaft; physical validation only in AL6061 at 400 C on a 150 ton press; the only industrial trial failed to keep the preform flash-free.",
+   "quote": "Despite these adjustments, some flash formation persisted in the preform stage, as shown in Figure 5.14.",
+   "page": 49
+  },
+  {
+   "claim": "Report errors: Table 1 caption says 'Three-Lobe Drive Hub' but lists the AISI 1016 cross-joint conditions; text says 'Section 2.1/2.2.1' where Chapter 3 is meant; preform billet saving is stated as 13.5% from simulation only; file name says 2006 but the report is dated 2026.",
+   "quote": "Table 1: FE Simulation Conditions for Three-Lobe Drive Hub Forging",
+   "page": 26
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Authors state that material cost is a significant share of forging cost, which motivates flashless/near-net forging.",
+   "quote": "Material cost constitutes a significant fraction of the total production cost in forging operations.",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "claim": "In flashless forging billet volume equals part volume, giving better material utilization and removal of trimming; but it demands tight billet-volume control and good preform design.",
+   "quote": "In flashless forging, the billet volume closely matches the final part volume, resulting in improved material utilization and reduced post-processing requirements.",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "claim": "Cross-joint (AISI 1016, 50 mm x 60 mm billet at 1000 C, dies 250 C): the intermediate preform stage reduces billet volume by about 13.5%; peak loads 480 ton (preform) and 1000 ton (final), noted as probably overestimated by an end-of-stroke jump.",
+   "quote": "by using the intermediate preform stage, the volume of the billet is reduced by approximately 13.5%",
+   "section": 8,
+   "page": 28
+  },
+  {
+   "claim": "AL6061 cross-joint test: a 110% billet volume gave full fill with about 10% of material lost as flash; at 105% a preform stage was needed, saving at least 5% billet material.",
+   "quote": "the cross-joint example demonstrates that by introducing a preform stage, at least 5% of billet material can be conserved.",
+   "section": 8,
+   "page": 37
+  },
+  {
+   "claim": "Three-lobe hub (AISI 1035, 1200 C billet, 150 C dies): preform load 130 ton, final 545 ton; flash greatly reduced but not eliminated.",
+   "quote": "the maximum forging load for preforming was 130 tons, and for the final stage, the force rose to 545 tons.",
+   "section": 2,
+   "page": 33
+  },
+  {
+   "claim": "Tooling stress: forging steel billets raised die stresses to about 1880 MPa vs 1270 MPa for aluminium, approaching or exceeding tool yield; H13 dies at 56 HRC were used. Relevant to die life.",
+   "quote": "forging steel billets induces significantly higher stresses in the die components, with maximum stress levels on the order of 1880 MPa, whereas the maximum stress observed when forging aluminum",
+   "section": 2,
+   "page": 41
+  },
+  {
+   "claim": "Industrial practice noted: preforming and final forging occur in sequence without reheating, with billet transfer cooling modelled (15 s transfer in lab). Industrial trial used a 1,300-ton press and a 3.9 in x 1.875 in billet.",
+   "quote": "Cornell Forge supported this effort by allocating production time on their 1,300-ton forging press.",
+   "section": 2,
+   "page": 46
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Billet volume reduction from intermediate preform, cross-joint AISI 1016 (FE)",
+   "value": "13.5%",
+   "quote": "by using the intermediate preform stage, the volume of the billet is reduced by approximately 13.5%",
+   "section": 8,
+   "page": 28
+  },
+  {
+   "what": "Flash loss at 110% billet volume, AL6061 cross-joint (FE)",
+   "value": "10%",
+   "quote": "the cross-joint was fully formed but with approximately 10% material lost as flash",
+   "section": 8,
+   "page": 36
+  },
+  {
+   "what": "Minimum billet saving with preform, AL6061 cross-joint (105% vs 110% volume)",
+   "value": "5%",
+   "quote": "by introducing a preform stage, at least 5% of billet material can be conserved.",
+   "section": 8,
+   "page": 37
+  },
+  {
+   "what": "Cross-joint steel AISI 1016 FE peak loads, tons: preform and final",
+   "value": "480 tons; 1000 tons",
+   "quote": "The maximum load obtained for preforming was 480 tons, whereas the maximum load for the final stage was 1000 tons.",
+   "section": 2,
+   "page": 28
+  },
+  {
+   "what": "Three-lobe hub AISI 1035 FE peak loads, tons: preform and final",
+   "value": "130 tons; 545 tons",
+   "quote": "the maximum forging load for preforming was 130 tons, and for the final stage, the force rose to 545 tons.",
+   "section": 2,
+   "page": 33
+  },
+  {
+   "what": "Maximum die stress, steel vs aluminium billet, MPa",
+   "value": "1880 MPa; 1270 MPa",
+   "quote": "maximum stress levels on the order of 1880 MPa, whereas the maximum stress observed when forging aluminum billets was approximately 1270 MPa.",
+   "section": 2,
+   "page": 41
+  },
+  {
+   "what": "Hot forging FE conditions AISI 1016 cross-joint: billet and die temperature, C",
+   "value": "1000°C; 250°C",
+   "quote": "Forging was performed at a billet temperature of 1000°C and die temperature of 250°C",
+   "section": 2,
+   "page": 25
+  },
+  {
+   "what": "Hot forging FE conditions AISI 1035 three-lobe hub: billet and die temperature, C",
+   "value": "1200°C; 150°C",
+   "quote": "Forging simulations were performed at 1200°C for the billet, 150°C for the dies",
+   "section": 2,
+   "page": 30
+  },
+  {
+   "what": "Die material and hardness for lab tooling",
+   "value": "H13; 56 HRC",
+   "quote": "designed and fabricated from H13 tool steel and heat treated to a hardness of 56 HRC",
+   "section": 2,
+   "page": 37
+  }
+ ]
+}

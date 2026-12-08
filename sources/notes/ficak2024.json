@@ -1,0 +1,116 @@
+{
+ "key": "ficak2024",
+ "source_file": "sources/txt/D_materials2024.txt",
+ "paper_type": "review",
+ "tier": "primary",
+ "scope": {
+  "claim": "Review of wear mechanisms and durability methods for hot closed-die forging tools: hot-work tool steels (H11/H13, 1.2344 etc., Unimax), heat treatment, surface engineering, lubrication/cooling, regeneration (reprofiling, laser), Archard-based wear prediction. Contains no crankshaft-specific or energy data; die-life and cost shares are literature statements.",
+  "quote": "The article presents the classification of the wear mechanisms of forging tools.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Narrative review with no new data; die-life numbers are generic literature statements without part, tool material or production volume, so they must not be treated as crankshaft die life.",
+   "quote": "No new data were created or analyzed in this study.",
+   "page": 30
+  },
+  {
+   "claim": "Authors note that no generic criteria exist: tool-life methods must be assessed process by process, so transfer to crankshaft dies is indicative only.",
+   "quote": "it is important to treat and analyze each process individually because many technological parameters and tribological conditions are closely related to the process",
+   "page": 4
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Forging tools are a significant component of manufacturing cost; tool cost and maintenance/replacement drive process economics.",
+   "quote": "Forging tools are a significant component of the total cost of the manufacturing process.",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "claim": "Forging tool life is defined as number of parts produced with a tool; reduced die life can raise production cost by up to 40% (attributed to refs [7-10]).",
+   "quote": "Forging tool life is understood as the number of parts produced with a given tool. With reduced die life, production costs can increase by up to 40%.",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "claim": "About 70% of forging tools are withdrawn due to plastic deformation or abrasive wear (refs [7-10]); abrasive wear is the prevailing mechanism and scale left in the die intensifies it.",
+   "quote": "it is estimated that 70% of tools are withdrawn due to plastic deformation or abrasive wear",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Improper heat treatment of the tool causes about 38% of early tool failures (ref [27]).",
+   "quote": "most early tool failures can be attributed to improper heat treatment, accounting for approximately 38% of cases",
+   "section": 2,
+   "page": 8
+  },
+  {
+   "claim": "Hot-work tool steels (e.g. DIN 1.2343/1.2344) are tempered two or three times at about 500 C using secondary hardness; correct steel grade has the greatest influence on tool life.",
+   "quote": "The correctly selected steel grade was shown to have the most significant influence on tool life",
+   "section": 2,
+   "page": 5
+  },
+  {
+   "claim": "Reprofiling (lowering the whole die cavity by the damaged layer) is the most common reconditioning method; laser remanufacturing gives smaller HAZ but porosity reduces fatigue resistance.",
+   "quote": "The most common method of forging tool reconditioning is reprofiling.",
+   "section": 2,
+   "page": 18
+  },
+  {
+   "claim": "Lubricant: Coulomb friction coefficient 0.12-0.15 on a mechanical press (ring compression); water-based graphite 0.35 vs oil-based 0.3 in another study. Automatic vs manual spraying changes wear distribution.",
+   "quote": "in the case of a mechanical press, the Coulomb’s friction coefficient ranged from 0.12 to 0.15.",
+   "section": 2,
+   "page": 15
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Increase in production cost if die life is reduced (upper bound, %)",
+   "value": "up to 40%",
+   "secondary_of": "refs [7-10] cited by authors",
+   "quote": "With reduced die life, production costs can increase by up to 40%.",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Share of forging tools withdrawn because of plastic deformation or abrasive wear",
+   "value": "70%",
+   "secondary_of": "refs [7-10] (Gronostajski, Hawryluk et al.)",
+   "quote": "it is estimated that 70% of tools are withdrawn due to plastic deformation or abrasive wear",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Share of early tool failures attributed to improper heat treatment",
+   "value": "38%",
+   "secondary_of": "ref [27]",
+   "quote": "most early tool failures can be attributed to improper heat treatment, accounting for approximately 38% of cases",
+   "section": 2,
+   "page": 8
+  },
+  {
+   "what": "Friction coefficient range, mechanical press ring test, various lubricants (Coulomb)",
+   "value": "0.12 to 0.15",
+   "secondary_of": "Asai and Kitamura (ref [50]/[68])",
+   "quote": "in the case of a mechanical press, the Coulomb’s friction coefficient ranged from 0.12 to 0.15.",
+   "section": 2,
+   "page": 15
+  },
+  {
+   "what": "Tempering temperature for hot-work tool steels, C (two or three tempers)",
+   "value": "500 °C",
+   "quote": "they are tempered two or three times at the temperature of approximately 500 °C, thereby capitalizing on the secondary hardness effect.",
+   "section": 2,
+   "page": 5
+  },
+  {
+   "what": "Reduction of wear rate by double tempering 500 C + cryogenic + tempering 200 C",
+   "value": "59%",
+   "secondary_of": "ref [38]",
+   "quote": "The wear rate decreased by 59% for the HTT500CT200 process",
+   "section": 2,
+   "page": 10
+  }
+ ]
+}

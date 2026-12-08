@@ -1,0 +1,164 @@
+{
+ "key": "skubisz2016",
+ "source_file": "sources/txt/C_skubisz2016.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Experimental physical simulation: two laboratory 100-kg vacuum-induction heats of medium-carbon Ti/V/Nb microalloyed HSLA steel (A: 0.30C-1.50Mn, no Mo; B: 0.28C-1.24Mn, 0.2Mo), dilatometric CCT, hammer-type hot compression/forging at 1100, 1000 and 900 C after 1190 C soak, then direct mist cooling in a QuenchTube line; target part is a miners' linking hook, not a crankshaft.",
+  "quote": "The article presents hot deformation and controlled direct cooling of hardened medium-carbon HSLA steel with micro-additions of alloying elements Ti and/or V.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Target is a mining link hook with martensite/bainite structures and 1000-1700 MPa strengths; chemistry, cooling intensity and structures differ from ferrite-pearlite crankshaft steels (e.g. 38MnVS6), so absolute values do not transfer to crankshafts.",
+   "quote": "The microstructure obtained using accelerated cooling with mist is composed of martensite and bainite, depending on forging temperature portions of fine and narrow-spaced pearlite",
+   "page": 4
+  },
+  {
+   "claim": "Laboratory flat-bar specimens: grain flow was perpendicular to the tensile axis, which understates ductility versus a real forged part.",
+   "quote": "On the contrary, the grain-flow orientation in the gauge area of the tensile specimens was perpendicular to the tension direction.",
+   "page": 6
+  },
+  {
+   "claim": "TECHNICAL INCONSISTENCIES: (1) Table 1 gives Ac1 = 809 C > Ac3 = 785 C for steel A (impossible, Ac1 must not exceed Ac3). (2) The text says alloy B contained no Mo and the 1000 C test was on alloy A only, but Table 1 has Mo 0 in A and 0.2 in B and Table 3 lists the 1000 C trial under steel B (labels appear swapped). (3) Text gives elongation 5% (A) and 8% (B), Table 3 gives A10 3.2-5.8% (A) and 7.5-11.0% (B). (4) Tensile UTS up to 1688 MPa with 3.2% elongation is not a usable crankshaft condition.",
+   "quote": "As alloy B did not contain Mo, this test was conducted for alloy A only.",
+   "page": 4
+  },
+  {
+   "claim": "None of the as-forged conditions meets the authors' own target (YS 800 MPa, UTS 1050 MPa, A >= 15%, KCV 60 J/cm2): best elongation is 11% and no impact values are reported; single-test values without scatter.",
+   "quote": "On the other hand, a low plasticity, reaching at most 11 % of A10 elongation to fracture was obtained.",
+   "page": 6
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Direct cooling after forging (thermomechanical processing) replaces Q&T at lower cost, but strength is often lower and fatigue strength of TMP microalloyed grades is second to Q&T.",
+   "quote": "croalloyed grades, such as the fatigue strength, are second to those treated with Q&T.",
+   "section": 6,
+   "page": 1
+  },
+  {
+   "claim": "Forging machine kinematics matters: hammer forging produces more deformation heat and temperature gradients than slower presses.",
+   "quote": "hammer forging produces an increased amount of generated heat and temperature gradients, which influence the flow stress and metal dis-",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "claim": "Soak at 1190 C to dissolve carbides/carbonitrides, then forge at 1100, 1000 or 900 C so that they can re-precipitate during direct cooling.",
+   "quote": "a soaking temperature of 1190 °C was established and forging temperatures ranging between (1100, 1000 and 900) °C were assumed",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Lower forging temperature gives finer grains and lower forge-end temperature (about 1210 C down to 1034 C).",
+   "quote": "Decreasing the forging temperature from 1180 °C to 1000 °C resulted in lowering the forge-end point from about 1210 °C to 1034 °C, producing a fine-grained structure",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "claim": "Forging at 900 C leaves a non-recrystallised, defect-rich structure (shear bands, fine sub-cells) giving extra strengthening.",
+   "quote": "by forging at 900 °C, we obtained nonrecrystallized microstructures with a high density of crystallographic defects, such as shearing bands and sub-cells with very fine grains at the grain boundaries",
+   "section": 4,
+   "page": 5
+  },
+  {
+   "claim": "Forging temperature strongly affects strength; steel A (no Mo) reaches 1688 MPa UTS after 1100 C forging and 1486 MPa after 900 C; steel B (0.2% Mo) is more ductile.",
+   "quote": "Steel A exhibits a higher strength, with UTSs of 1688 MPa after the forging at 1100 °C and 1486 MPa for 900 °C (Table 3).",
+   "section": 5,
+   "page": 5
+  },
+  {
+   "claim": "In the real forged hook the metal flow produces a longitudinal grain flow that improves ductility, which the flat laboratory specimens lack; auto-tempering in massive parts also helps ductility.",
+   "quote": "In the considered part, the situation was different – the metal flow pattern produced an evident longitudinal grain flow, allowing the ductility enhancement.",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "claim": "About 20 C/s is enough to avoid diffusion-controlled transformation of recrystallised austenite; a martensite-bainite structure forms with mist cooling.",
+   "quote": "The cooling rate of 20 °C/s is sufficient to omit the high-temperature onset of a diffusion-driven transformation into recrystallized austenite.",
+   "section": 2,
+   "page": 4
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Compositions (mass%) steel A (first value) and steel B (second) with Ac1, Ac3 (deg C) as printed; Table 1 columns: C, Mn, Cr, Si, Mo, Ti, V, Nb, N, Ac1, Ac3",
+   "value": "A: 0.30, 1.50, 0.42, 0.26, 0, 0.011, 0.09, 0.039, 0.011, 809, 785; B: 0.28, 1.24, 0.42, 0.27, 0.2, 0.019, 0.067, 0.047, 0.010, 728, 727",
+   "quote": "Steel A B %C 0.30 0.28 % Mn 1.50 1.24 % Cr 0.42 0.42 % Si 0.26 0.27 % Mo 0 0.2 % Ti 0.011 0.019 %V 0.09 0.067 % Nb 0.039 0.047 %N 0.011 0.010 Ac1,°C 809 728 Ac3,°C 785 727",
+   "section": 3,
+   "page": 3
+  },
+  {
+   "what": "Hydraulic press force (MN) and ram velocity (mm/s) used for forging trials",
+   "value": "5 MN, 50 mm/s",
+   "quote": "forging on a hydraulic press of 5 MN with a ram velocity of 50 mm/s",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Soak temperature before forging, deg C",
+   "value": "1190",
+   "quote": "a soaking temperature of 1190 °C was established",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Dilatometric cooling rates examined, deg C/s",
+   "value": "0.17, 0.42, 1, 2, 4, 10, 20, 40, 50, 100",
+   "quote": "different cooling rates of 0.17 °C/s, 0.42 °C/s, 1 °C/s, 2 °C/s, 4 °C/s, 10 °C/s, 20 °C/s, 40 °C/s, 50 °C/s and 100 °C/s",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Yield strength YS (MPa) by steel/forging temperature (Table 3 order: A 1100 C, A 900 C, B 1100 C, B 1000 C, B 900 C)",
+   "value": "1100 °C 1104; 900 °C 915; 1100 °C 706; 1000 °C 1043; 900 °C 757",
+   "quote": "Forging YS, temperature, °C MPa 1100 °C 1104 Steel A 900 °C 915 1100 °C 706 Steel B 1000 °C 1043 900 °C 757",
+   "section": 5,
+   "page": 5
+  },
+  {
+   "what": "UTS (MPa), same row order: A 1100, A 900, B 1100, B 1000, B 900",
+   "value": "1688, 1486, 1208, 1514, 1012",
+   "quote": "UTS, MPa 1688 1486 1208 1514 1012 Elongation at Area fracture, A10 reduction,",
+   "section": 5,
+   "page": 5
+  },
+  {
+   "what": "Elongation A10 / area reduction (%), same row order: A 1100, A 900, B 1100, B 1000, B 900",
+   "value": "3.2/6; 5.8/20; 9.4/44; 7.5/38; 11.0/59",
+   "quote": "fracture, A10 reduction, % % 3.2 6 5.8 20 9.4 44 7.5 38 11.0 59",
+   "section": 5,
+   "page": 5
+  },
+  {
+   "what": "Effective strain and temperature at two locations T1/T2 in the forged hook, operations 4 and 5 (deg C): strain at T1, strain at T2, T1, T2",
+   "value": "op4 0.84, 2.75, 1105, 1144; op5 0.88, 2.81, 1090, 1140",
+   "quote": "4 0.84 2.75 1105 1144 5 0.88 2.81 1090 1140",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Temperature range through which cooling must be rapid to give 50% martensite after trimming and air transfer, deg C; martensite fraction, %",
+   "value": "800–500; 50 %",
+   "quote": "800–500 °C suffices to produce a 50 % martensite transformation after the post-forging operations like trimming the flash and transfer on air.",
+   "section": 4,
+   "page": 5
+  },
+  {
+   "what": "Strength contribution of grain refinement, MPa (literature value cited by authors)",
+   "value": "up to 250 MPa",
+   "quote": "from the grain refinement, which contributes up to 250 MPa.",
+   "section": 5,
+   "secondary_of": "Gladman 1999",
+   "page": 6
+  },
+  {
+   "what": "Strength contribution of Nb carbides, MPa (literature values cited)",
+   "value": "90 MPa",
+   "quote": "Their contribution to the total strength enhancement reaches 90 MPa",
+   "section": 5,
+   "secondary_of": "Kostryzhev 2014; Misra 2005",
+   "page": 6
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "key": "futas2024",
+ "source_file": "sources/txt/W_futas2024.txt",
+ "paper_type": "modelling",
+ "tier": "primary",
+ "scope": {
+  "claim": "Casting and solidification simulation (NovaFlow & Solid CV 4.6) of a 30 kg, 500 mm diameter EN-GJS-400-15 ductile iron brake-disc casting poured by gravity into bentonite-bonded sand; shrinkage/micro-shrinkage in the ribs under three feeders; redesign to six feeders, followed by test castings (X-ray, sectioning, metallography). Not a crankshaft.",
+  "quote": "The casting is made of ductile iron EN-GJS-400-15 (spheroidal graphite iron—SG iron). Its chemical composition is: C 3.60%; Si 2.50%; Mn 0.10%; S 0.01%; P 0.02%; Mg 0.04%; Cu 0.15%.",
+  "page": 1,
+  "locator": "2. Materials and Methods"
+ },
+ "limitations": [
+  {
+   "claim": "Brake disc, not a crankshaft; one part, one foundry; the confirmation of the six-feeder design is only stated (sectioned castings and X-ray results are not shown, 'no permission to publish') and no mechanical or fatigue data are reported.",
+   "quote": "The castings were subjected to X-ray testing before they were cut. We do not have permission to publish these images, so they are not included in this article.",
+   "page": 1,
+   "locator": "4. Simulation Results of the New Assembly"
+  },
+  {
+   "claim": "Technical inconsistencies in the gating calculation: the sprue/CA diameter 2.89 cm gives only 6.6 cm2, not the stated CA = 9.36 cm2 (9.36 cm2 corresponds to about 3.45 cm); the ratio 1:1.2:1.4 is given twice with the last term later called 1.6; sprue is stated to be 1.2 x 1.2 x CA while the ratio says 1.4. Flow rate 11 kg/s over the stated 18 s pouring time gives about 198 kg, far above a 30 kg casting (unless gating and feeders are included, which the paper does not say). Feeders of D 410 mm and D 289 mm with a total volume of 2.2 dm3 are physically inconsistent (units/dimensions probably wrong), so feeder sizes cannot be used.",
+   "quote": "CA—9.36 cm2 -> diameter of sprue 2.89 cm",
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "claim": "Simulation temperature data from the software database are partly implausible (heat conduction of 200 W/m/K in addition to thermal conductivity of 36.2 W/K m; a 23 C mold start temperature), and no validation of simulated shrinkage probability against measured porosity sizes is given. The text says 'shrinkage cracks' for shrinkage cavities.",
+   "quote": "Heat conduction at 1176 °C | 200 W/m/°C",
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Original three-feeder layout produced shrinkage and micro-shrinkage in the ribs under the feeders on every casting; X-ray inspection and sectioning found shrinkage in the upper rod/rib part.",
+   "quote": "X-ray inspection showed shrinkages in this part of the casting. The castings were cut in this part, see Figure 1.",
+   "section": 4,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "claim": "Simulation predicted more than 90 % probability of shrinkage in the casting ribs for the original layout, while filling speed (0.42-0.65 m/s) was within the recommended range, so the cause was feeding, not flow.",
+   "quote": "The probability of the occurrence of shrinkages in the casting based on the simulation results was more than 90%.",
+   "section": 4,
+   "page": 1,
+   "locator": "3. Simulation Results of the Original Assembly"
+  },
+  {
+   "claim": "Shrinkage was attributed to insufficient number and location of feeders; the gating system did not need changing. Six feeders (three on top, three at the bottom) lowered the predicted shrinkage probability in the casting to below 1 %, with shrinkage moved into the feeders and gating.",
+   "quote": "The prediction of shrinkage in the casting itself was less than 1%.",
+   "section": 4,
+   "page": 1,
+   "locator": "4. Simulation Results of the New Assembly"
+  },
+  {
+   "claim": "Test castings with six feeders had no shrinkage in the critical area (sectioned, X-ray tested); metallography under the feeder gave a 100 % ferritic matrix and 93 % nodularity.",
+   "quote": "From its analysis, it follows that the structure was 100% ferritic and the nodularity was 93%, see Figure 15.",
+   "section": 4,
+   "page": 1,
+   "locator": "4. Simulation Results of the New Assembly"
+  },
+  {
+   "claim": "Ductile iron feeding rule used: graphite expansion during solidification should be used for self-feeding, but expansion raises pressure and can deform the mold, producing porosity if not compensated; shrinkage forms in the liquidus-solidus interval; feeder modulus is set from the casting segment modulus (M_N = f x M_S).",
+   "quote": "The system is based on the solidification behavior of iron with graphite, and while graphite is being formed, there is an expansion that should be used for self-feeding of the casting.",
+   "section": 4,
+   "page": 1,
+   "locator": "4. Simulation Results of the New Assembly"
+  },
+  {
+   "claim": "Cast ductile iron composition guidance: carbon 3.40-3.90 %, CE above 4.2 % (4.3-4.7 %) recommended in thin sections, 0.04-0.06 % Mg for nodularity; entrainment risk rises with melt velocity near 1.2 m/s, recommended 0.5-1.0 m/s in gates.",
+   "quote": "The danger of particle entrainment increases as the flow velocity increases to a value of approximately 1.2 m/s",
+   "section": 2,
+   "page": 1,
+   "locator": "1. Introduction"
+  },
+  {
+   "claim": "Internal shrinkage defects violate casting integrity and may cause fracture under stress in a highly stressed part.",
+   "quote": "If shrinkage occurs in the casting, its integrity is violated and it may finally break under stress.",
+   "section": 9,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Pouring (cast) temperature in simulation, EN-GJS-400-15 gravity casting (C)",
+   "value": "1382",
+   "quote": "Flow rate at the inlet 11 kg/s Cast temperature 1382 °C Cell size 2.5 mm Coefficient of flow losses 0.42 Material of mold Bentonite Temperature of mold 23 °C Number of cells 5,900,000",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Simulation input: inlet flow rate (kg/s), cell size (mm), flow loss coefficient, mold temperature (C), number of cells (original assembly)",
+   "value": "11, 2.5, 0.42, 23, 5,900,000",
+   "quote": "Flow rate at the inlet 11 kg/s Cast temperature 1382 °C Cell size 2.5 mm Coefficient of flow losses 0.42 Material of mold Bentonite Temperature of mold 23 °C Number of cells 5,900,000",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Casting weight after processing (kg) and diameter (mm)",
+   "value": "30, 500",
+   "quote": "The weight of the casting after processing is 30 kg and its diameter is 500 mm.",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Cast (pouring) time (s) and iron coefficient beta",
+   "value": "18, 0.31",
+   "quote": "The cast time was 18 s. The coefficient β of 0.31 was chosen for the cast iron.",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Filling speed in the mold cavity, original and new assemblies (m/s)",
+   "value": "0.42, 0.65",
+   "quote": "the filling speed was in the range of 0.42–0.65 m/s during the entire period.",
+   "section": 2,
+   "page": 1,
+   "locator": "3. Simulation Results of the Original Assembly"
+  },
+  {
+   "what": "Probability of shrinkage in casting ribs, original three-feeder assembly (%, greater than)",
+   "value": "90",
+   "quote": "The probability of the occurrence of shrinkages in the casting based on the simulation results was more than 90%.",
+   "section": 4,
+   "page": 1,
+   "locator": "3. Simulation Results of the Original Assembly"
+  },
+  {
+   "what": "Predicted shrinkage in the casting itself with six feeders (%, less than)",
+   "value": "1",
+   "quote": "The prediction of shrinkage in the casting itself was less than 1%.",
+   "section": 4,
+   "page": 1,
+   "locator": "4. Simulation Results of the New Assembly"
+  },
+  {
+   "what": "Number of simulation cells, six-feeder assembly",
+   "value": "6,150,000",
+   "quote": "The number of cells of the simulation mesh was 6,150,000.",
+   "section": 2,
+   "page": 1,
+   "locator": "4. Simulation Results of the New Assembly"
+  },
+  {
+   "what": "Ferrite content (%) and nodularity (%) under the feeder",
+   "value": "100, 93",
+   "quote": "the structure was 100% ferritic and the nodularity was 93%",
+   "section": 4,
+   "page": 1,
+   "locator": "4. Simulation Results of the New Assembly"
+  },
+  {
+   "what": "Alloy chemistry (wt%): C 3.60, Si 2.50, Mn 0.10, Mg 0.04, Cu 0.15; saturation degree Sc 0.95-1.04",
+   "value": "3.60, 2.50, 0.10, 0.04, 0.15, 0.95-1.04",
+   "quote": "Its chemical composition is: C 3.60%; Si 2.50%; Mn 0.10%; S 0.01%; P 0.02%; Mg 0.04%; Cu 0.15%. The saturation degree Sc (0.95–1.04) is at the customer’s request.",
+   "section": 3,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Database properties of EN-GJS-400-15: density at 1170 C (kg/m3), thermal conductivity at 300 C (W/m K), specific heat at 1175 C (J/kg C)",
+   "value": "6800, 36.2, 900",
+   "quote": "Density at 1170 °C | 6800 kg/m3 | | Dyn. viscosity at 1300 °C | 0.03 × 10−5 m2/s | | Thermal conductivity λ at 300 °C | 36.2 W/K·m | | Thermal expansion coefficient α up to 400 °C | 12.5 × 10−6/K | |",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Recommended carbon equivalent CE in thin sections of ductile iron (%)",
+   "value": "4.2, 4.3-4.7",
+   "quote": "The recommended level of CE in the thinner section is above 4.2% (4.3–4.7%) [17].",
+   "section": 3,
+   "page": 1,
+   "locator": "1. Introduction"
+  }
+ ]
+}

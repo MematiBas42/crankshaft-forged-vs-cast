@@ -1,0 +1,165 @@
+{
+ "key": "shi2023",
+ "source_file": "sources/txt/A_shi2023.txt",
+ "paper_type": "modelling",
+ "tier": "primary",
+ "scope": {
+  "claim": "Coupled electromagnetic-thermal-phase-transformation-stress FE (COMSOL, 2-D axisymmetric) of medium-frequency induction hardening of a 34CrNi3MoA alloy steel marine diesel crankshaft, with TRIP; validated by hardened-layer, microhardness and X-ray residual stress measurements on a sample cut from the fillet.",
+  "quote": "The evolution of the temperature ﬁeld, microstructure ﬁeld, and residual stress ﬁeld of a 34CrNi3MoA steel marine diesel engine crankshaft during mediumfrequency induction hardening was studied",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Large marine diesel crankshaft in 34CrNi3MoA (0.35C, 3Ni) quenched-and-tempered-type alloy steel; not an automotive micro-alloyed or ductile iron crank, so absolute values (layer depths, 8 kHz/300 kW) do not transfer directly to automotive parts.",
+   "quote": "Crankshafts play a vital role as both moving and stress-bearing components in marine diesel engines.",
+   "page": 1
+  },
+  {
+   "claim": "No fatigue test: the fatigue-limit benefit of the compressive residual stress is inferred from Goodman theory, not measured.",
+   "quote": "Based on the Goodman theory and the linear relationship between residual stress and fatigue limits",
+   "page": 14
+  },
+  {
+   "claim": "2-D axisymmetric model ignores constraint of the crank arm on the fillet, which the authors cite for a 61 MPa axial error at the fillet; austenite grain size/uniformity is not modelled. Table 4 in the text shows a simulated fillet value of -53 MPa that is inconsistent with the 61 MPa error stated in the text (likely a typo).",
+   "quote": "the simulation process utilized a twodimensional axisymmetric model, which overlooked the stress constraint of the crankarm on the ﬁllet.",
+   "page": 13
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Induction hardening converts surface tensile residual stress into compression; the effect depends mainly on heating time and cooling rate.",
+   "section": 6,
+   "quote": "In all cases, both circumferential and axial residual tensile stresses on the crankshaft surface transform into compressive states after induction hardening.",
+   "page": 13
+  },
+  {
+   "claim": "Surface compressive residual stress counteracts working tensile stress and so extends fatigue life.",
+   "section": 6,
+   "quote": "The compressive stress on the surface of the crankshaft can effectively counteract part of the working tensile stress, thereby extending the fatigue life of the crankshaft.",
+   "page": 10
+  },
+  {
+   "claim": "Including TRIP strain changes surface residual stress by about 300 MPa and matches X-ray data better.",
+   "section": 6,
+   "quote": "the non-TRIP model exhibits approximately 300 MPa lower surface layer residual compressive stress compared to the TRIP model.",
+   "page": 10
+  },
+  {
+   "claim": "Frequency selection: 8 kHz gave uniform austenitising of the fillet; 5 kHz left the fillet incompletely austenitised and 10 kHz left large crankpin/fillet temperature differences.",
+   "section": 2,
+   "quote": "When the current frequency is 5 kHz, the austenitizing area of the ﬁllet area is not fully covered.",
+   "page": 8
+  },
+  {
+   "claim": "Longer heating times thicken the hardened layer and make surface temperature more uniform.",
+   "section": 2,
+   "quote": "extending the heating time can enhance the uniformity of the surface temperature of the crankshaft and the thickness of the hardened layer.",
+   "page": 1
+  },
+  {
+   "claim": "Hardened layer structure: >50% martensite is the hardened layer, 0-50% the transition layer; layer slightly thicker at crankpin than fillet ('boat' shape).",
+   "section": 6,
+   "quote": "the hardened layer (50 % to 100 % martensite content), the transition layer (0 % to 50 % martensite content)",
+   "page": 10
+  },
+  {
+   "claim": "Simulation agreed with experiment: hardened-layer error and residual stress errors of tens of MPa.",
+   "section": 6,
+   "quote": "For the crankpin location, the axial and hoop errors between the simulation and test results are 48 MPa and 59 MPa, respectively.",
+   "page": 13
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Heating frequency adopted for fillet induction hardening (Hz)",
+   "value": "8000 Hz",
+   "section": 6,
+   "quote": "Frequency 8000 Hz Current intensity 350 A",
+   "page": 6
+  },
+  {
+   "what": "Process parameters of validation test: power (kW), frequency (kHz), heating time (s), cooling time (s)",
+   "value": "300 kW; 8 kHz; 15 s; 50 s",
+   "section": 6,
+   "quote": "power of 300 kW, current frequency of 8 kHz, heating time of 15 s, and cooling time of 50 s.",
+   "page": 12
+  },
+  {
+   "what": "34CrNi3MoA Ac1 and Ac3 at 100 degC/s heating (degC)",
+   "value": "735 ℃; 868 ℃",
+   "section": 3,
+   "quote": "the Ac1 and Ac3 temperatures for 34CrNi3MoA steel are 735 ℃ and 868 ℃, respectively.",
+   "page": 4
+  },
+  {
+   "what": "Critical cooling rate for full martensite (degC/s)",
+   "value": "10 ℃/s",
+   "section": 3,
+   "quote": "cooling rate exceeds 10 ℃/s, complete transformation into martensite can be achieved.",
+   "page": 6
+  },
+  {
+   "what": "Martensite start temperature Ms (degC) and cooling rate at Ms (degC/s)",
+   "value": "295 ℃; 30 ℃/s",
+   "section": 3,
+   "quote": "At the martensite starting temperature Ms of 295 ℃, the cooling rate is 30 ℃/s",
+   "page": 6
+  },
+  {
+   "what": "Maximum crankshaft surface temperature after 15 s induction heating (degC)",
+   "value": "920 ℃",
+   "section": 2,
+   "quote": "At a heating time of 15 s, the maximum temperature of the crankshaft surface reaches 920 ℃, the minimum temperature",
+   "page": 8
+  },
+  {
+   "what": "Minimum surface temperature after 15 s heating (degC) and surface temperature spread reduction (degC)",
+   "value": "858 ℃; 460 ℃ to 62 ℃",
+   "section": 2,
+   "quote": "is 858 ℃, and the temperature difference reduces from 460 ℃ to 62 ℃.",
+   "page": 9
+  },
+  {
+   "what": "Hardened layer thickness at crankpin centre as heating time increases (mm)",
+   "value": "1.6 mm to 5.4 mm",
+   "section": 2,
+   "quote": "the hardened layer at the center of the crankpin increases from 1.6 mm to 5.4 mm",
+   "page": 10
+  },
+  {
+   "what": "Hardened layer thickness at fillet centre as heating time increases (mm)",
+   "value": "0.6 mm to 3.6 mm",
+   "section": 2,
+   "quote": "at the center of the ﬁllet increases from 0.6 mm to 3.6 mm",
+   "page": 10
+  },
+  {
+   "what": "Simulated surface residual compressive stress after quenching (MPa)",
+   "value": "627 MPa",
+   "section": 6,
+   "quote": "the minimum compressive stress of 627 MPa occurs on the surface of the crankshaft.",
+   "page": 10
+  },
+  {
+   "what": "Hardness at 3 mm depth below fillet surface, simulated and experimental (HV)",
+   "value": "550 HV",
+   "section": 6,
+   "quote": "At a depth of 3 mm from the ﬁllet surface, both the simulated and experimental hardness values remain around 550 HV, indicating the presence of martensite in this region.",
+   "page": 13
+  },
+  {
+   "what": "Axial and hoop residual stress error at crankpin surface, simulation vs X-ray (MPa)",
+   "value": "48 MPa; 59 MPa",
+   "section": 6,
+   "quote": "For the crankpin location, the axial and hoop errors between the simulation and test results are 48 MPa and 59 MPa, respectively.",
+   "page": 13
+  },
+  {
+   "what": "Axial residual stress error at fillet, simulation vs X-ray (MPa)",
+   "value": "61 MPa",
+   "section": 6,
+   "quote": "with an axial residual stress error value of 61 MPa.",
+   "page": 13
+  }
+ ]
+}

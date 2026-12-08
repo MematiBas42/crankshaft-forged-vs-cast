@@ -1,0 +1,100 @@
+{
+ "key": "zosch2016",
+ "source_file": "sources/txt/B_zosch2016.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Eddy current detection of near-surface grinding burn (tempered or re-hardened zones, 50-200 um deep, made with laser reference defects) on case-hardened forged steel crankshafts and on a cast crankshaft; absolute and differential probes; one real grinding-burn workpiece validated with nital etch, UCI hardness and metallography.",
+  "quote": "Measurements were carried out on forged shafts as well as on cast crank shafts.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Detects grinding burn / hardness drop in near-surface layers, not cracks or porosity: only artificial laser inhomogeneities and one real grinding-burn part; no crack detection data, no casting-defect (shrinkage/porosity) detection. Cast crankshaft was used only to compare signal dispersion with forged ones.",
+   "quote": "The experiments showed that eddy current signals of the investigated crank shafts spread in the same range.",
+   "page": 6
+  },
+  {
+   "claim": "Internal inconsistency: real grinding burn hardness drop is 'about 5 HRC' in the results but 'about 7 HRC' in the conclusions. Material grades, crank type and engine (Hatz) not identified; reference defects came from laser treatment, not from real grinding.",
+   "quote": "Local tempered zones showing a decrease in hardness of about 7 HRC were detected by eddy current testing using differential probes as well as absolute probes.",
+   "page": 8
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Grinding burn, i.e. unintended local tempering or re-hardening from thermal overstress in grinding, is a major machining issue on case-hardened crankshaft surfaces; affected zones have altered properties and an unfavourable residual stress state and may fail in service.",
+   "quote": "The affected areas may have reduced or altered mechanical properties in addition to an unfavourable residual stress state and may fail during operation.",
+   "section": 9,
+   "page": 1
+  },
+  {
+   "claim": "Standard quality control for grinding burn is nital temper etching with visual rating plus hardness spot checks, which cannot be automated or give full coverage.",
+   "quote": "Presently, quality control is carried out by nital temper etching and the measurement of surface hardness in noticeable areas. That way only spot checks are possible.",
+   "section": 9,
+   "page": 2
+  },
+  {
+   "claim": "Eddy current testing detected tempered zones and re-hardened zones on forged shafts; signal-to-noise stayed adequate across production batches, and the cast crankshaft signals fell in the same range as forged ones, so overheating can be detected on both.",
+   "quote": "It was shown that by using eddy current technology overheating can be detected in forged crank shafts as well as in cast crankshafts.",
+   "section": 9,
+   "page": 8
+  },
+  {
+   "claim": "A real grinding-burn region (tempered zone about 50 um deep) was detected by both differential and absolute probes and corresponds to the hardness drop.",
+   "quote": "As result of metallographic cross sections of a tempered zone with a depth of about 50 µm were found",
+   "section": 9,
+   "page": 6
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Depth of laser-made tempered zones in hardened surfaces (um), range",
+   "value": "50, 200",
+   "quote": "In the hardened surfaces tempered zones with different depths from 50 µm to 200 µm were induced.",
+   "section": 9,
+   "page": 3
+  },
+  {
+   "what": "Surface hardness drop for tempered zone of depth 200 um and 150 um (HRC)",
+   "value": "10, 7",
+   "quote": "A tempered zone with a depth of about 200 µm (150 µm) yields a drop of 10 HRC (7 HRC) measured on surface in the middle of the laser mark",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "what": "Separation factors (differential probe, 300 kHz): 150 um tempered 2.15; 50 um tempered 1.50; 150 um re-hardened 1.42; 200 um tempered 1.65",
+   "value": "2.15, 1.50, 1.42, 1.65",
+   "quote": "2.15 No. 3: tempered zone, depth 50 µm; separation factor: 1.50 No. 2: re-hardened zone, depth 150 µm; separation factor: 1.42 No. 4: tempered zone, depth 200 µm separation factor: 1.65",
+   "section": 9,
+   "page": 5
+  },
+  {
+   "what": "Separation number for smallest defect (50 um tempered zone) with multi-differential probe at 1.7 MHz",
+   "value": "2.4, 1.7",
+   "quote": "The best results were obtained using multi-differential probe at the frequency of 1.7 MHz. All artificial defects yield separation numbers larger than 2 (value of 2.4 for the smallest level:",
+   "section": 9,
+   "page": 6
+  },
+  {
+   "what": "Real grinding burn: hardness drop (HRC) and separation number obtained",
+   "value": "5",
+   "quote": "The hardness of the affected part shows a drop of about 5 HRC in position 90°",
+   "section": 9,
+   "page": 6
+  },
+  {
+   "what": "Separation number of real grinding-burn part 2",
+   "value": "3.8",
+   "quote": "Eddy current signals of part 2 exceeded the tolerance zones (Fig. 10 b). A separation number of 3.8 was obtained.",
+   "section": 9,
+   "page": 7
+  },
+  {
+   "what": "Scan rotation speed in laboratory setup (rpm)",
+   "value": "400",
+   "quote": "For laboratory tests the crank shaft was mounted vertically. The rotation speed was 400 revolutions per minute (rpm).",
+   "section": 9,
+   "page": 3
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "key": "kumar2021",
+ "source_file": "sources/txt/C_kumar2021.txt",
+ "paper_type": "review",
+ "tier": "secondary",
+ "scope": {
+  "claim": "Literature review (about 70 references) of FEM/FEA modelling, optimisation (Taguchi, ANOVA, neural nets) and die/material design of forging processes in general (turbine blades, Mg/Al/Ti alloys, gears, bars); not specific to crankshafts, no new experiments. Almost all results are reported second-hand.",
+  "quote": "The present paper discusses on the various research works carried out in different fields of forg ing.",
+  "page": 2
+ },
+ "limitations": [
+  {
+   "claim": "No crankshaft content: the only crankshaft item is a bare reference title (Behrens 2014); the review gives no tonnages, temperatures, die-life figures or property values for crank-type forgings. Use only as generic context for forging steps and FEA.",
+   "quote": "FEA has been adopted by many researchers for optimization of die design and die design process.",
+   "page": 3
+  },
+  {
+   "claim": "Review is largely a list of methods used by each cited author with few quantitative results; claims such as forging being superior to casting or 'zero liability' are asserted without data.",
+   "quote": "This makes it a better manufacturing process as compared to other processes like casting etc.",
+   "page": 2
+  },
+  {
+   "claim": "Tribological/mechanical-property outcomes of forged parts are admitted to be little studied.",
+   "quote": "A few researchers have also worked upon Tribological properties of forged part – Wear, Tensile strength, Toughness and Hardness.",
+   "page": 10
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Generic forging route used in the review: ingot to inspected billet/bloom, preheating furnace, forging, annealing, machining, end cutting, inspection loop.",
+   "quote": "Ingots Inspection of Material Billet Bloom Preheating furnace Forging Annealing Machining End Cutting",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "claim": "Forging is positioned as giving superior properties and aligned grain flow; authors state aligned grain flow defines a good forging.",
+   "quote": "An aligned grain flo w defines a good forging.",
+   "section": 4,
+   "page": 2
+  },
+  {
+   "claim": "Design parameters that the review lists for forging die/process design: materials, surface finish, geometry, die life, quality, cost, lubrication, flash specification, process.",
+   "quote": "Parameters Studies Materials, Surface Finish, Geometry, Die Life, Quality, Cost, Lubrication, Flash Specification, Manufacturing Process",
+   "section": 2,
+   "page": 7
+  },
+  {
+   "claim": "FEA with Archard wear model used to predict die wear and die life in warm forging of an automotive transmission part (Lee & Jou).",
+   "quote": "Lee & Jou [2] calculated the wear velocity and also predicted the die life in warm forging using Archard’s wear model and FEA.",
+   "section": 2,
+   "secondary_of": "Lee & Jou 2003",
+   "page": 4
+  },
+  {
+   "claim": "Taguchi/ANOVA FEA of hot forging identified low billet temperature and low forging load as the significant factors for billet temperature loss/forging load (Equbal).",
+   "quote": "It is found that low billet temperature & low forging load are significant.",
+   "section": 2,
+   "secondary_of": "Equbal 2014",
+   "page": 6
+  },
+  {
+   "claim": "Finite element optimisation of the preform/stage count: multistage forging stage count can be reduced by numerical optimisation (Hino).",
+   "quote": "Hino et al. [15] used FEA for developing a design methodology, which is used to reduce the number of stages in multistage forging process.",
+   "section": 2,
+   "secondary_of": "Hino 2008",
+   "page": 3
+  },
+  {
+   "claim": "Simulation-led die/preform design replaces trial-and-error, which is described as slow and costly.",
+   "quote": "Empirical trail & error method is widely used for forging process, but it is very time consuming and costly method.",
+   "section": 8,
+   "page": 2
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Mechanical forging press: stiffness increase and weight reduction from FEA-based redesign (not a crankshaft press)",
+   "value": "7.5% stiffness, 10% weight",
+   "quote": "authors found that stiffness increased by 7.5% and weight reduced by 10% by the application of this new approach.",
+   "section": 2,
+   "secondary_of": "Chval & Cechura 2014",
+   "page": 7
+  },
+  {
+   "what": "Hardness increase of an ultra-fine-grained connecting rod (AA1050 Al alloy, isothermal forging, ECAP) vs conventional",
+   "value": "20%",
+   "quote": "it is manufactured from ultra-fine-grained material and found that hardness is increased by 20%.",
+   "section": 5,
+   "secondary_of": "Fuertes 2016",
+   "page": 8
+  },
+  {
+   "what": "Year in which FEM computer simulation of forging was introduced (review statement)",
+   "value": "1980",
+   "quote": "computer simulation was introduced in early 1980’s as a possible alternative.",
+   "section": 2,
+   "page": 2
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "bee2021",
+ "source_file": "sources/txt/D_bee2021.txt",
+ "paper_type": "government energy-audit mapping report (BEE India)",
+ "tier": "government report",
+ "numbers": [
+  {
+   "what": "SEC induction-heated forging units, toe/t",
+   "value": "0.165",
+   "locator": "Table 13",
+   "page": 32,
+   "quote": "Induction heating                                                       1.90               0.165"
+  },
+  {
+   "what": "Energy cost share of production cost",
+   "value": "15-20 %",
+   "locator": "Section energy benchmarks",
+   "page": 22,
+   "quote": "energy cost accounts for about 15–20 per cent of total"
+  },
+  {
+   "what": "Metal heating share of forging-unit energy",
+   "value": "47-64 %",
+   "locator": "Section energy benchmarks",
+   "page": 22,
+   "quote": "Metal heating accounts for 47-64% of the energy of the"
+  },
+  {
+   "what": "Induction billet heater SEC",
+   "value": "375-580 kWh/t",
+   "locator": "Annex IBH",
+   "page": 72,
+   "quote": "resource mapping study was in rang of 375- 580 kWh/ tonne for hot forging operations."
+  },
+  {
+   "what": "Electricity converted near 860 kcal/kWh (Bangalore 40 million kWh = 3,465 toe)",
+   "value": "3,465",
+   "locator": "Tables 11-12",
+   "page": 30,
+   "quote": "Electricity       3,465         13,344          14,761           8,403        55,445     95,419"
+  }
+ ]
+}

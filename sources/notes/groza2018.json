@@ -1,0 +1,167 @@
+{
+ "key": "groza2018",
+ "source_file": "sources/txt/B_groza2018.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Ferritic-pearlitic nodular cast iron ISO1083/JS/500-7 (EN-GJS-500-7); load-controlled fatigue tests (R0.1 and R0.5, 40 Hz) on 100 rectangular specimens with casting skin and a large artificial surface defect (equivalent size 2110 um), plus smooth low- and high-strength batches at R0.05; four methods (DSG, Murakami, LEFM, effective threshold) compared for allowable surface-discontinuity size, with an FE-based defect map.",
+  "quote": "One hundred (100) fatigue test specimens with a rectangular cross-section were created with a complex artificial surface defect introduced by means of a special casting core.",
+  "page": 2
+ },
+ "limitations": [
+  {
+   "claim": "Specimens and component are not crankshafts (components from a production line, authors from a rail-brake scholarship); artificial defects are machined/cored voids, not real shrinkage or porosity, and the allowable-size map is for a simple bending block with proportional loading only.",
+   "quote": "It has to be noted, that these criteria are only applicable to proportional loading conditions.",
+   "page": 7
+  },
+  {
+   "claim": "Several design methods are non-conservative or very conservative: the effective-threshold method is highly conservative; the long-crack threshold method can be non-conservative for small defects; the Murakami HV-threshold correlation is not necessarily valid for high-strength ferritic grades.",
+   "quote": "The fracture mechanics method utilizing the threshold SIF range (ΔKth) can lead to non-conservative results in case of small defects, but overall describes the Kitagawa relationship well at different",
+   "page": 8
+  },
+  {
+   "claim": "Table 3/Table 4 are scrambled in the text extraction (values detached from labels), so only values stated in running text are used; the paper's own text mixes 'R0.1' (R = 0.1) and 'R-1' with lost signs.",
+   "quote": "Table 3 provides a quick view of monotonic tensile strength and tensile fatigue strength at 106 cycles of the investigated material.",
+   "page": 4
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Surface and subsurface discontinuities are the most detrimental factor for the fatigue strength of cast components, though most are harmless; one critical defect can cause in-service failure, so fatigue-based acceptance criteria are needed to balance safety and cost.",
+   "quote": "Surface and subsurface discontinuities have the most detrimental effect on the fatigue strength from these factors; their position, size, and morphology vary from component to component.",
+   "section": 9,
+   "page": 1
+  },
+  {
+   "claim": "A standardised nodular iron grade can contain material with large scatter in tensile and fatigue strength, and standard fatigue values do not always correspond to the lower-end material.",
+   "quote": "a given standardized NCI grade can contain materials with 100 MPa difference in tensile and fatigue strength.",
+   "section": 6,
+   "page": 1
+  },
+  {
+   "claim": "In specimens with a large artificial surface defect, cracks initiated exclusively at that defect.",
+   "quote": "Cracks initiated exclusively from the large artificial defect.",
+   "section": 6,
+   "page": 3
+  },
+  {
+   "claim": "In smooth specimens from production components, fracture initiated in the near-surface region without notable subsurface or internal defects.",
+   "quote": "Fracture surfaces were analysed, and the initiation sites were located in the near-surface region without the influence of notable subsurface or internal defects.",
+   "section": 6,
+   "page": 3
+  },
+  {
+   "claim": "Fatigue strength of smooth specimens from the same grade differs by up to 40 % between batches.",
+   "quote": "Fatigue tests have been conducted to analyse the scatter of fatigue properties for the ISO1083/JS/500-7 NCI material grade. A 40 % difference in the fatigue",
+   "section": 6,
+   "page": 8
+  },
+  {
+   "claim": "A mean-stress-dependent safety factor, derived from the scatter of defect-free results, converts the DSG mean curve to a design curve; it is smaller at higher mean stress.",
+   "quote": "The mean stress-dependent safety factor is essentially the distance of the mean experimental and design curves on the Haigh diagram in Fig. 7.",
+   "section": 6,
+   "page": 6
+  },
+  {
+   "claim": "Even large surface defects can be tolerable if their position is controlled; defect size maps over a component support quality inspection and casting design.",
+   "quote": "even large surface defects can be tolerable from the standpoint of safe in-service life, if their position on the component is carefully monitored.",
+   "section": 9,
+   "page": 8
+  },
+  {
+   "claim": "Surface defects of 1 mm reduce fatigue strength of nodular iron by a factor of 2.5 (R=-1 hemispherical defects, from Nadot et al.).",
+   "quote": "Surface discontinuities of 1000 μm can reduce the fatigue strength of NCI by a factor of 2.5.",
+   "section": 6,
+   "secondary_of": "Nadot 2004",
+   "page": 8
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Equivalent size sqrt(area) of the artificial complex surface defect (um)",
+   "value": "2110",
+   "quote": "The equivalent size of the artificial complex defect is 2110 μm according to the area parameter from Murakami [12].",
+   "section": 4,
+   "page": 2
+  },
+  {
+   "what": "Tensile proof strength Rp0.2 of JS/500-7 specimens, mean of 12 tests (MPa)",
+   "value": "348, 21",
+   "quote": "The average values of 12 tensile tests are a proof strength of Rp0.2 = 348 ± 21 MPa",
+   "section": 5,
+   "page": 2
+  },
+  {
+   "what": "UTS Rm (MPa) and elongation A (%) of the same specimens",
+   "value": "583, 43, 14, 2",
+   "quote": "Rm = 583 ± 43 MPa and an elongation at fracture of A = 14 % ± 2 %.",
+   "section": 5,
+   "page": 2
+  },
+  {
+   "what": "Chemistry (wt%): C 3.62, Si 2.33, Mn 0.19, Cu 0.36, Mg 0.04, saturation Sc 1.03",
+   "value": "3.62, 2.33, 0.19, 0.36, 0.04, 1.03",
+   "quote": "%C 3.62 %Si 2.33 %Mn %P %S 0.19 0.013 0.005 %Cr - %Cu 0.36 %Mg 0.04 Sc 1.03",
+   "section": 3,
+   "page": 2
+  },
+  {
+   "what": "Microstructure: graphite 10.7 %, nodule count 657 per mm2, nodularity 88.8 %, pearlite 46.6 % (as printed in Table 2, columns may be misaligned in the extraction)",
+   "value": "10.7, 657, 88.8, 46.6",
+   "quote": "10.7 ± 0.14 657 ± 207 88.8 ± 1 0.84 ± 0.15 0.24 ± 0.1 28 ± 2.6 70.92 ± 2.6 46.6 ± 3.8",
+   "section": 4,
+   "page": 2
+  },
+  {
+   "what": "Mean-stress-dependent design safety factor on fatigue strength (R=-1, R=0.1)",
+   "value": "1.64, 1.58",
+   "quote": "Its value is 1.64 for R–1, 1.58 for R0.1",
+   "section": 6,
+   "page": 6
+  },
+  {
+   "what": "Largest surface defect size allowable over more than two thirds of the component surface in the demo case (mm)",
+   "value": "1, 1.5",
+   "quote": "1 mm to 1.5 mm surface defects can be allowed on more than two thirds of the component surface",
+   "section": 9,
+   "page": 8
+  },
+  {
+   "what": "Reduction of fatigue strength by a 1000 um hemispherical surface defect (factor), R=-1, from Nadot et al.",
+   "value": "2.5",
+   "quote": "Surface discontinuities of 1000 μm can reduce the fatigue strength of NCI by a factor of 2.5.",
+   "section": 6,
+   "secondary_of": "Nadot 2004",
+   "page": 8
+  },
+  {
+   "what": "Murakami location factor F_loc for surface defect (from Murakami)",
+   "value": "1.43",
+   "quote": "where Floc is the location factor and is 1.43 for a surface defect",
+   "section": 6,
+   "secondary_of": "Murakami 2002",
+   "page": 5
+  },
+  {
+   "what": "Hardness input to Murakami approach (HV) for the nodular iron",
+   "value": "200",
+   "quote": "HV = 200 hardness was considered for the investigated NCI material as the main input parameter of the Murakami approach.",
+   "section": 6,
+   "page": 5
+  },
+  {
+   "what": "Defect size above which crack is treated as microstructurally long (um)",
+   "value": "1000",
+   "quote": "A differentiation is given for area ≥ 1000 μm, where the equivalent crack is considered to be microstructurally long.",
+   "section": 6,
+   "page": 5
+  },
+  {
+   "what": "Young's modulus (GPa) and Poisson's ratio used in the FE example (nodular iron JS/500-7)",
+   "value": "169, 0.275",
+   "quote": "E = 169 GPa and υ = 0.275 were applied to set up the linear elastic material model for the FE-solution.",
+   "section": 5,
+   "page": 7
+  }
+ ]
+}

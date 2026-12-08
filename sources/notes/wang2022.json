@@ -1,0 +1,175 @@
+{
+ "key": "wang2022",
+ "source_file": "sources/txt/W_wang2022.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Feeding effect in ductile iron grade 65-45-12 (CE 4.62) cast in coated-sand (urotropine-bonded silica, cured at 230 C) cubic prototypes (modulus about 1.5 cm) with a cylindrical riser (A), riser with neck (B) or no riser (C), poured at 1350, 1300 and 1250 C; ProCAST simulation plus cutting, dye penetrant and 3D-scan inspection of macro porosity and surface sink.",
+  "quote": "The feeding effect of ductile cast iron was studied by means of numerical simulation and pouring tests.",
+  "page": 1,
+  "locator": "Abstract"
+ },
+ "limitations": [
+  {
+   "claim": "Small cubic test castings (casting modulus about 1.5 cm) in resin-coated sand, one iron composition, one specimen per condition; the riser-less result at 1250 C depends on a rigid coated-sand mold and may not transfer to green-sand or heavy-section crankshaft castings. No mechanical or fatigue results, defect sizes are not quantified except two sink depths, and the paper says it is 'very hard' to design the riser exactly.",
+   "quote": "In practical production, it is very hard to accurately design a riser to compensate for the shrinkage in the casting effectively.",
+   "page": 1,
+   "locator": "5. Conclusions"
+  },
+  {
+   "claim": "Simulation boundary data are minimal (only pouring temperature and one constant HTC of 500 W/m2/K are listed), so the simulated results cannot be reproduced; the material designation '65-45-12' is an ASTM grade and the text does not report measured mechanical properties. The text's description of prototype B1's porosity as smaller 'than those of B1' is an obvious typo for A1.",
+   "quote": "pouring temperature was 1350/1300/1250 °C according to Table 2, and the heat transfer coefficient (HTC) between mold and casting was 500 W/m2/K.",
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Feeding effect is controlled jointly by riser structure and pouring temperature; above a certain pouring temperature the casting must be fed by a riser, and an unsuitable riser causes macro porosity or surface sink.",
+   "quote": "Results showed that the feeding effect could be controlled by the riser structure and the pouring temperature comprehensively.",
+   "section": 4,
+   "page": 1,
+   "locator": "Abstract"
+  },
+  {
+   "claim": "At 1350 C all three prototypes (A, B, C) developed macro-porosity holes: at the riser top for A and B, at the casting top for riser-less C.",
+   "quote": "When being poured at 1350 °C, all the three prototypes generated macro porosity holes.",
+   "section": 4,
+   "page": 1,
+   "locator": "3.2. Solidification Process and Feeding Effect"
+  },
+  {
+   "claim": "At 1300 C porosity moved to the riser/casting junction (A), below a sink at the riser neck (B) and a surface sink on the riser-less casting (C), because the riser top froze early and negative pressure formed in the riser.",
+   "quote": "When being poured at 1300 °C, the morphology of macro porosity changed accordingly.",
+   "section": 4,
+   "page": 1,
+   "locator": "3.2. Solidification Process and Feeding Effect"
+  },
+  {
+   "claim": "At 1250 C no macro porosity or surface sink was found in any prototype, with or without a riser; graphitization expansion compensated the shrinkage in the rigid coated-sand mold.",
+   "quote": "When being poured at 1250 °C, there was no macro porosity in both the risers and the castings of all the prototypes.",
+   "section": 4,
+   "page": 1,
+   "locator": "3.2. Solidification Process and Feeding Effect"
+  },
+  {
+   "claim": "Mechanism: ductile iron solidifies in a mushy mode with graphitization expansion; a thin low-strength initial shell and a riser neck that stays open let mushy metal be squeezed back into the riser, causing internal shrinkage or surface sink; the riser acts as a pressure-control riser.",
+   "quote": "However, if the riser neck did not close in time, the mushy metal would be squeezed out of the casting and returned to the riser, which would cause internal shrinkage or surface sink of the casting.",
+   "section": 4,
+   "page": 1,
+   "locator": "4. Discussion"
+  },
+  {
+   "claim": "Volume balance: feeding is controlled by liquid contraction (rises with pouring temperature), riser feeding volume and graphitization expansion.",
+   "quote": "liquid contraction, feeding volume from riser, and graphitization expansion for feeding casting shrinkage.",
+   "section": 4,
+   "page": 1,
+   "locator": "4. Discussion"
+  },
+  {
+   "claim": "Authors recommend the riser-less, low-pouring-temperature route where possible because riser and neck design is difficult.",
+   "quote": "Therefore, it is advised to apply the riser-less method whenever possible.",
+   "section": 2,
+   "page": 1,
+   "locator": "4. Discussion"
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Pouring temperatures tested (C)",
+   "value": "1350, 1300, 1250",
+   "quote": "The molten alloy was poured at 1350 °C, 1300 °C, and 1250 °C according to the experiment scheme in Table 2.",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Melt discharge temperature from induction furnace (C) and furnace capacity (tons)",
+   "value": "1500, 5",
+   "quote": "medium-frequency induction furnace (brand: INDUCTOTHERM, capacity: 5 tons) and was discharged at 1500 °C.",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Casting modulus (cm), cylindrical riser modulus (cm)",
+   "value": "1.5, 1.1",
+   "quote": "The shape of casting was cubic, whose modulus was about 1.5 cm for all the three prototypes. The modulus of the cylindrical riser was about 1.1 cm for prototype A and prototype B.",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Riser neck modulus (cm)",
+   "value": "0.4",
+   "quote": "It should be noticed that the riser in prototype B had a riser neck whose modulus was about 0.4 cm.",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Heat transfer coefficient between mold and casting in ProCAST (W/m2/K)",
+   "value": "500",
+   "quote": "the heat transfer coefficient (HTC) between mold and casting was 500 W/m2/K.",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Coated-sand mold curing temperature (C)",
+   "value": "230",
+   "quote": "the coated sand made of silica sand and urotropine was cured at 230 °C.",
+   "section": 2,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Surface sink depth at 1300 C, prototype A2 lateral surface (mm, more than)",
+   "value": "1.28",
+   "quote": "For the prototype A2, it had obvious sink on the center position of lateral surfaces, whose depth was more than 1.28 mm.",
+   "section": 4,
+   "page": 1,
+   "locator": "3.3. Scanning Results of the Prototypes"
+  },
+  {
+   "what": "Surface sink depth near riser neck of prototype B2 at 1300 C (mm, more than)",
+   "value": "1.64",
+   "quote": "For the prototype B2, it had obvious sink around the riser neck on the upper surface, whose depth was more than 1.64 mm.",
+   "section": 4,
+   "page": 1,
+   "locator": "3.3. Scanning Results of the Prototypes"
+  },
+  {
+   "what": "Surface shape error at 1250 C (mm, almost all surfaces)",
+   "value": "0.2",
+   "quote": "For all the three prototypes, the shape error of almost all the surfaces was within ± 0.2 mm",
+   "section": 4,
+   "page": 1,
+   "locator": "3.3. Scanning Results of the Prototypes"
+  },
+  {
+   "what": "Composition (wt%): C 3.70, Si 2.76, Mn 0.32, carbon equivalent 4.62; spheroidization rate 91 %",
+   "value": "3.70, 2.76, 0.32, 4.62",
+   "quote": "| C | Si | Mn | P | S | CE | | --- | --- | --- | --- | --- | --- | | 3.70 | 2.76 | 0.32 | ≤0.07 | ≤0.02 | 4.62 |",
+   "section": 3,
+   "page": 1,
+   "locator": "2. Materials and Methods"
+  },
+  {
+   "what": "Spheroidization rate of the test iron (%)",
+   "value": "91",
+   "quote": "Morphology of graphite spheres in ductile iron after solidification, spheroidization rate: 91%.",
+   "section": 4,
+   "page": 1,
+   "locator": "Research of Feeding Effect of Ductile Cast Iron under Different Riser Conditions"
+  },
+  {
+   "what": "Casting temperature drop in riser A1 by the time riser solidified (C), from 1350 C pouring",
+   "value": "1250",
+   "quote": "Compared with the pouring temperature (1350 °C), the temperature of molten alloy in the casting had been dropped to a lower value (1250 °C).",
+   "section": 4,
+   "page": 1,
+   "locator": "3.1. Simulation Results"
+  }
+ ]
+}

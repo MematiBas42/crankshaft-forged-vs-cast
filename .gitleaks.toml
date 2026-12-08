@@ -1,0 +1,9 @@
+# The notes store a citation key ("key": "kousadikar2014"); the generic rule mistakes it for an API key.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "citation keys in per-paper notes"
+paths = ['''sources/notes/.*\.json''']
+regexTarget = "line"
+regexes = ['''"key":\s*"[a-z]+(?:20\d\d|_nd)"''']

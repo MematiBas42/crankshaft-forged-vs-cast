@@ -1,0 +1,104 @@
+{
+ "key": "pervan2026",
+ "source_file": "sources/txt/A_pervan2026.txt",
+ "paper_type": "modelling",
+ "tier": "primary",
+ "scope": {
+  "claim": "SolidWorks linear FEA plus S-N/Goodman life estimate for a 25CrMo4 crankshaft of a 4.5 kW beam-mower engine; effect of crankpin fillet radius (0.5 to 2.0 mm) and splined-shaft groove root radius (0.2-0.8 mm). No experiments.",
+  "quote": "Since it is a 4.5 kW beam mower engine with a power takeoff shaft rotating at 800 rpm, and a transmission ratio of 2.0 between the power take-off shaft and crankshaft",
+  "page": 3
+ },
+ "limitations": [
+  {
+   "claim": "Not an automotive crankshaft (garden-machinery beam mower, 25CrMo4 steel), no experimental validation; the authors list experimental validation as future work. Material data come from a steel supplier web page and the S-N curve from a shot-peened 25CrMo4 notch study.",
+   "quote": "Future work may include experimental validation of the presented numerical results",
+   "page": 8
+  },
+  {
+   "claim": "Result looks physically inconsistent: peak von Mises stress falls 36% (150.30 to 96.67 MPa) yet life rises only 18.5%; with a Basquin exponent b of typical steel (|b| ~0.08-0.1) a 36% stress cut would multiply life many times. Lives of ~3e8 cycles are in the extrapolated very-high-cycle range. Treat percentages as qualitative.",
+   "quote": "the estimated number of cycles until the appearance of the first fatigue crack is 283,290,272 cycles.",
+   "page": 6
+  },
+  {
+   "claim": "Fillet radii are tiny (0.5 mm base to 2.0 mm) because the part is a small shaft, so no scaling to automotive crank fillets of several mm.",
+   "quote": "A fillet radius of 0.5 mm was made at the mentioned transition place.",
+   "page": 3
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Raising the crankpin-journal fillet radius from 0.5 to 2.0 mm cuts the peak von Mises stress 36% and raises computed cycles to crack initiation by 18.5%.",
+   "section": 6,
+   "quote": "the number of cycles to fatigue failure increased from 283,290,272 to 335,610,688 cycles, or by about 18.5%.",
+   "page": 8
+  },
+  {
+   "claim": "Rounding the spline groove roots redistributes stress (location 1 slightly up, location 2 down) and gives about +6% life.",
+   "section": 6,
+   "quote": "This redistribution of stress resulted in an increase in the number of cycles to fatigue failure to 300,641,920, which represents an increase of approximately 6% compared to the base model.",
+   "page": 8
+  },
+  {
+   "claim": "Combining a 2.0 mm fillet with a 0.2 mm groove radius gave the best result: stress at location 1 down 39%, life up about 25%.",
+   "section": 6,
+   "quote": "the maximum von Mises stresses at location 1 were reduced to 91.40 MPa, which represents a reduction of over 39% compared to the base model.",
+   "page": 8
+  },
+  {
+   "claim": "Small or absent fillets are the stress concentrators where crankshaft fatigue starts; bending dominates crankshaft fatigue over torsion.",
+   "section": 9,
+   "quote": "fatigue failure life is predominantly influenced by the bending stress, showcasing as more severe compared to the accompanying torsional stress, which is often neglected",
+   "page": 4
+  },
+  {
+   "claim": "Goodman mean-stress relation used as the conservative standard for asymmetric load; Basquin equation for S-N.",
+   "section": 6,
+   "quote": "Due to its simplicity and the fact that it provides safe, conservative estimates,",
+   "page": 4
+  }
+ ],
+ "numbers": [
+  {
+   "what": "25CrMo4 properties: E (GPa), yield (MPa), tensile strength (MPa), hardness HB (supplier data)",
+   "value": "210 GPa; 590 MPa; 740 MPa; 217 HB",
+   "section": 5,
+   "quote": "Modulus of elasticity GPa 210 Yield strength MPa 590 Poisson’s ratio – 0.3 Brinell hardness HB 217 Shear modulus GPa 80 Tensile strength MPa 740 Ductility % 15",
+   "page": 3
+  },
+  {
+   "what": "Base-model peak von Mises stress at crankpin fillet (MPa) and cycles to first crack",
+   "value": "150.30 MPa; 283,290,272 cycles",
+   "section": 6,
+   "quote": "The maximum stress in that zone is 150.30 MPa, while the estimated number of cycles until the appearance of the first fatigue crack is 283,290,272 cycles.",
+   "page": 6
+  },
+  {
+   "what": "Fillet radius 2.0 mm: peak stress (MPa), reduction, cycles",
+   "value": "96.67 MPa (-36%); 335,610,688 cycles (+18.5%)",
+   "section": 6,
+   "quote": "96.67 (-36%) 72.34 (+2.6%) 335,610,688 (+18.5%)",
+   "page": 7
+  },
+  {
+   "what": "Groove-root rounding: location 1 and 2 stress (MPa) and cycles",
+   "value": "153.30 MPa; 64.35 MPa; 300,641,920 cycles (+6.1%)",
+   "section": 6,
+   "quote": "153.30 (+2%) 64.35 (-8.7%) 300,641,920 (+6.1%)",
+   "page": 7
+  },
+  {
+   "what": "Combined modification: stress at location 1 (MPa, -39%) and cycles (+25%)",
+   "value": "91.40 MPa; 355,417,728 cycles",
+   "section": 6,
+   "quote": "91.40 (-39%) 67.64 (-4%) 355,417,728 (+25%)",
+   "page": 7
+  },
+  {
+   "what": "Beam mower torque on crankshaft (N·m)",
+   "value": "26.857 Nm",
+   "section": 1,
+   "quote": "it is easy to calculate the value of 26.857 Nm of torque transmitted by the crankshaft.",
+   "page": 3
+  }
+ ]
+}

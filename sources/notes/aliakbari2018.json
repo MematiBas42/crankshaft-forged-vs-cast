@@ -1,0 +1,143 @@
+{
+ "key": "aliakbari2018",
+ "source_file": "sources/txt/B_aliakbari2018.txt",
+ "paper_type": "failure case",
+ "tier": "primary",
+ "scope": {
+  "claim": "Failure analysis of one fractured forged-steel crankshaft (DIN 1.7225 / 42CrMo4 by composition and tensile data) from a six-cylinder wheel-loader diesel engine, failed at the fifth crankpin after 4800 h; chemistry, tensile (2 specimens), Brinell hardness profile, OM, SEM/EDS fractography.",
+  "quote": "The failure had occurred after 4800 hours of in-service in the fifth crankpin of the crankshaft.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Single failed heavy-duty (102 kg, wheel loader) forged-steel crankshaft; not a cast iron part and not a passenger-car crank. Initiation cause is only speculated (oil impurities, machining, pitting, oxidized inclusions), not proven.",
+   "quote": "Main origin of the fatigue cracks appeared on the surface of the crankpin might be created by the existence of oil impurities",
+   "page": 1
+  },
+  {
+   "claim": "Measured properties fall below the stated standard for 42CrMo4: UTS 824-832 MPa vs. 900-1100 MPa; yield 647.65 MPa for sample 1 vs. min. 650 MPa; Cr 1.16 wt% above the 0.80-1.10 range and Mn 0.74 slightly below 0.75-1.00. The paper does not discuss these deviations.",
+   "quote": "Standard alloy Min. 650 900-1100 Min. 12",
+   "page": 3
+  },
+  {
+   "claim": "Technical inconsistencies: hardness is called 'Brinell' but cited to ASTM E384 (a micro-indentation/Vickers standard) with a 120 kgf load; the structure is called 'tampered martensite' (tempered); the fracture is called 'smooth type' yet Fig. 11 is said to show dimple features; the hardness gradient is attributed to quenching cooling rate without heat-treatment data.",
+   "quote": "the hardness measuring tests was done using Brinell criterion based on ASTM: E384-11e1 standard.",
+   "page": 3
+  }
+ ],
+ "findings": [
+  {
+   "claim": "The fracture was a rotating-bending fatigue failure at the crankpin-web fillet root, with an initiation/propagation zone showing beach marks and ratchet marks plus a final-fracture zone.",
+   "quote": "The fracture surface includes two zones: (1) the crack initiation and propagation zone with beach marks and ratchet marks; and (2) final fracture zone in front of the crack initiation zone.",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "claim": "A small final-fracture zone relative to the crankpin cross-section indicates high-cycle, low-stress fatigue with medium stress concentration, with bending dominating over torsion.",
+   "quote": "(1) high cycle; (2) low stress with the small zone of the final fracture compared to the wide cross-section of the whole crankpin",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "claim": "Cracks initiated at the crankpin surface; proposed origins are oil impurities, inappropriate machining, severe wear/pitting from insufficient lubrication, or oxidized inclusions.",
+   "quote": "existence of oil impurities, inappropriate machining on the surface of the crankpin or severe wear and pitting from insufficient lubricating",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "claim": "Optical microscopy showed large amounts of oxidized inclusions in the polished crankpin section and a tempered martensite matrix.",
+   "quote": "The oxidized inclusions are found in great amounts on the polished areas.",
+   "section": 4,
+   "page": 3
+  },
+  {
+   "claim": "Hardness rises from the crankpin core to its surface, which the authors link to residual stress and a fatigue initiation factor; stress relieving at 500-550 C after forging is recommended.",
+   "quote": "it is recommended that after forging crankshaft, stress relieving is carried out at a temperature of 500-550 ° C.",
+   "section": 9,
+   "page": 6
+  },
+  {
+   "claim": "SEM showed fatigue striations at the border between two regions of different hardness.",
+   "quote": "SEM images also show the incidence of striations between two zones with different hardnesses.",
+   "section": 9,
+   "page": 6
+  },
+  {
+   "claim": "The location of the final fracture near the surface is taken to mean the surface stress was close to the fatigue limit.",
+   "quote": "The fact that the final fracture zone is near the surface, the stress put in the surface is so close the fatigue limit.",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "claim": "Literature cited by the authors: most crankshaft failures occur in the crankpin-web fillet under alternating rotational bending; manufacturing cracks at the fillet are one contributing factor.",
+   "quote": "the most failures occur in crankpin-web fillet region with high concentration stress caused by the effect of fracture mode I under",
+   "section": 9,
+   "page": 1
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Service hours to failure of the fifth crankpin (h)",
+   "value": "4800",
+   "quote": "The failure had occurred after 4800 hours of in-service in the fifth crankpin of the crankshaft.",
+   "section": 9,
+   "page": 1
+  },
+  {
+   "what": "Crankshaft mass (kg) and length (mm)",
+   "value": "102, 1052",
+   "quote": "Crankshaft mass 102 Kg Crankshaft length 1052 mm",
+   "section": 9,
+   "page": 2
+  },
+  {
+   "what": "Crankpin diameter (mm)",
+   "value": "82",
+   "quote": "Crankshaft mass 102 Kg Crankshaft length 1052 mm Main journal diameters 100 mm Crankpin diameters 82 mm",
+   "section": 9,
+   "page": 2
+  },
+  {
+   "what": "Main journal diameter (mm)",
+   "value": "100",
+   "quote": "Main journal diameters 100 mm",
+   "section": 9,
+   "page": 2
+  },
+  {
+   "what": "Tensile test sample 1: yield 647.65 MPa, UTS 823.92 MPa, elongation 18.34 %",
+   "value": "647.65, 823.92, 18.34",
+   "quote": "Min. 12 Sample 1 647.65 823.92 18.34 Sample 2 671.25 832.3 17.9",
+   "section": 5,
+   "page": 3
+  },
+  {
+   "what": "Tensile test sample 2: yield 671.25 MPa, UTS 832.3 MPa, elongation 17.9 %",
+   "value": "671.25, 832.3, 17.9",
+   "quote": "Min. 12 Sample 1 647.65 823.92 18.34 Sample 2 671.25 832.3 17.9",
+   "section": 5,
+   "page": 3
+  },
+  {
+   "what": "Standard 42CrMo4: min yield (MPa), UTS range (MPa), min elongation (%) as listed by authors",
+   "value": "650, 900-1100, 12",
+   "quote": "Standard alloy Min. 650 900-1100 Min. 12",
+   "section": 5,
+   "page": 3
+  },
+  {
+   "what": "Measured carbon content (wt%)",
+   "value": "0.414",
+   "quote": "C 0.414 0.38-0.43 Si 0.247 0.15-0.35",
+   "section": 3,
+   "page": 2
+  },
+  {
+   "what": "Recommended post-forging stress-relief temperature (C)",
+   "value": "500-550",
+   "quote": "stress relieving is carried out at a temperature of 500-550 ° C.",
+   "section": 2,
+   "page": 6
+  }
+ ]
+}

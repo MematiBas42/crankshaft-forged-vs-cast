@@ -1,0 +1,131 @@
+{
+ "key": "miyamoto2018",
+ "source_file": "sources/txt/C_miyamoto2018.txt",
+ "paper_type": "modelling",
+ "tier": "primary",
+ "scope": {
+  "claim": "Modelling plus casting trials: shrinkage-cavity prediction (ADSTEFAN) for heavy-section ductile iron (FCD 450-equivalent, hypoeutectic) using cooling-curve-derived expansion/contraction; 70 mm-thick plate test blocks (riserless, pad, chiller, riser) and a 600 mm cube (Mc = 10 cm), furan-resin sand moulds.",
+  "quote": "A new analysis parameter, which is the volume balance during solidification in heavy section ductile cast irons, was adopted to predict shrinkage cavities by computer simulation.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Heavy-section (multi-tonne class) ductile iron castings and 70 mm plates, not automotive crankshaft sections; no mechanical properties, nodularity or fatigue data.",
+   "quote": "If weld repairs are not feasible due to the quality specifications, the part must be produced again (even if it is a few tons of cast iron), which would result in a significant loss.",
+   "page": 1
+  },
+  {
+   "claim": "Gas defects and mould-wall movement were deliberately excluded, so predictions cover solidification shrinkage only (not sand-core gas porosity common in cranks).",
+   "quote": "In the prepared test blocks, factors influencing the generation of shrinkage cavities, such as gas generation and the movement of the mold wall, were excluded.",
+   "page": 6
+  },
+  {
+   "claim": "Prediction threshold (filled ratio <= 99.9%) was set by comparison with these same test blocks, and the G/sqrt(R) comparison method placed cavities slightly lower than observed; applicability to other geometries is not shown.",
+   "quote": "The filled ratio is expressed as an index of the amount of solidification contraction and threshold of the shrinkage cavities was set as not greater than 99.9%.",
+   "page": 5
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Sound heavy-section ductile iron can be cast riserless because of graphite expansion; plate shapes can still shrink, and large complex shapes make shrinkage hard to predict.",
+   "quote": "It is known that sound cast iron can be produced from heavy-section ductile cast iron (large FCD) under riserless conditions owing to the expansion pressure and volume of eutectic graphite.",
+   "section": 4,
+   "page": 1
+  },
+  {
+   "claim": "Although the theoretical volumetric balance was net positive for all four 70 mm plate designs (so no shrinkage expected), shrinkage cavities did form at last-solidifying regions in the riserless, pad and chiller designs.",
+   "quote": "According to the observed shrinkage cavities in the 70 mm-thick test blocks, although the theoretical volumetric balance was positive in the view of chemical composition, shrinkage cavities were",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "claim": "The riser design left the plate sound (cavities moved into the riser).",
+   "quote": "In the riser design, there was no indication on the plate portion, but there was an indication inside the riser that shrinkage cavities were generated.",
+   "section": 4,
+   "page": 5
+  },
+  {
+   "claim": "The 600 mm cube (Mc 10 cm) was sound without riser although a G/sqrt(R) criterion flagged its centre; long solidification lets eutectic cells grow and fill the last-stage contraction.",
+   "quote": "This is because, when the solidification time is long, eutectic cells of graphite and austenite grow and fill the shrunk portions during the last stage of the solidification process.",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "claim": "Inter-cell austenite contraction at the end of solidification shrinks as total solidification time grows, which explains why thick sections are sounder.",
+   "quote": "the degree of contraction of the intercell austenite in the last stage of the solidification process decreased as the time required to complete the solidification increased.",
+   "section": 4,
+   "page": 5
+  },
+  {
+   "claim": "Hypoeutectic composition is sometimes used in heavy-section ductile iron to limit chunky graphite, at the price of shrinkage risk.",
+   "quote": "a hypoeutectic composition may be employed for some heavy-section FCD as a measure to control the generation of chunky graphite",
+   "section": 4,
+   "page": 4
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Melt superheating before treatment: temperature (K) and hold time (min)",
+   "value": "1,770 K, 5 minutes",
+   "quote": "After superheating for 5 minutes at a temperature of 1,770 K or higher, the melt was allowed to cool gradually and the molten metal was tapped.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Spheroidiser addition (Fe-45Si-5.8Mg alloy), mass% of melt",
+   "value": "1.2 mass%",
+   "quote": "1.2 mass% of an alloy of Fe­45 mass% Si­5.8 mass% Mg, 0.3 mass% of an alloy of Fe­50% Si, and 1.0 mass% of a cover material were put in a ladle sequentially",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Inoculant addition (Fe-50Si), mass%; cover material mass%",
+   "value": "0.3 mass%; 1.0 mass%",
+   "quote": "0.3 mass% of an alloy of Fe­50% Si, and 1.0 mass% of a cover material were put in a ladle sequentially",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Time from end of Mg-treatment reaction to completion of pouring, min",
+   "value": "five minutes",
+   "quote": "The time between the end of the reaction and completion of pouring was five minutes.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Plate test block size, mm (width, depth, thickness)",
+   "value": "220 mm wide, 300 mm deep, and 70 mm",
+   "quote": "(220 mm wide, 300 mm deep, and 70 mm in thickness)",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Mould: furan resin content, mass%, and mould strength, MPa",
+   "value": "0.8 mass%; 4.5 MPa",
+   "quote": "kneading silica sand, 0.8 mass% furan resin, and 40 mass% (relative to the resin) curing agent, to obtain a mold strength of 4.5 MPa or greater",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Liquid contraction assumed in the volume-balance model, vol% per 100 K",
+   "value": "1.5 vol% per 100 K",
+   "quote": "the liquid contraction was assumed to be 1.5 vol% per 100 K.",
+   "section": 4,
+   "page": 2
+  },
+  {
+   "what": "Solidification time of the 600 mm cube test block (Mc = 10 cm), h",
+   "value": "9 hours or longer",
+   "quote": "The solidification time of the Mc = 10 cm test blocks was sufficiently long (9 hours or longer).",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "what": "Filled-ratio threshold below which shrinkage cavities are predicted, %",
+   "value": "99.9%",
+   "quote": "threshold of the shrinkage cavities was set as not greater than 99.9%.",
+   "section": 4,
+   "page": 5
+  }
+ ]
+}

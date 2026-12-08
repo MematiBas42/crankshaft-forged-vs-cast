@@ -1,0 +1,173 @@
+{
+ "key": "benedetti2026",
+ "source_file": "sources/txt/B_benedetti2026.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Heavy-section ductile cast iron: pearlitic EN-GJS-600-3 versus a high-silicon solution-strengthened ferritic grade (HSi, between EN-GJS-450-18 and -500-10), specimens from a 300 mm x 520 mm cast cylinder; micro-CT pore statistics, uniaxial R=-1 fatigue of plain and V-notched specimens (opening angle 60-180 deg), SED + extreme-value model separating pore-controlled and notch-controlled initiation.",
+  "quote": "We compare a pearlitic EN-GJS-600–3 (GJS-600–3) and a highsilicon solid solution strengthened ferritic (HSi) DCI, which exhibit different matrix ductility and distinct pore populations.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Heavy-section (wind-turbine/thick-wall) castings, not automotive crankshaft-size sections; one casting per grade; uniaxial R=-1 high-cycle fatigue on machined specimens with internal micro-shrinkage only; surface-connected defects, residual stress, as-cast surface, multiaxial/variable loading and environment are outside scope.",
+   "quote": "The study addresses uniaxial HCF by considering internal micro­shrinkage pores; surface-connected defects, residual stresses, and environmental effects remain outside scope.",
+   "page": 12
+  },
+  {
+   "claim": "The pore/notch regime boundary is idealized as sharp although the physical transition is gradual and stochastic.",
+   "quote": "The current implementation uses a sharp regime boundary for clarity, whereas the physical transition is stochastic and progressive.",
+   "page": 12
+  },
+  {
+   "claim": "Internal cross-reference error: conclusion 5 calls Fig. 12 the design map, but the text identifies Fig. 13 as the design map (Fig. 12 shows HSi fracture surfaces). The measured UTS of the 'GJS-600-3' (485 MPa) is far below the grade's nominal 600 MPa class, which the authors attribute to thick-section ductility loss; so results are not representative of standard-grade crank material.",
+   "quote": "it is impor­tant to note that the ultimate tensile strength in thick-section castings is typically lower than the nominal values specified by standards.",
+   "page": 3
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Heavy-section ductile iron unavoidably contains micro-shrinkage porosity (pore sizes up to a few millimeters); macroporosity (cm scale) is detectable by NDT and generally predictable by casting simulation, but micro-shrinkage is not.",
+   "quote": "While macroporosity (on the order of centimeters) can be detected during quality control by non-destructive tests and generally predicted by casting simulation software, micro shrinkage porosity,",
+   "section": 4,
+   "page": 1
+  },
+  {
+   "claim": "Commercial casting simulation predicts macroporosity but fails to predict the onset of microporosity because it relies on simplified thermal analyses and semi-empirical criteria (e.g. Niyama, calibrated on steel).",
+   "quote": "commercial casting simulation software, while effective in predicting macroporosity, fails to predict the onset of microporosity [13].",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Foundry measures (chillers, exothermic sleeves, optimized feeding, melt treatment/inoculation) mitigate but cannot completely prevent micro-porosity in heavy castings.",
+   "quote": "Foundry practices, including the use of chillers, exothermic sleeves, optimized feeding systems and proper melt treatment and inoculation can mitigate microporosity but cannot completely prevent its",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Micro-pores are preferential fatigue initiation sites; the cited work reports they can lower the fatigue strength of ductile iron by as much as 40 % versus pore-free material.",
+   "quote": "Experimental evidence has demonstrated that their presence can reduce the fatigue strength of ductile irons by as much as 40 % compared to pore-free material [17].",
+   "section": 6,
+   "secondary_of": "Benedetti et al. (ref. 17 of this paper)",
+   "page": 2
+  },
+  {
+   "claim": "CT shows the pearlitic grade has fewer but larger, smoother pores; the HSi ferritic grade has many smaller, more irregular pores whose largest members are smaller, giving lower pore sensitivity.",
+   "quote": "the pearlitic GJS-600–3 contains relatively few but larger pores with random spatial locations, whereas the ferritic HSi contains many smaller pores distributed more uniformly throughout the volume.",
+   "section": 4,
+   "page": 3
+  },
+  {
+   "claim": "Crack initiation switches from shrinkage pores (plain and mildly notched specimens) to the notch root (sharp V-notches); at 160 deg opening angle both occur (mixed regime).",
+   "quote": "SEM fractography on representative specimens confirms that shrinkage pores are the preferred crack-initiation sites in plain and mildly notched conditions for both GJS-600–3 and HSi.",
+   "section": 9,
+   "page": 8
+  },
+  {
+   "claim": "Ranking of fatigue limit reverses with notch severity: the pearlitic grade is better with sharp notches, the high-silicon ferritic grade is better for plain or blunt geometries with large highly stressed volumes, because of pore tolerance.",
+   "quote": "(i) Under sharp notches (small EB-HSV), GJS600–3 outperforms HSi because intrinsic matrix strength dominates.",
+   "section": 6,
+   "page": 12
+  },
+  {
+   "claim": "Simplified design rule: fatigue strength = intrinsic fatigue limit / max(Kf,N, Kf,P), calibrated from two sharp-notch S-N curves and one plain S-N curve (about 12 specimens each at four stress levels).",
+   "quote": "each of the three required fatigue limits—the plain specimen and the two sharp-notched geometries—can be determined from a compact S–N subset consisting of 12 specimens tested at four stress levels",
+   "section": 6,
+   "page": 10
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Static properties of heavy-section GJS-600-3 (first) and HSi (second): UTS (MPa), total elongation (%), Brinell hardness HB",
+   "value": "485, 482, 2.1, 12.0, 198, 176",
+   "quote": "σy,0.2 (MPa) 363 ± 8 376 ± 8 0.009 0.009 UTS (MPa) 485 ± 15 482 ± 7 0.52 0.06 εf (%) 2.1 ± 0.5 12.0 ± 3.1 0.02 0.02 HB 198 ± 4 176 ± 4",
+   "section": 5,
+   "page": 3
+  },
+  {
+   "what": "0.2 % yield stress of GJS-600-3 and HSi (MPa)",
+   "value": "363, 376",
+   "quote": "σy,0.2 (MPa) 363 ± 8 376 ± 8 0.009 0.009 UTS (MPa) 485 ± 15 482 ± 7",
+   "section": 5,
+   "page": 3
+  },
+  {
+   "what": "Plain-specimen fatigue strength at 5 x 10^6 cycles, R=-1: GJS-600-3 and HSi (MPa); intrinsic (pore-free) fatigue strength (MPa); SED control radius R1 (mm); pore sensitivity",
+   "value": "161, 191, 277, 235, 0.15, 0.16",
+   "quote": "161 ± 10 191 ± 16 277 ± 25 235 ± 25 0.15 0.16 High Low",
+   "section": 6,
+   "page": 6
+  },
+  {
+   "what": "Casting from which specimens were cut: cylinder diameter (mm) and height (mm), cooled like a thick-walled casting",
+   "value": "300, 520",
+   "quote": "All the tested specimens were extracted from a large cast cylinder with 300 mm diameter and 520 mm height",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "CT scanned volumes: GJS-600-3 and HSi (mm3)",
+   "value": "504, 650",
+   "quote": "analyzing a scanned volume V0 = 504 mm3 and V0 = 650 mm3 in GJS-600–3 and HSi, respectively.",
+   "section": 4,
+   "page": 3
+  },
+  {
+   "what": "CT voxel size (um)",
+   "value": "5.8",
+   "quote": "The voxel size was set equal to 5.8 μm.",
+   "section": 4,
+   "page": 3
+  },
+  {
+   "what": "Maximum graphite nodule Feret diameter from CT: GJS-600-3 and HSi (um); pores smaller than this are treated as not notch-relevant",
+   "value": "160, 67",
+   "quote": "The maximum dF,nodule assessed by analyzing the data coming from the CT scans are equal to 160 µm for the GJS-600–3 grade, and 67 µm for the HSi grade.",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "what": "Notch opening angle at which GJS-600-3 switches from notch- to pore-controlled initiation (deg)",
+   "value": "160",
+   "quote": "For GJS-600–3, the data follow the notch-controlled branch at small and intermediate opening angles and cross to the pore-controlled branch at ~ 160◦",
+   "section": 6,
+   "page": 7
+  },
+  {
+   "what": "Highly stressed volume (EB-HSV) of the plain specimens, 14 mm gauge diameter and 50 mm gauge length (mm3)",
+   "value": "7696.9",
+   "quote": "plain specimens (diameter 14 mm, gauge length 50 mm), corresponding to an EB-HSV of 7696.9 mm3.",
+   "section": 6,
+   "page": 7
+  },
+  {
+   "what": "Number of random pore configurations analysed by FE: GJS-600-3 and HSi",
+   "value": "200, 40",
+   "quote": "In total, 200 GJS-600–3 and 40 HSi randomly embedded pore configurations were analyzed in a plain specimen with a 14 mm gauge diameter.",
+   "section": 6,
+   "page": 6
+  },
+  {
+   "what": "V-notch geometry: sharpest notch opening angle (deg) and root radius (mm)",
+   "value": "60, 0.2",
+   "quote": "sharp V-notched specimens (60◦ opening angle, root radius R = 0.2 mm), which represent the most severe notch condition investigated.",
+   "section": 6,
+   "page": 4
+  },
+  {
+   "what": "Cumulative probability used for maximum expected pore size in the highly stressed volume",
+   "value": "0.99",
+   "quote": "the maximum expected pore size is taken at F = 0.99, and the volume V is defined as the highly stressed volume (HSV).",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "what": "Murakami defect shape factor Y used in the Kitagawa-Takahashi appendix: internal and surface-breaking defects",
+   "value": "0.5, 0.65",
+   "quote": "where Y is the defect shape factor (0.5 for internal defects and 0.65 for surface-breaking defects)",
+   "section": 6,
+   "secondary_of": "Murakami",
+   "page": 13
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "ahsan2016": {
+  "txt": "sources/txt/A_ahsan2016.txt",
+  "year": 2016,
+  "type": "journal",
+  "peer": true
+ },
+ "aliakbari2018": {
+  "txt": "sources/txt/B_aliakbari2018.txt",
+  "year": 2018,
+  "type": "failure analysis case study (diesel crankshaft)",
+  "peer": true
+ },
+ "benedetti2017": {
+  "txt": "sources/txt/B_benedetti2017.txt",
+  "year": 2017,
+  "type": "experimental study (ductile iron fatigue, crack growth, toughness)",
+  "peer": true
+ },
+ "benedetti2026": {
+  "txt": "sources/txt/B_benedetti2026.txt",
+  "year": 2026,
+  "type": "experimental study (shrinkage porosity, extreme-value defect statistics, fatigue limit)",
+  "peer": true
+ },
+ "castro2025": {
+  "txt": "sources/txt/W_castro2025.txt",
+  "year": 2025,
+  "type": "journal",
+  "peer": true
+ },
+ "cekici2025": {
+  "txt": "sources/txt/C_cekici2025.txt",
+  "year": 2025,
+  "type": "journal article",
+  "peer": true
+ },
+ "cevik2012": {
+  "txt": "sources/txt/A_cevik2012.txt",
+  "year": 2012,
+  "type": "thesis",
+  "peer": false
+ },
+ "ciceri2010": {
+  "txt": "sources/txt/D_ciceri2010.txt",
+  "year": 2010,
+  "type": "conference paper",
+  "peer": true
+ },
+ "ciupitu2015": {
+  "txt": "sources/txt/D_ciupitu2015.txt",
+  "year": 2015,
+  "type": "journal",
+  "peer": true,
+  "tier": "low (regional journal); industrial plant data from OMTAS"
+ },
+ "dalquist2004": {
+  "txt": "sources/txt/D_dalquist2004.txt",
+  "year": 2004,
+  "type": "conference paper",
+  "peer": true
+ },
+ "deguchi2017": {
+  "txt": "sources/txt/B_deguchi2017.txt",
+  "year": 2017,
+  "type": "experimental/modelling (area-parameter, casting defects, ductile iron)",
+  "peer": true
+ },
+ "farrahi2011": {
+  "txt": "sources/txt/B_farrahi2011.txt",
+  "year": 2011,
+  "type": "failure analysis case study (ductile iron crankshaft)",
+  "peer": true
+ },
+ "fatemi2007": {
+  "txt": "sources/txt/fatemi2007summary.txt",
+  "year": 2007,
+  "type": "report",
+  "peer": false
+ },
+ "ficak2024": {
+  "txt": "sources/txt/D_materials2024.txt",
+  "year": 2024,
+  "type": "journal review (open access)",
+  "peer": true
+ },
+ "fonte2015": {
+  "txt": "sources/txt/B_fonte2015.txt",
+  "year": 2015,
+  "type": "failure analysis case study (steel diesel crankshaft)",
+  "peer": true
+ },
+ "futas2024": {
+  "txt": "sources/txt/W_futas2024.txt",
+  "year": 2024,
+  "type": "journal",
+  "peer": true
+ },
+ "ghule2017": {
+  "txt": "sources/txt/A_ghule2017.txt",
+  "year": 2017,
+  "type": "journal",
+  "peer": true
+ },
+ "groover2010": {
+  "txt": null,
+  "year": 2010,
+  "type": "book",
+  "peer": true
+ },
+ "groza2018": {
+  "txt": "sources/txt/B_groza2018.txt",
+  "year": 2018,
+  "type": "experimental/modelling (surface discontinuities, nodular iron)",
+  "peer": true
+ },
+ "gutowski2009": {
+  "txt": "sources/txt/D_gutowski2009.txt",
+  "year": 2009,
+  "type": "journal article",
+  "peer": true
+ },
+ "hawryluk2022": {
+  "txt": "sources/txt/D_induction2022.txt",
+  "year": 2022,
+  "type": "journal article (open access)",
+  "peer": true
+ },
+ "inoue2020": {
+  "txt": "sources/txt/C_inoue2020.txt",
+  "year": 2020,
+  "type": "journal article",
+  "peer": true
+ },
+ "jiregna2020": {
+  "txt": "sources/txt/A_jiregna2020.txt",
+  "year": 2020,
+  "type": "journal",
+  "peer": true
+ },
+ "jones2007": {
+  "txt": "sources/txt/W_jones2007.txt",
+  "year": 2007,
+  "type": "thesis",
+  "peer": false
+ },
+ "kakade2015": {
+  "txt": "sources/txt/A_kakade2015.txt",
+  "year": 2015,
+  "type": "journal",
+  "peer": true
+ },
+ "kandrotaite2018": {
+  "txt": "sources/txt/C_kandrotaite2018.txt",
+  "year": 2018,
+  "type": "journal article",
+  "peer": true
+ },
+ "kousadikar2014": {
+  "txt": "sources/txt/A_kousadikar2014.txt",
+  "year": 2014,
+  "type": "journal",
+  "peer": true
+ },
+ "kubo2015": {
+  "txt": "sources/txt/C_kubo2015.txt",
+  "year": 2015,
+  "type": "conference paper (peer-reviewed proceedings, MCWASP XIV)",
+  "peer": true
+ },
+ "kumar2021": {
+  "txt": "sources/txt/C_kumar2021.txt",
+  "year": 2021,
+  "type": "review (conference proceedings)",
+  "peer": true
+ },
+ "kumaran_nd": {
+  "txt": "sources/txt/D_ngaile2006.txt",
+  "year": null,
+  "type": "technical report (FIERF)",
+  "peer": false
+ },
+ "liu2015": {
+  "txt": "sources/txt/C_liu2015.txt",
+  "year": 2015,
+  "type": "journal article (open-access, modest rigor; machine-translated wording)",
+  "peer": true
+ },
+ "miyamoto2018": {
+  "txt": "sources/txt/C_miyamoto2018.txt",
+  "year": 2018,
+  "type": "journal article",
+  "peer": true
+ },
+ "montazersadgh2007": {
+  "txt": "sources/txt/montazersadgh2007report.txt",
+  "year": 2007,
+  "type": "report",
+  "peer": false
+ },
+ "pervan2026": {
+  "txt": "sources/txt/A_pervan2026.txt",
+  "year": 2026,
+  "type": "journal",
+  "peer": true
+ },
+ "quraishi2012": {
+  "txt": "sources/txt/A_quraishi2012.txt",
+  "year": 2012,
+  "type": "journal",
+  "peer": true
+ },
+ "ronchei2023": {
+  "txt": "sources/txt/W_ronchei2023.txt",
+  "year": 2023,
+  "type": "journal",
+  "peer": true
+ },
+ "shi2020": {
+  "txt": "sources/txt/B_shi2020.txt",
+  "year": 2020,
+  "type": "experimental study (NDT of forged crankshaft)",
+  "peer": true
+ },
+ "shi2023": {
+  "txt": "sources/txt/A_shi2023.txt",
+  "year": 2023,
+  "type": "journal",
+  "peer": true
+ },
+ "siwiec2020": {
+  "txt": "sources/txt/C_siwiec2020.txt",
+  "year": 2020,
+  "type": "conference paper (peer-reviewed proceedings)",
+  "peer": true
+ },
+ "skubisz2011": {
+  "txt": "sources/txt/C_skubisz2011.txt",
+  "year": 2011,
+  "type": "journal article",
+  "peer": true
+ },
+ "skubisz2016": {
+  "txt": "sources/txt/C_skubisz2016.txt",
+  "year": 2016,
+  "type": "journal article",
+  "peer": true
+ },
+ "turek2025": {
+  "txt": "sources/txt/D_materials2025.txt",
+  "year": 2025,
+  "type": "journal review (open access)",
+  "peer": true
+ },
+ "wang2022": {
+  "txt": "sources/txt/W_wang2022.txt",
+  "year": 2022,
+  "type": "journal",
+  "peer": true
+ },
+ "weber2023": {
+  "txt": "sources/txt/W_weber2023.txt",
+  "year": 2023,
+  "type": "journal",
+  "peer": true
+ },
+ "wei2025": {
+  "txt": "sources/txt/A_plos2025.txt",
+  "year": 2025,
+  "type": "journal",
+  "peer": true
+ },
+ "williams2007": {
+  "txt": "sources/txt/williams2007report.txt",
+  "year": 2007,
+  "type": "report",
+  "peer": false
+ },
+ "zosch2016": {
+  "txt": "sources/txt/B_zosch2016.txt",
+  "year": 2016,
+  "type": "conference paper (NDT)",
+  "peer": true
+ },
+ "nakamura2026": {
+  "txt": "sources/txt/W_nakamura2026.txt",
+  "year": 2026,
+  "type": "journal",
+  "peer": true,
+  "tier": "MDPI Lubricants; industrial line data (Nissan)"
+ }
+}

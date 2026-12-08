@@ -1,0 +1,85 @@
+@page {
+  size: A4;
+  margin: 22mm 20mm 22mm 20mm;
+  @top-left { content: "ME361 – Manufacturing Processes"; font: 8pt 'DejaVu Sans', sans-serif; color: #555; }
+  @top-right { content: string(section, start); font: 8pt 'DejaVu Sans', sans-serif; color: #555; }
+  @bottom-left { content: "Forged vs cast crankshafts"; font: 8pt 'DejaVu Sans', sans-serif; color: #555; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt 'DejaVu Sans', sans-serif; color: #222; }
+}
+@page :first {
+  margin: 18mm 20mm 18mm 20mm;
+  @top-left { content: normal; }
+  @top-right { content: normal; }
+  @bottom-left { content: normal; }
+  @bottom-right { content: normal; }
+}
+html { font-family: 'Liberation Serif', 'Times New Roman', serif; font-size: 11pt; line-height: 1.35; color: #111; }
+body { margin: 0; }
+.runhead { display: none; }
+h2 { string-set: section content(); }
+p { margin: 0 0 6pt 0; text-align: justify; hyphens: auto; orphans: 3; widows: 3; }
+h1 { font: 700 17pt/1.25 'DejaVu Serif', serif; margin: 0 0 4pt 0; text-align: left; }
+h2 { font: 700 12.5pt/1.3 'DejaVu Sans', sans-serif; margin: 16pt 0 6pt 0; page-break-after: avoid; }
+h3 { font: italic 700 11pt/1.3 'Liberation Serif', serif; margin: 11pt 0 4pt 0; page-break-after: avoid; }
+.titleblock { border-bottom: 1.2pt solid #222; padding-bottom: 8pt; margin-bottom: 12pt; }
+.titleblock .course { font: 9pt 'DejaVu Sans', sans-serif; color: #444; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 6pt; }
+.titleblock .meta { font: 9.5pt 'DejaVu Sans', sans-serif; color: #222; margin: 6pt 0 0 0; text-align: left; line-height: 1.5; }
+.abstract { margin: 6pt 0 10pt 0; padding: 6pt 10pt; background: #f4f4f4; font-size: 10pt; }
+.abstract p { margin: 0; }
+table { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt 0; font: 8pt/1.3 'DejaVu Sans', sans-serif; page-break-inside: auto; }
+th { background: #e8e8e8; text-align: left; font-weight: 700; }
+th, td { border: .5pt solid #888; padding: 2.5pt 4pt; vertical-align: top; text-align: left; hyphens: manual; }
+tr { page-break-inside: avoid; }
+caption, .tcap { font: italic 9pt 'Liberation Serif', serif; text-align: left; margin: 8pt 0 2pt 0; color: #222; page-break-after: avoid; }
+figure { margin: 8pt 0 10pt 0; text-align: center; page-break-inside: avoid; }
+figure img { max-width: 100%; }
+figcaption { font: italic 9pt 'Liberation Serif', serif; text-align: left; margin-top: 3pt; }
+.ref { font-size: 9.5pt; line-height: 1.3; padding-left: 1.27cm; text-indent: -1.27cm; margin: 0 0 4pt 0; text-align: left; hyphens: manual; overflow-wrap: anywhere; }
+em { font-style: italic; }
+code { font-family: 'DejaVu Sans Mono', monospace; font-size: 9pt; }
+sub, sup { line-height: 0; font-size: 75%; }
+.eq { position: relative; text-align: center; margin: 6pt 0 8pt 0; page-break-inside: avoid; }
+.eq .ebody { display: inline-block; font-style: normal; }
+.eq .enum { position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 10pt; }
+.eq .ecite { font-size: 9pt; color: #333; margin-right: 4pt; }
+.frac { display: inline-block; vertical-align: -0.55em; text-align: center; margin: 0 2pt; }
+.frac > span { display: block; padding: 0 2pt; line-height: 1.25; }
+.frac > span.den { border-top: .6pt solid #111; padding-top: 1pt; }
+.frac > span:first-child { padding-bottom: 1.5pt; }
+.tnote { font-size: 8pt; line-height: 1.3; margin: -4pt 0 10pt 0; color: #222; }
+
+/* ---- ME361 additions ---- */
+.cover { page-break-after: always; text-align: center; height: 255mm; position: relative; }
+.cover-unit { font: 11pt/1.45 'DejaVu Sans', sans-serif; color: #222; margin-top: 8mm; }
+.cover-course { font: 10pt 'DejaVu Sans', sans-serif; color: #444; text-transform: uppercase; letter-spacing: .06em; margin-top: 10mm; }
+.cover-title { font: 700 20pt/1.3 'DejaVu Serif', serif; color: #111; margin: 9mm 6mm 0 6mm; }
+.cover-img { width: 130mm; margin-top: 10mm; }
+.cover-meta { position: absolute; bottom: 0; left: 0; right: 0; font: 10.5pt/1.5 'DejaVu Sans', sans-serif; color: #222; }
+.cover-meta p { text-align: center; margin: 0 0 4mm 0; }
+.toc { page-break-before: always; }
+.toc h2, .nomen h2 { margin-top: 0; }
+.toc-list { list-style: none; padding: 0; margin: 0 0 6pt 0; font: 10pt/1.6 'Liberation Serif', serif; }
+.toc-list a { color: #111; text-decoration: none; }
+.toc-list a::after { content: leader('.') target-counter(attr(href), page); }
+.toc-small { font-size: 9pt; line-height: 1.45; }
+.toc-sub { margin: 8pt 0 2pt 0; font-size: 10pt; }
+.nomen { margin-top: 10pt; }
+.nomen table { font-size: 8.5pt; }
+h2#s1 { page-break-before: always; }
+h2#sappa, h2#sref { page-break-before: always; }
+.small-table table { font-size: 7pt; }
+.small-table td, .small-table th { padding: 1.5pt 3pt; }
+
+a { color: inherit; text-decoration: none; }
+
+/* booktabs */
+table { border-top: 1.1pt solid #111; border-bottom: 1.1pt solid #111; }
+th { background: none; border: none; border-bottom: .6pt solid #111; }
+td { border: none; }
+tr + tr td { border-top: .25pt solid #d0d0d0; }
+
+@page land { size: A4 landscape; margin: 12mm 14mm 14mm 14mm; }
+.landscape { page: land; page-break-before: always; }
+.landscape h2 { margin-top: 0; }
+img.drawing-full { height: 160mm; width: auto; display: block; margin: 0 auto; }
+figure img[src$="drawing_views.svg"] { width: 100%; }

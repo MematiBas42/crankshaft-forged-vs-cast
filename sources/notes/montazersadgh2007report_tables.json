@@ -1,0 +1,168 @@
+{
+ "key": "montazersadgh2007report",
+ "source_file": "sources/txt/montazersadgh2007report.pdf",
+ "retrieved_from": "https://web.archive.org/web/20100814083754id_/http://www.forging.org/FIERF/pdf/CrankshaftProjectreportIIAug2007.pdf",
+ "note": "Tables are images in the PDF; values transcribed from rendered pages (sources/img/r2_p*.png). Nallicheri et al. (1991) data is cited secondarily: 'as cited in Montazersadgh & Fatemi, 2007'.",
+ "nallicheri1991_as_cited": {
+  "part": {
+   "weight_lb": 32.6,
+   "weight_kg": 14.79,
+   "page_pdf": 166,
+   "page_printed": 143
+  },
+  "table_5_2_forged_by_factor_usd": {
+   "materials": 14.11,
+   "tool": 1.37,
+   "energy": 1.34,
+   "labor": 13.75,
+   "capital": 10.97,
+   "maintenance": 2.48,
+   "tax": 0.74,
+   "insurance": 0.62,
+   "building": 0.29,
+   "credit": -0.16,
+   "total": 45.51,
+   "page_printed": 141
+  },
+  "table_5_3_forged_by_process_usd": {
+   "building": 0.29,
+   "raw_material": 13.49,
+   "heating": 3.36,
+   "sizing": 0.62,
+   "pre_forming": 1.2,
+   "forging": 1.89,
+   "trimming": 0.48,
+   "coining": 0.16,
+   "heat_treating": 1.58,
+   "shot_blast": 0.13,
+   "inspection": 0.87,
+   "machining": 21.43,
+   "total": 45.51,
+   "machining_pct": 47.1,
+   "page_printed": 142
+  },
+  "table_5_7_forged_assumptions": {
+   "material": "Hot rolled steel bar (4130)",
+   "die_life_parts": 15000,
+   "material_cost_usd_per_lb": 0.22,
+   "forging_impressions": 2,
+   "cavities_per_impression": 1,
+   "maintenance_pct": 4,
+   "building_area_sqft": 25000,
+   "page_printed": 143
+  },
+  "table_5_8_microalloy_assumptions": {
+   "material": "Microalloy steel",
+   "die_life_parts": 20000,
+   "material_cost_usd_per_lb": 0.25,
+   "forging_impressions": 2,
+   "cavities_per_impression": 1,
+   "maintenance_pct": 4,
+   "building_area_sqft": 25000,
+   "page_printed": 144
+  },
+  "table_5_9_fully_machined_usd": {
+   "routes": [
+    "cast",
+    "forged",
+    "microalloy",
+    "ADI"
+   ],
+   "variable": [
+    26.79,
+    28.08,
+    26.56,
+    31.09
+   ],
+   "fixed": [
+    12.04,
+    17.4,
+    11.6,
+    18.03
+   ],
+   "forming": [
+    23.26,
+    23.74,
+    22.83,
+    25.87
+   ],
+   "machining": [
+    15.56,
+    21.74,
+    18.32,
+    23.26
+   ],
+   "materials": [
+    17.44,
+    13.99,
+    15.06,
+    16.02
+   ],
+   "tooling": [
+    2.76,
+    3.54,
+    2.9,
+    3.84
+   ],
+   "labor": [
+    6.69,
+    12.54,
+    10.33,
+    12.09
+   ],
+   "capital": [
+    7.33,
+    10.34,
+    8.73,
+    11.32
+   ],
+   "maintenance": [
+    1.72,
+    2.27,
+    1.91,
+    2.56
+   ],
+   "other": [
+    2.88,
+    2.89,
+    2.22,
+    3.29
+   ],
+   "total": [
+    38.83,
+    45.48,
+    41.15,
+    49.13
+   ],
+   "page_printed": 144
+  },
+  "figure_2_30": "Finished piece cost vs annual volume 0.1-1.7 million/yr; ordering ADI > forged > microalloyed > nodular cast at all volumes; curves flatten above ~0.4 million/yr (page_printed 52). Digitised values not used as data."
+ },
+ "pichard1993_as_cited_table_5_5_bending_moment_Nm": {
+  "ductile_iron_as_cast_no_treatment": 1500,
+  "alloyed_ductile_iron_QT_ion_nitrided_4h": 2230,
+  "ductile_iron_as_cast_fillet_rolled_8000N": 2935,
+  "1042_QT_ion_nitrided_4h": 3480,
+  "35MV7_cc_fillet_rolled_9000N": 3715,
+  "35MV7_cc_fillet_rolled_12000N": 4472,
+  "35MV7_cc_ion_nitrided_4h": 4660,
+  "32CDV13_QT_ion_nitrided_7h": 5170,
+  "page_printed": 143
+ },
+ "table_4_1_density_kg_m3": {
+  "forged_steel": 7833,
+  "cast_iron": 7197,
+  "E_GPa": {
+   "forged_steel": 221,
+   "cast_iron": 178
+  }
+ },
+ "measured_mass_kg": {
+  "forged_steel": 3.8,
+  "cast_iron": 3.58
+ },
+ "geometry_drawings": {
+  "forged_fig_4_5_page_pdf": 118,
+  "cast_fig_4_6_page_pdf": 119
+ }
+}

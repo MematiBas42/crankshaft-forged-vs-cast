@@ -1,0 +1,97 @@
+{
+ "key": "kubo2015",
+ "source_file": "sources/txt/C_kubo2015.txt",
+ "paper_type": "modelling",
+ "tier": "primary",
+ "scope": {
+  "claim": "Modelling plus experiment: multi-scale (macro FEM, meso CAFE, micro MCAFE) simulation of shrinkage and graphite-nodule structure in ductile iron plate castings (15 and 25 mm test plates, composition equivalent to FCD 450, 0.5 and 1.0% rare earth), compared with cast specimens.",
+  "quote": "A specimen which is equivalent to FCD 450 with the amount of rare earth (0.5% and 1.0%) is considered.",
+  "page": 2
+ },
+ "limitations": [
+  {
+   "claim": "Simple 15 and 25 mm plates with rare-earth additions; no crankshaft geometry, no mechanical properties, and pouring/mould practice is only a single assumed temperature.",
+   "quote": "The mold is designed to produce two test pieces with 15 and 25 mm in thickness.",
+   "page": 2
+  },
+  {
+   "claim": "Agreement of simulation with experiment is described as qualitative; volume of shrinkage was measured by Archimedes method but numerical values are only in Fig. 5, and nodule data only in Fig. 7.",
+   "quote": "The calculated results qualitatively agree with the experimental results.",
+   "page": 4
+  },
+  {
+   "claim": "Nucleation parameters of the micro model were fitted to the observed nodule number, so nodule count is calibrated rather than predicted.",
+   "quote": "Then the graphite nodule number was given by optimizing the parameters of the nucleation density of the graphite particles.",
+   "page": 6
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Rare earth reduces shrinkage defects in ductile iron; at 1.0% RE the 25 mm plate was sound in both experiment and simulation, whereas 0.5% RE left a centre shrinkage defect.",
+   "quote": "In the experimental specimen with 1.0% of rare earth elements, the shrinkage defect was completely avoided.",
+   "section": 4,
+   "page": 4
+  },
+  {
+   "claim": "Reduced shrinkage is explained by graphite-expansion (volume growth) during solidification, which depends on cooling rate and RE.",
+   "quote": "A possible explanation for the reduction of shrinkage is that the addition of rare earth promotes expansion of castings due to the graphite formation, which is related to cooling rate.",
+   "section": 4,
+   "page": 2
+  },
+  {
+   "claim": "Thinner plate (15 mm), cooling faster, has more graphite nodules and smaller nodules than the 25 mm plate regardless of RE content.",
+   "quote": "The number of graphite nodule in the test piece of 15mm thickness was larger than that in the test piece of 25mm thickness regardless of amount of rare earth.",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "claim": "Graphite area ratio is about 9-10% in both simulation and experiment, slightly higher in the 25 mm plate.",
+   "quote": "The graphite area ratio ranged from 9 to 10% in both the calculated result and the experimental one.",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "claim": "Rare earth is added routinely to ductile iron but is costly and resource-limited compared with Mg, motivating prediction of its effect on shrinkage.",
+   "quote": "the resources of rare earth element are limited and the cost is relatively high, comparing to that of magnesium.",
+   "section": 2,
+   "page": 2
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Assumed pouring temperature of ductile iron in the FEM model, deg C (units as written: C)",
+   "value": "1350",
+   "quote": "It is assumed that molten cast iron (1350C) is assumed to be poured into mold.",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Rare-earth contents compared, %",
+   "value": "0.5% and 1.0%",
+   "quote": "A specimen which is equivalent to FCD 450 with the amount of rare earth (0.5% and 1.0%) is considered.",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Test-plate thicknesses, mm",
+   "value": "15 and 25",
+   "quote": "The mold is designed to produce two test pieces with 15 and 25 mm in thickness.",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Graphite area ratio range (experiment and simulation), %",
+   "value": "9 to 10%",
+   "quote": "The graphite area ratio ranged from 9 to 10% in both the calculated result and the experimental one.",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "what": "Macro-scale FEM mesh size, mm (meso CAFE 200 um and micro MCAFE 2 um meshes are given in later sections)",
+   "value": "approximately 3mm",
+   "quote": "The mesh size is approximately 3mm.",
+   "section": 2,
+   "page": 2
+  }
+ ]
+}

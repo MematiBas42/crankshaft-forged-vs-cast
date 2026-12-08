@@ -1,0 +1,112 @@
+{
+ "key": "kousadikar2014",
+ "source_file": "sources/txt/A_kousadikar2014.txt",
+ "paper_type": "experimental",
+ "tier": "secondary",
+ "scope": {
+  "claim": "38MnVS6 microalloyed forging steel taken from a forged, machined crankshaft: R.R. Moore rotating-bending fatigue (R=-1, DIN 50113) on specimens along and transverse to grain flow; fatigue crack growth on CT specimens at R=0.1, 0.2, 0.5.",
+  "quote": "The set of rotating bending fatigue test specimens and compact tension (CT) specimens were prepared from forged, machined crankshaft along different orientation from crankpin and other sections of",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "IJERT venue; steel only (no cast iron comparison); small sample (12 S-N specimens), single heat. Run-out definition printed as '5 x 10 6 million cycles', a units slip (5x10^6 cycles is meant).",
+   "quote": "The stress level at which three or more specimens run out 5 x 10 6 million cycles was considered as fatigue strength of that material.",
+   "page": 2
+  },
+  {
+   "claim": "Fatigue strength is a run-out threshold from 12 specimens only, so the 420/380 MPa values are coarse estimates without scatter.",
+   "quote": "12 no. of specimens were tested as per S-N approach.",
+   "page": 2
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Specimens along grain flow (fillet) have higher fatigue strength than transverse (pin, main bearing) specimens.",
+   "section": 6,
+   "quote": "The graph shows that, the specimens taken along grain flow direction (i.e. fillet) shows fatigue strength 420Mpa and the specimen taken transverse to grain flow direction (i.e.",
+   "page": 3
+  },
+  {
+   "claim": "Authors conclude fillet-area (grain-flow-parallel) material is 9-10% stronger in fatigue than transverse material; supports grain-flow argument for forged cranks.",
+   "section": 4,
+   "quote": "shows 9-10% more endurance strength than the specimens taken from transverse grain flow direction i.e. from pin and main bearing area.",
+   "page": 4
+  },
+  {
+   "claim": "Fatigue crack growth rate increases with stress ratio R.",
+   "section": 6,
+   "quote": "The crack growth rate for 38MnVS6 micro alloyed steel grade material taken from forged and machined crankshaft shows that, as stress ratio R increases, fatigue crack growth rate also increases.",
+   "page": 4
+  },
+  {
+   "claim": "Paris-law slope m rises and C falls with R.",
+   "section": 9,
+   "quote": "value of the slope m increases with increase in stress ratio R and value of C decreases.",
+   "page": 4
+  },
+  {
+   "claim": "Fractography: striations in pre-crack zone, void nucleation at larger inclusions, dimple rupture at final region.",
+   "section": 9,
+   "quote": "The region 3 [C] shows dimple rupture which is sign of ductile fracture that occurs through the formation and coalescence of micro-voids along the fracture path",
+   "page": 4
+  },
+  {
+   "claim": "Microalloyed steels are an economical alternative to medium-carbon steels for crankshafts.",
+   "section": 3,
+   "quote": "Micro alloyed steels have been gaining popularity as an economical alternative to the medium carbon steel.",
+   "page": 1
+  }
+ ],
+ "numbers": [
+  {
+   "what": "38MnVS6 yield strength then UTS (MPa), E (GPa)",
+   "value": "550 MPa; 880 MPa; 210 GPa",
+   "section": 5,
+   "quote": "strength (MPa) 38MnVS6 210 0.3 550 880",
+   "page": 2
+  },
+  {
+   "what": "Fatigue strength, rotating bending R=-1, along grain flow (fillet), MPa",
+   "value": "420 MPa",
+   "section": 6,
+   "quote": "specimens taken along grain flow direction (i.e. fillet) shows fatigue strength 420Mpa",
+   "page": 3
+  },
+  {
+   "what": "Fatigue strength, rotating bending R=-1, transverse to grain flow (pin/main bearing), MPa",
+   "value": "380 MPa",
+   "section": 6,
+   "quote": "transverse to grain flow direction (i.e. pin, main bearings) shows endurance strength 380Mpa.",
+   "page": 3
+  },
+  {
+   "what": "Paris exponent m at R=0.1, 0.2, 0.5",
+   "value": "2.531; 2.577; 3.86",
+   "section": 9,
+   "quote": "R=0.1 R=0.2 R=0.5 m 2.531 2.577 3.86",
+   "page": 3
+  },
+  {
+   "what": "Paris constant C at R=0.1, 0.2, 0.5 (da/dN units not stated in text)",
+   "value": "2.259E-8; 2.654E-8; 5.79E-10",
+   "section": 9,
+   "quote": "m 2.531 2.577 3.86 C 2.259E-8 2.654E-8 5.79E-10",
+   "page": 3
+  },
+  {
+   "what": "38MnVS6 chemistry: C, Mn, Si, V (mass %)",
+   "value": "C 0.38; Mn 1.37; Si 0.57; V 0.02",
+   "section": 3,
+   "quote": "0.38 1.37 0.57 0.01 0.027 0.25 0.25 0.04 0.02 0.01 0.02 0.012 0.01 0.02 0.015 0.15",
+   "page": 1
+  },
+  {
+   "what": "CT test conditions: max load N, frequency Hz",
+   "value": "5000 N; 6 Hz",
+   "section": 9,
+   "quote": "All three stress ratio tests were conducted at constant maximum load of 5000[N] and constant frequency of 6 [Hz].",
+   "page": 2
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "key": "fonte2015",
+ "source_file": "sources/txt/B_fonte2015.txt",
+ "paper_type": "failure case",
+ "tier": "primary",
+ "scope": {
+  "claim": "Failure mode analysis of a fractured crankshaft from a 2.0 L boxer diesel engine (150 HP, 350 N m) with an Al-alloy block/bedplate and brazed-in steel bearing shells; failure at about 95,000 km in about 2,000 manufactured engines; visual and SEM examination. Crankshaft material grade is not stated.",
+  "quote": "The present failure has occurred at approximately 2,000 manufactured engines, and after about 95,000 km in service.",
+  "page": 3
+ },
+ "limitations": [
+  {
+   "claim": "The crankshaft material (forged steel vs. cast iron) and its properties are not reported, and no hardness, chemistry, tensile or NDT data are given; the paper is qualitative. The failure root cause lies in the bedplate/steel-shell design, so it gives no crankshaft-material comparison data.",
+   "quote": "Crankshafts are typically manufactured from forged steel, nodular cast iron and austempered ductile iron.",
+   "page": 5
+  },
+  {
+   "claim": "Internal inconsistency in the failed location: crankthrow/crankpin 'No. 3' is used in the text but 'crankweb No. 6' in the figures and conclusions.",
+   "quote": "The crankshaft was found broken at crankthrow No. 3.",
+   "page": 6
+  }
+ ],
+ "findings": [
+  {
+   "claim": "The crankshaft failed by bending fatigue (mode I) at the crankpin-web fillet; the surface shows ratchet marks near initiation, which the authors read as an indication of high stress concentration and bending amplitude growth.",
+   "quote": "In Fig. 4 (c), close to crack initiation, are observed ratchet marks which are an indication of high stress concentration [2,4] at the crankpin-web fillets.",
+   "section": 9,
+   "page": 6
+  },
+  {
+   "claim": "Root cause was not a crankshaft defect: cracked steel bearing shells and cracked aluminium bedplate bridges (inadequate fillet radius, step-like geometry on the shell back) let the main bearing support yield, causing abnormal bending of the crankshaft.",
+   "quote": "The surface crack has nucleated on crankpin-web fillet No. 6 but the root cause was the weakness of two central steel shells and bedplate bridges that has yielded by cracking.",
+   "section": 9,
+   "page": 9
+  },
+  {
+   "claim": "SEM at the shell crack-initiation sites found no material defects or abnormal wear and no beach marks.",
+   "quote": "Material defects and abnormal wear were not found. On the fatigue surface morphology were not observed any beach marks",
+   "section": 9,
+   "page": 8
+  },
+  {
+   "claim": "Crankshaft material defects or main-bearing misalignment were excluded as causes; fatigue was the dominant mechanism.",
+   "quote": "Fatigue is the dominant process of all fractured parts and alternating bending the main mechanism. Material defects or any misalignment of main journal bearings were not found.",
+   "section": 9,
+   "page": 9
+  },
+  {
+   "claim": "General crank-fatigue context: initiation is localized near the crankpin-web or main journal fillets because of high stress concentration, often from a deficient fillet radius or wrong grinding of pin and fillets; fillet rolling induces compressive residual stress.",
+   "quote": "The initiation is much localized and it has origin close to the crankpin-web or main journal fillets due to a high stress concentration frequently as result of a deficient fillet radius or wrong",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "claim": "Fillet rolling and induction hardening are described as beneficial; partial absence of a nitride layer in the fillet reduced fatigue strength in a cited case.",
+   "quote": "Fillet rolling has also traditionally been used to induce compressive residual stresses at the crankshaft fillets, making the process of fillet rolling quite beneficial to fatigue strength reducing",
+   "section": 6,
+   "page": 5
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Service distance at failure (km) and number of engines affected (units produced)",
+   "value": "95,000, 2,000",
+   "quote": "This boxer motor type has frequently had a recurrent failure among 2,000 manufactured motors and after about 95,000 km of service.",
+   "section": 9,
+   "page": 6
+  },
+  {
+   "what": "Engine specification: displacement (cm3), cylinder diameter (mm), max power (HP), max torque (N m)",
+   "value": "2000, 100, 150, 350",
+   "quote": "displacement: 2000 cm3; diameter cylinder: 100 mm; max power: 150 HP; max torque: 350 N·m.",
+   "section": 1,
+   "page": 5
+  },
+  {
+   "what": "Maximum power (kW) at rpm",
+   "value": "112, 3600",
+   "quote": "a maximum power of 112 kW at 3600 rpm",
+   "section": 1,
+   "page": 5
+  },
+  {
+   "what": "Stress growth with engine speed (qualitative factor, as stated)",
+   "value": "four",
+   "quote": "it is noted that the stress increases four times as the engine speed doubles.",
+   "section": 1,
+   "page": 4
+  }
+ ]
+}

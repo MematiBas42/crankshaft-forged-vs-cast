@@ -1,0 +1,105 @@
+{
+ "key": "shi2020",
+ "source_file": "sources/txt/B_shi2020.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Combined ultrasonic testing (single-crystal double-oblique probe, 2.5 MHz) for internal defects and metal magnetic memory (MMM) testing for surface cracks/stress concentration at the R-angle (journal-web fillet) of forged crankshafts of 45 steel (normalized) from Steyr engines; automatic rotating fixture; 50 crankshafts (10 new, 10 used 100,000 km, 30 old) graded by magnetic stress concentration coefficient KM.",
+  "quote": "The tested crankshaft are used in Steyr engine, the material is 45 forged steel, which is a kind of medium carbon steel, the heat treatment process is normalizing.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Forged 45 steel only (no cast iron), small reference reflector is an oil hole, and no minimum detectable defect size, probability of detection or sensitivity figures are given; internal defect 'quantitative' sizing is by distance-amplitude curve equivalent size but no sizes are reported.",
+   "quote": "the equivalent size of the defect was calculated by the distance-amplitude curve method.",
+   "page": 3
+  },
+  {
+   "claim": "The KM grade thresholds (7.5 and 10.5) are empirical from a 50-part population graded by service history, and fatigue-bench verification is described qualitatively (only a single bench-broken shaft, no numbers). The conclusion states 'three grades whose KM thresholds are respectively 7.5 and 10.5' (two thresholds).",
+   "quote": "The detected crankshaft was broken by fatigue bench test to verify the metal magnetic memory testing results.",
+   "page": 5
+  }
+ ],
+ "findings": [
+  {
+   "claim": "The R-angle (crank pin/journal to web fillet) is the stress-concentration area, the weakest region where fatigue cracks occur, and therefore the key inspection area; main failure modes of crankshafts are wear and fatigue fracture.",
+   "quote": "Especially, there is stress concentration at the R-angle of crankshaft journal and crank, which is the weakest area.",
+   "section": 9,
+   "page": 1
+  },
+  {
+   "claim": "Conventional NDT: ultrasonic for hardened layer; eddy current and magnetic particle for surface defects; their need for many probes on complex crank geometry makes them prone to missing or misjudging defects.",
+   "quote": "the eddy current testing and magnetic particle testing are used to detect the superﬁcial defects of crankshaft.",
+   "section": 9,
+   "page": 1
+  },
+  {
+   "claim": "Ultrasonic testing with a special double-oblique probe and curved-surface calibration block reaches defects under the R-angle and avoids shadowing by the oil hole; automatic scanning gave more stable echoes than manual scanning.",
+   "quote": "the results of automatic detection are more stable than those of manual detection.",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "claim": "A surface crack at the R-angle produces a variation peak in the MMM signal, and the gradient K of magnetic field intensity rises where stress concentration or surface defects occur.",
+   "quote": "There will be a variation peak in the metal magnetic memory testing signal when a superﬁcial crack appears at crankshaft R-angle",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "claim": "Bench fatigue fracture started at MMM-detected stress concentration; SEM showed a surface-initiated crack, wear marks, microcracks, secondary cracks and inclusions and holes near the crack.",
+   "quote": "It can be seen that the fatigue crack starts from the material surface, the main crack generates multiple secondary cracks during the propagation process, and there are more inclusions and holes near",
+   "section": 9,
+   "page": 5
+  },
+  {
+   "claim": "KM increases with service damage; shafts graded I (new/normal, safe), II (slight wear, periodic inspection) and III (serious wear or surface crack).",
+   "quote": "the magnetic stress concentration coeﬃcient KM increases with the increase of damage degree in crankshaft",
+   "section": 9,
+   "page": 5
+  }
+ ],
+ "numbers": [
+  {
+   "what": "KM thresholds separating damage grades I/II/III (magnetic stress concentration coefficient, -)",
+   "value": "7.5, 10.5",
+   "quote": "serious wear on the surface or superﬁcial crack, shown in Fig. 8. It may cause serious losses in the application), whose KM thresholds are 7.5 and 10.5.",
+   "section": 9,
+   "page": 5
+  },
+  {
+   "what": "Crankshafts in MMM test (50 total: 10 new, 10 used 100,000 km, 30 old): number of new ones, mileage of normal ones (km), safe-use cycle (km)",
+   "value": "10, 100000, 200000",
+   "quote": "Ten of them are new crankshafts, which are qualiﬁed product and not used. Ten of them are normal crankshafts used for 100000 km, which are within the safe use cycle 200000 km.",
+   "section": 9,
+   "page": 5
+  },
+  {
+   "what": "Ultrasonic probe frequency (MHz)",
+   "value": "2.5",
+   "quote": "the parameters of the probe are 2.5 MHz",
+   "section": 9,
+   "page": 2
+  },
+  {
+   "what": "Ultrasonic probe forward inclination angle and lateral inclination angle (degrees)",
+   "value": "63.4, 30.0",
+   "quote": "the forward inclination angle £ is 63.4 degrees, and the lateral inclination angle º is 30.0 degrees.",
+   "section": 9,
+   "page": 2
+  },
+  {
+   "what": "Detection parameters: gain (dB), sound velocity (m/s), probe zero point (us)",
+   "value": "70, 3870, 2.323",
+   "quote": "gain value was 70 dB, material sound velocity was 3870 m/s, zero point of probe was 2.323 µs",
+   "section": 9,
+   "page": 2
+  },
+  {
+   "what": "Crankshaft rotation speed for automatic ultrasonic scanning (r/min)",
+   "value": "5, 10",
+   "quote": "the rotation speed should be between 5 and 10 r/min.",
+   "section": 9,
+   "page": 2
+  }
+ ]
+}

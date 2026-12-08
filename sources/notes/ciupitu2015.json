@@ -1,0 +1,70 @@
+{
+ "key": "ciupitu2015",
+ "source_file": "sources/txt/D_ciupitu2015.txt",
+ "paper_type": "industrial case study (LCI)",
+ "tier": "secondary-venue, primary plant data",
+ "scope": {
+  "claim": "OMTAS (Kocaeli, Turkey) passenger-car crankshaft hot forging, conventional vs flash-reduced; plant data for mass, flash, heating energy.",
+  "locator": "Introduction p. 452",
+  "quote": "the flash is reduced from 54.0 % to 5.7 %.",
+  "page": 2
+ },
+ "numbers": [
+  {
+   "what": "Net forged crankshaft mass, kg (conventional, flash-reduced)",
+   "value": "7 7",
+   "section": 7,
+   "locator": "Table 1, p. 457",
+   "quote": "Net weight of crankshaft                          kg                      7                          7",
+   "page": 7
+  },
+  {
+   "what": "Gross (billet) mass per crankshaft, kg",
+   "value": "10.8 7.4",
+   "section": 7,
+   "locator": "Table 1, p. 457",
+   "quote": "Gross weight of crankshaft                        kg                    10.8                       7.4",
+   "page": 7
+  },
+  {
+   "what": "Flash ratio, % of net mass",
+   "value": "54 5.7",
+   "section": 7,
+   "locator": "Table 1, p. 457",
+   "quote": "Flash ratio for crankshaft                        %                      54                        5.7",
+   "page": 7
+  },
+  {
+   "what": "Average induction heating energy, kWh per kg steel heated",
+   "value": "0.440 0.465",
+   "section": 7,
+   "locator": "Table 1, p. 457",
+   "quote": "The average heating energy                     kWh/kg                  0.440                      0.465\n        consumption for steel forging",
+   "page": 7
+  },
+  {
+   "what": "Forging cycle time, s per crankshaft; annual production",
+   "value": "35",
+   "section": 8,
+   "locator": "Table 1, p. 457",
+   "quote": "Cycle time                                      sec/pc                   35                         35\n  6     The average heating energy",
+   "page": 7
+  },
+  {
+   "what": "Annual production, pc/year",
+   "value": "200,000",
+   "section": 8,
+   "locator": "Table 1, p. 457",
+   "quote": "Production                                     pc/year                200,000                    200,000",
+   "page": 7
+  }
+ ],
+ "limitations": [
+  {
+   "claim": "Only heating energy reported; press, trimming and heat treatment energy not given -> forging energy from this source is a lower bound. Regional journal; numbers are plant data.",
+   "locator": "Table 1",
+   "quote": "The average heating energy                     kWh/kg                  0.440                      0.465\n        consumption for steel forging",
+   "page": 7
+  }
+ ]
+}

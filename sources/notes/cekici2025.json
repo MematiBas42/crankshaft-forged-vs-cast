@@ -1,0 +1,175 @@
+{
+ "key": "cekici2025",
+ "source_file": "sources/txt/C_cekici2025.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Experimental: sand-cast step blocks (5, 15, 25, 35, 50 mm) of EN-GJS-600-3 (GGG-60) ductile iron, melted in a 4-t medium-frequency induction furnace, Mg-treated (1.3% FeSiMg) and inoculated (0.25%) with a Ba- or La-containing FeSi inoculant; nodule count, nodularity and ferrite/pearlite by image analysis (Clemex); Brinell hardness on all steps, tensile test only on the 35 and 50 mm steps.",
+  "quote": "This study aims to investigate the combined effects of inoculant type (Ba- or La-containing) and section thickness (5, 15, 25, 35 and 50 mm) on the microstructural features (amount of ferrite and",
+  "page": 2
+ },
+ "limitations": [
+  {
+   "claim": "Tensile data exist only for the 35 and 50 mm steps; no fatigue, impact, E or thin-section (5-25 mm) strength data.",
+   "quote": "Tensile tests were conducted on the specimens with 35- and 50-mm thicknesses.",
+   "page": 6
+  },
+  {
+   "claim": "Sand-cast step blocks, not a crankshaft; pouring temperature, mould sand/binder and measured cooling rates are not reported, so thickness is only a proxy for cooling rate.",
+   "quote": "Then, the melt was poured into sand molds in the form of step blocks (Figure 1).",
+   "page": 4
+  },
+  {
+   "claim": "TECHNICAL INCONSISTENCY: conclusion/abstract tensile ratios do not match Table 9. From Table 9 the La/Ba ratios are yield 467.8/398.6=1.17 (35 mm) and 432.1/390.0=1.11 (50 mm), UTS 675.5/664.0=1.02 (35 mm) and 661.8/634.6=1.04 (50 mm); the conclusion lists yield 1.02/1.04 and UTS 1.1/1.2 (swapped/mislabelled), and the abstract's 'approximately 1.1-1.2 times higher tensile strength' is not supported by the table. Conclusion also gives Ba elongation 'from 6.1%' whereas Table 9 shows 7.1% for Ba at 35 mm. Use Table 9 values, not the ratios.",
+   "quote": "slightly higher yield strength (1.02 and 1.04 times higher for 35 and 50 mm) and higher tensile strength (1.1 and 1.2 times higher for 35 and 50 mm) values.",
+   "page": 15
+  },
+  {
+   "claim": "Text says nodularity for sections above 5 mm 'lay between 80-85%', but Table 6 gives 87.10-88.28% for Ba-inoculated; only La values (82.22-86.03%) fit. Nodularity of both inoculants at 5 mm is below 80% (72.68% Ba, 79.28% La).",
+   "quote": "For the thinnest section, the nodularity values were lower than 80%, whereas for other sections it lay between 80–85%.",
+   "page": 7
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Thicker sections cool slower, so pearlite falls and ferrite rises (both inoculants); thin 5 mm sections are almost fully pearlitic.",
+   "quote": "As the section thickness increases, the cooling rate decreases, and so the amount of pearlite gradually decreases.",
+   "section": 4,
+   "page": 7
+  },
+  {
+   "claim": "No chunky/exploded/spiky graphite, carbides or graphite flotation in any step block for either inoculant (so property differences are not defect-driven).",
+   "quote": "No important casting and solidification defects such as chunky graphite, exploded graphite, spiky graphite, carbide formation, or carbon flotation were observed in the microstructures of all studied",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "claim": "At equal thickness the La-inoculated iron has more pearlite and less ferrite but slightly lower nodule count and nodularity than the Ba-inoculated iron.",
+   "quote": "the La-inoculated specimens had (i) considerably higher pearlite content, (ii) considerably lower ferrite content, (iii) slightly lower nodule count, and (iv) slightly lower nodularity.",
+   "section": 4,
+   "page": 11
+  },
+  {
+   "claim": "Nodule count drops strongly with thickness but levels off at 35-50 mm.",
+   "quote": "Although the nodule count showed a decreasing tendency with increasing section thickness, it nearly reached a plateau for relatively thick sections of 35 and 50 mm.",
+   "section": 4,
+   "page": 7
+  },
+  {
+   "claim": "La inoculant gives finer nodule size classes in thick (35-50 mm) sections than Ba (authors' ASTM E2567 size-class analysis).",
+   "quote": "It may be concluded that La is more efficient for refinement of nodules in thick sections.",
+   "section": 4,
+   "page": 11
+  },
+  {
+   "claim": "Hardness, yield and tensile strength fall with increasing section thickness for both inoculants, attributed to the ferrite/pearlite balance.",
+   "quote": "Similarly, the yield and tensile strength values decreases with increasing section thickness for both inoculants.",
+   "section": 5,
+   "page": 13
+  },
+  {
+   "claim": "La-inoculated iron had higher hardness and strength despite lower nodule count/nodularity, because of more pearlite.",
+   "quote": "Although the La-inoculated specimens exhibited lower nodule count and nodularity, they possessed better mechanical properties by means of improved tensile strength, yield strength, and hardness due",
+   "section": 5,
+   "page": 14
+  },
+  {
+   "claim": "Role of inoculation as defined by the authors: nucleate graphite instead of cementite (avoids chill/carbides).",
+   "quote": "the main aim of inoculation is to provide nucleation sites for the carbon to form as graphite rather than cementite",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Charge/alloying: ~0.5% Cu is added as pearlite former in all melts.",
+   "quote": "All compositions contained nearly 0.5% Cu as pearlite-former.",
+   "section": 3,
+   "page": 6
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Melting unit capacity (medium-frequency induction furnace), t",
+   "value": "4-ton",
+   "quote": "ductile cast iron was produced using an Eges medium-frequency induction furnace with a 4-ton capacity",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "what": "FeSiMg nodularizer addition, % of melt",
+   "value": "1.3%",
+   "quote": "1.3% FeSiMg (Table 3) was utilized as nodularizar.",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "what": "Inoculant addition (% of melt) and particle size (mm)",
+   "value": "0.25%; 2–10 mm",
+   "quote": "The amount and particle size of inoculants were 0.25% and 2–10 mm, respectively.",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "what": "Carbon equivalent Ceq: pre-inoculation, Ba-inoculated, La-inoculated",
+   "value": "4.29, 4.64, 4.56",
+   "quote": "The calculated C eq of pre-inoculation, Ba- and La-inoculated specimens were 4.29, 4.64, and 4.56, respectively.",
+   "section": 3,
+   "page": 6
+  },
+  {
+   "what": "Ferrite fraction, thinnest to thickest step (5 to 50 mm): Ba-inoculated and La-inoculated, %",
+   "value": "9.04% to 25.63% (Ba); 5.59% to 17.16% (La)",
+   "quote": "the amount of ferrite increased (from 9.04% to 25.63% for Ba- and from 5.59% to 17.16% for La-inoculated)",
+   "section": 4,
+   "page": 15
+  },
+  {
+   "what": "Pearlite fraction, 5 to 50 mm step: Ba and La, %",
+   "value": "90.96% to 74.37% (Ba); 94.41% to 82.84% (La)",
+   "quote": "the amount of pearlite decreased, (from 90.96% to 74.37% for Ba- and from 94.41% to 82.84% for La-inoculated",
+   "section": 4,
+   "page": 15
+  },
+  {
+   "what": "Nodule count, 5 to 50 mm step, count/mm2: Ba and La",
+   "value": "418.5 to 142.5 (Ba); 400.2 to 134.8 (La)",
+   "quote": "the nodule count decreased (from 418.5 to 142.5 for Ba- and from 400.2 to 134.8 for Lainoculated)",
+   "section": 4,
+   "page": 15
+  },
+  {
+   "what": "Nodularity range for Ba-inoculated steps thicker than 5 mm, %",
+   "value": "87.10–88.3%",
+   "quote": "For Ba-inoculated specimens with section thickness higher than 5 mm, the nodularity values fell in a very narrow range of 87.10–88.3%.",
+   "section": 4,
+   "page": 11
+  },
+  {
+   "what": "Brinell hardness, 5 to 50 mm step: Ba and La, HB",
+   "value": "267.6 to 248.6 (Ba); 269.0 to 249.0 (La)",
+   "quote": "the hardness was continuously decreased (from 267.6 HB to 248.6 HB for Ba- and from 269.0 HB to 249.0 HB for La-inoculated)",
+   "section": 5,
+   "page": 15
+  },
+  {
+   "what": "Yield strength (MPa), column order per Table 9 header: 50 mm Ba, 50 mm La, 35 mm Ba, 35 mm La (assignment inferred from header order; consistent with conclusion text)",
+   "value": "390.0, 432.1, 398.6, 467.8",
+   "quote": "Yield Strength 390.0 ± 8.2 432.1 ± 9.1 398.6 ± 7.6 467.8 ± 6.9 (MPa)",
+   "section": 5,
+   "page": 13
+  },
+  {
+   "what": "Tensile strength (MPa), same column order: 50 mm Ba, 50 mm La, 35 mm Ba, 35 mm La",
+   "value": "634.6, 661.8, 664.0, 675.5",
+   "quote": "Tensile Strength 634.6 ± 10.2 661.8 ± 11.1 664.0 ± 10.3 675.5 ± 11.0 (MPa)",
+   "section": 5,
+   "page": 13
+  },
+  {
+   "what": "Elongation (%), same column order: 50 mm Ba, 50 mm La, 35 mm Ba, 35 mm La",
+   "value": "10.0, 7.1, 7.1, 6.8",
+   "quote": "% Elongation 10.0 ± 0.3 7.1 ± 0.2 7.1 ± 0.3 6.8 ± 0.2",
+   "section": 5,
+   "page": 13
+  }
+ ]
+}

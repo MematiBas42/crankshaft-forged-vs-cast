@@ -1,0 +1,130 @@
+{
+ "key": "farrahi2011",
+ "source_file": "sources/txt/B_farrahi2011.txt",
+ "paper_type": "failure case",
+ "tier": "primary",
+ "scope": {
+  "claim": "Failure analysis of premature breakage of four-cylinder diesel engine crankshafts made of GGG 70 (EN-GJS-700) pearlitic-ferritic nodular iron, all broken at the first crankpin (nearest the flywheel); chemistry, tensile test, SEM fractography, dynamic analysis + 3D FEM stress state, Soderberg fatigue assessment.",
+  "quote": "The crankshaft was made from GGG 70 ductile cast iron.",
+  "page": 2
+ },
+ "limitations": [
+  {
+   "claim": "Table 4 correction factors multiply to about 0.529 (0.802 x 0.794 x 1 x 1.02 x 0.814), which gives about 155 MPa from the 293 MPa specimen limit, not the 180 MPa the paper reports. A factor of 1.02 for temperature is also above unity. The fatigue limit used for the 'safe' conclusion is therefore not reproducible from the printed factors.",
+   "quote": "Table 4. Fatigue limit correcting factors Ka Kb Kc Kd Ke 0.802 0.794 1 1.02 0.814",
+   "page": 6
+  },
+  {
+   "claim": "Table 2 is garbled in the extraction (yield 402 MPa, elongation 2 %, hardness 57 HRC for a pearlitic structure; ultimate strength value is not legible), and the specimen cross-section is given as 123.7 mm2. The fatigue limit of the material (293 MPa) is calculated from a UTS formula and a supplier data sheet, not measured. The fatigue limit of the part is not tested.",
+   "quote": "The calculated fatigue limit for the standard specimen of crankshaft material was 293 MPa,",
+   "page": 5
+  },
+  {
+   "claim": "Conclusion of brittle/overload-free fracture rests on SEM cleavage appearance alone: the FEM stress (62.7 MPa) is only about 15% of yield, so the cause is left as 'design/fillet rolling' without any evidence on the fillet rolling parameters, residual stress or casting defects. Linear-elastic model with a single E (178 GPa), no residual stress or hardened layer.",
+   "quote": "The above explained analysis showed that an overload could not be probable. Therefore, the problem lays in design procedure.",
+   "page": 6
+  }
+ ],
+ "findings": [
+  {
+   "claim": "All failures of this nodular-iron crankshaft occurred at the same location, the first crankpin fillet nearest the flywheel; FEM identified this fillet (third cylinder firing) as the most vulnerable point.",
+   "quote": "Results revealed that the most dangerous case has occurred in the first crankpin when the third cylinder was combusted.",
+   "section": 9,
+   "page": 5
+  },
+  {
+   "claim": "Fracture surface was brittle in appearance with cleavage features and no beach marks; the authors therefore exclude fatigue as the failure mode.",
+   "quote": "The Fractured surface shows a brittle appaearance and no Beachmark was observed on the failed region.",
+   "section": 9,
+   "page": 3
+  },
+  {
+   "claim": "Microstructure: spheroidal graphite nodules surrounded by ferrite in a pearlitic matrix.",
+   "quote": "spherical nodules of graphite surrounded by ferrite in a perlitic matrix is observed.",
+   "section": 4,
+   "page": 3
+  },
+  {
+   "claim": "Soderberg assessment places the service point of the first-crankpin fillet in the safe region (safety factor 4.77), so fatigue fracture 'has not occurred' by calculation.",
+   "quote": "Calculations showed that the safety factor against the fatigue fracture was 4.77.",
+   "section": 6,
+   "page": 6
+  },
+  {
+   "claim": "Recommended remedy was to optimise the fillet rolling process parameters; the manufacturer adopted it and reported no further fractures.",
+   "quote": "Optimization of the fillet rolling process by changing process parameters has been recommended to the manufacturer.",
+   "section": 6,
+   "page": 1
+  },
+  {
+   "claim": "Literature context quoted by the authors: casting defects in ductile iron can cause sudden fracture after very short use, and absence of a hardened case with free graphite initiated fatigue in a cast crankshaft.",
+   "quote": "In some cases, failure is related to a material production problem. For example casting defect could lead to a sudden fracture after a very short period of usage [3].",
+   "section": 9,
+   "page": 2
+  },
+  {
+   "claim": "Literature context: fillet rolling and shot peening effectively raise crankshaft fatigue strength.",
+   "quote": "ing and shot peening can effectively increase the fatigue strength of crankshaft and prevent the catastrophic failures",
+   "section": 6,
+   "page": 2
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Maximum combustion pressure used in dynamic model (bar)",
+   "value": "46.2",
+   "quote": "The maximum pressure of 46.2 bar was expe-",
+   "section": 6,
+   "page": 4
+  },
+  {
+   "what": "Maximum equivalent von Mises stress at first crankpin fillet (MPa), about 15% of yield",
+   "value": "62.7, 15",
+   "quote": "The maximum equivalent stress is 62.7 MPa which is about 15% of the yield stress of the material.",
+   "section": 6,
+   "page": 5
+  },
+  {
+   "what": "Fatigue limit of standard specimen (MPa), calculated from UTS",
+   "value": "293",
+   "quote": "The calculated fatigue limit for the standard specimen of crankshaft material was 293 MPa,",
+   "section": 6,
+   "page": 5
+  },
+  {
+   "what": "Fatigue limit of the crankshaft after correction factors (MPa)",
+   "value": "180",
+   "quote": "According to these corrections the fatigue limit of the crankshaft was obtained 180 MPa.",
+   "section": 6,
+   "page": 6
+  },
+  {
+   "what": "Safety factor against fatigue fracture (Soderberg)",
+   "value": "4.77",
+   "quote": "Calculations showed that the safety factor against the fatigue fracture was 4.77.",
+   "section": 6,
+   "page": 6
+  },
+  {
+   "what": "Young's modulus (GPa) and Poisson's ratio used in FEM of the nodular-iron crankshaft",
+   "value": "178, 0.3",
+   "quote": "Linear elastic material behavior was considered by introducing Young’s modulus of 178 GPa and Poisson’s ratio of 0.3.",
+   "section": 5,
+   "page": 5
+  },
+  {
+   "what": "Chemical composition ranges of the GGG 70 crank: C 3.4-3.6, Si 2.2-2.4, Mn 0.2-0.5, Cu 0.5-0.8 (wt%)",
+   "value": "3.4-3.6, 2.2-2.4, 0.2-0.5, 0.5-0.8",
+   "quote": "Table 1. Chemical analysis of crankshaft C Si Mn Cu 3.4-3.6 2.2-2.4 0.2-0.5 0.5-0.8",
+   "section": 3,
+   "page": 3
+  },
+  {
+   "what": "Torque applied in FEM (N m)",
+   "value": "128",
+   "quote": "Accordingly, the amount of 128 N.m torque was applied to the extreme surfaces of the crankshaft.",
+   "section": 6,
+   "page": 5
+  }
+ ]
+}

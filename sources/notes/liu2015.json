@@ -1,0 +1,163 @@
+{
+ "key": "liu2015",
+ "source_file": "sources/txt/C_liu2015.txt",
+ "paper_type": "review",
+ "tier": "secondary",
+ "scope": {
+  "claim": "Review/process-development paper (machine-translated from Chinese, hence tier secondary) on production of ductile-iron (QT600-QT900) and ADI crankshafts: melting, nodulising/inoculation, Cu-Sn microalloying, eutectic-point control, closed-ladle Mg treatment, core-less surface-parting casting and normalising; one development case (Cu-Mo to Cu-Sn iron) with Tables 1-3.",
+  "quote": "In this paper, we introduce the production of ductile iron crankshaft of the engine status quo and development.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Machine-translated text; terms are garbled and several statements are ambiguous (e.g. 'iron coated sand mold, shell filled pellet' = iron-shot/coated-sand shell moulding). Use for context only.",
+   "quote": "Foundry method has been in use into the molten iron ball handling, ball agent in severe burning elements Mg, instability using large ball agent",
+   "page": 4
+  },
+  {
+   "claim": "TECHNICAL INCONSISTENCIES: (1) text says shrinkage defects 'increased from 1.44% to 0.19%' (must be decreased); (2) Table 1 gives impact toughness 26 to 37 J/cm2 and elongation 3.6% for the Cu-Sn crank, but the Results text gives 26 to 40 J/cm2, and Table 3 gives 4.3% elongation with 927 MPa; (3) Table 3 pairs the highest UTS (927 MPa) with the lowest hardness (237 HB) while the 263 HB sample has only 813 MPa; (4) normalised pearlite 95% (Table 3) vs 65-75% as cast (Table 2) with no heat-treatment detail beyond 800 C air mist.",
+   "quote": "Shrinkage defects increased from 1.44% to 0.19%, far lower than Japan, Germany, well-known enterprises indicators.",
+   "page": 4
+  },
+  {
+   "claim": "Crankshaft in the case study is a large 6-cylinder type (70-80 kg, 1000 mm) for diesel/commercial engines, not a passenger-car crank; no fatigue S-N data, only a statement of increased fatigue moment and safety factor, and no test conditions given.",
+   "quote": "crankshaft casting quality 70 ~ 80 kg, the journal diameter 85 ~ 100 mm, the total length of 1000 mm",
+   "page": 4
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Ductile iron crankshafts are widely adopted in China and abroad; shares quoted: Germany 50% of diesel crankshafts <=2000 mL and 80% of gasoline <=1500 mL, US auto industry 80% (author statement, no source given).",
+   "quote": "In Germany, the displacement of 2000 mL or less ductile iron diesel engine crankshaft 50%, 1500 mL or less displacement gasoline engine in ductile iron crankshaft 80%;",
+   "section": 1,
+   "page": 1
+  },
+  {
+   "claim": "Ductile iron advantages over forged steel crankshafts: simpler and cheaper manufacture, shock/vibration damping, wear resistance and low surface-crack sensitivity.",
+   "quote": "Compared with forged steel, ductile iron crankshaft both manufacture simple, low cost, but also shock absorption, abrasion resistance",
+   "section": 10,
+   "page": 1
+  },
+  {
+   "claim": "Pearlitic matrix is chosen for crankshaft grades QT600-QT900 (elongation above 2%); QT600/700 can be cast to grade, while QT800/900 usually need heat treatment, which raises cost.",
+   "quote": "and for QT800, QT900 and other brands of high production, many factories are achieved by heat treatment",
+   "section": 3,
+   "page": 2
+  },
+  {
+   "claim": "Ferrite matrix has better fatigue strength, pearlite matrix higher room-temperature tensile strength and wear resistance (author statement).",
+   "quote": "compared with pearlite matrix ferrite matrix organization has better fatigue strength properties",
+   "section": 6,
+   "page": 2
+  },
+  {
+   "claim": "Casting process for high grades: iron-coated sand moulds / shell-iron-shot moulds give faster cooling, controlled solidification order, finer and more pearlite, high surface accuracy and small machining allowance.",
+   "quote": "iron coated sand mold, shell filled pellet production process can achieve rapid cooling of the crankshaft",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Cu-Sn (about 0.02% Sn, 0.5% Cu) replaces Cu-Mo alloying, giving more uniform Cu distribution, more pearlite and lower cost.",
+   "quote": "Experimentally determined, w (Sn) volume control at about 0.02%, w (Cu) volume is still controlled at about 0.5 percent, to cancel 0.6% Mo-Fe join",
+   "section": 3,
+   "page": 4
+  },
+  {
+   "claim": "Closed (sealed) Mg-nodulising treatment raised Mg absorption and nodularity and reduced temperature loss and smoke.",
+   "quote": "Mg absorption rate increased from 30% to 40% to 60%, reducing the average amount nodulizer 30% ball rate of 90% graphite ball round, the quality of the ball",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "claim": "Core-less 'surface-type' (curved parting) moulding of the six-cylinder crankshaft eliminated sand cores, core setting and chills, cutting cost and core-related porosity.",
+   "quote": "to achieve control solidification, eliminating the need for system core, core setting, cold iron three processes to achieve non-core casting.",
+   "section": 2,
+   "page": 5
+  },
+  {
+   "claim": "Eutectic-point (CE) control reduced shrinkage defects and crankshaft breakage rate.",
+   "quote": "Improve the internal consistency of the quality of the crankshaft, the crankshaft tends to significantly reduce fatigue fracture, broken crank shaft rate from 450 ppm down to 120 ppm.",
+   "section": 9,
+   "page": 4
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Tensile strength of Cu-Mo vs Cu-Sn ductile-iron crankshaft, MPa (Table 1, text)",
+   "value": "872 MPa to 927 MPa",
+   "quote": "Through the above study, ductile iron crankshaft increase the tensile strength increased from 872 MPa to 927 MPa, impact toughness from the 26 J / cm2 to 40 J / cm2.",
+   "section": 5,
+   "page": 5
+  },
+  {
+   "what": "Impact toughness Cu-Mo to Cu-Sn crank, J/cm2: text value (Table 1 gives 37; conflict)",
+   "value": "26 to 40 J/cm2",
+   "quote": "impact toughness from the 26 J / cm2 to 40 J / cm2.",
+   "section": 5,
+   "page": 5
+  },
+  {
+   "what": "Normalised crank Table 3, rows ID 1-3: pearlite (%), hardness (HB), tensile strength sigma (MPa), elongation delta (%); sample 2 has the highest UTS 927 MPa with the lowest hardness",
+   "value": "ID1 95%, 263 HB, 813 MPa, 2.3%; ID2 95%, 237 HB, 927 MPa, 4.3%; ID3 95%, 240 HB, 885 MPa, 2.7%",
+   "quote": "1 95 263 813 2.3 2 95 237 927 4.3 3 95 240 885 2.7",
+   "section": 5,
+   "page": 6
+  },
+  {
+   "what": "Normalising furnace temperature, deg C",
+   "value": "800",
+   "quote": "normalizing furnace temperature of 800 degrees Celsius",
+   "section": 2,
+   "page": 5
+  },
+  {
+   "what": "Pearlite content of as-cast cranks, %, IDs 1-3 (Table 2): 75, 70, 65~70",
+   "value": "75, 70, 65~70",
+   "quote": "1 75 2~3 5~6 <0.5 <0.5 2 70 2 6 <0.5 <0.5 3 65~70 2~3 5~6 <0.5 <0.5",
+   "section": 4,
+   "page": 5
+  },
+  {
+   "what": "Shrinkage defects before/after eutectic-point control, % (text says 'increased' but means decreased)",
+   "value": "1.44% to 0.19%",
+   "quote": "Shrinkage defects increased from 1.44% to 0.19%",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "what": "Broken-crankshaft rate, ppm, before and after",
+   "value": "450 ppm to 120 ppm",
+   "quote": "broken crank shaft rate from 450 ppm down to 120 ppm.",
+   "section": 9,
+   "page": 4
+  },
+  {
+   "what": "Cu-Sn crank safety factor vs imported forged-steel crankshaft (ADI crank test, 368Q engine, 30,000 km road test)",
+   "value": "1.7 vs 1.6",
+   "quote": "the safety factor 1.7, higher than the safety factor of imported forged steel crankshaft (1.6)",
+   "section": 6,
+   "page": 3
+  },
+  {
+   "what": "Molten-iron temperature loss during closed-ladle nodulising, deg C (text: 'increased from 70 down to 40')",
+   "value": "70 to 40 degrees",
+   "quote": "Ball process temperature of molten iron loss increased from 70 degrees down to 40 degrees Celsius",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "what": "Mg absorption rate in the closed nodulising process, % (from 30 to 40 to 60)",
+   "value": "30% to 40% to 60%",
+   "quote": "Mg absorption rate increased from 30% to 40% to 60%, reducing the average amount nodulizer 30%",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "what": "Cost ratio imported forged steel : domestic 40Cr forged steel : ADI crankshaft (as garbled in source)",
+   "value": "2.7:1.84:1",
+   "quote": "Domestic 40Cr forged steel crankshaft isothermal hardened spheroidal graphite cast iron song = 2.7: 1.84: 1",
+   "section": 8,
+   "page": 3
+  }
+ ]
+}

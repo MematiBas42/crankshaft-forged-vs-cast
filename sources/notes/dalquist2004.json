@@ -1,0 +1,165 @@
+{
+ "key": "dalquist2004",
+ "source_file": "sources/txt/D_dalquist2004.txt",
+ "paper_type": "review",
+ "tier": "primary",
+ "scope": {
+  "claim": "Life cycle inventory of US (and UK) sand casting foundries from DOE/EIA/EPA aggregate statistics: energy per ton saleable casting, energy split by stage, furnace energies, sand and scrap flows, emissions. Mostly iron (72%), aluminium 13%, steel 10% by mass; not ductile-iron-crankshaft-specific.",
+  "quote": "Data from the US government, US industry groups, and UK mass balance profiles facilitate an understanding of sand casting and comparison across manufacturing processes.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Energy values are national aggregates from self-reported surveys (EIA MECS), in million Btu per short ton; a different year (1997) gives a quite different figure, so the aggregate is uncertain. Unit conversion to MJ/kg is the reader's job (1 MBtu/ton is about 1.16 MJ/kg).",
+   "quote": "The discrepancy, over such a short time frame and from the same data sources, suggests that an aggregate national value may not tell the whole story over the years.",
+   "page": 3
+  },
+  {
+   "claim": "Excludes metal production (mining/primary smelting), equipment manufacture and (for the EIA number) die casting; mixed metals so not specific to ductile iron crankshafts.",
+   "quote": "Note that the manufacture of materials (e.g., extraction of metals or sand and water purification) is not within the system boundary.",
+   "page": 2
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Sand casting energy per ton of saleable casting is about 10 MBtu/ton on average (US 10.1, UK 9.3), varying by metal and furnace.",
+   "quote": "energy per ton of saleable cast metal (10.1 and 9.3 million Btu/ton in the US and UK)",
+   "section": 8,
+   "page": 1
+  },
+  {
+   "claim": "EIA survey gives 14.6 MBtu/ton for 1998 (11 MBtu/ton for 1997); typical industry estimates are 13-15 MBtu/ton.",
+   "quote": "foundries1 used 216 trillion Btus in 1998, or 14.6 million Btu per ton of saleable casting.",
+   "section": 8,
+   "page": 3
+  },
+  {
+   "claim": "Melting dominates foundry energy: metal preparation is the largest stage (55%), mold/core making about 20%, casting (pouring) 7%, finishing 13% (Fig. 3).",
+   "quote": "EIA MECS results (EIA, 2001) show that 55% of foundry energy use is in process heating.",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "claim": "Mold and core preparation consumes 1.0-3.0 MBtu/ton; lower end for clay-bonded green sand, upper for chemically bound sand needing curing.",
+   "quote": "The mold preparation stage, in total, requires about 1.0-3.0 MBtu/ton saleable casting (DOE, 1999).",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "claim": "Finishing (grinding, heat treatment, blasting) of castings needs about 1 MBtu/ton and pouring/ladle handling about 0.6 MBtu/ton.",
+   "quote": "Combined, they require some 1 million Btu/ton of foundry energy (DOE, 1999).",
+   "section": 8,
+   "page": 6
+  },
+  {
+   "claim": "Sand molds are single-use; about 5.5 tons of sand per ton of cast product, with about 0.5 t/t landfilled in the US, up to 90% of green sand reusable. Single-use mold is cheap and easy to change but repeated.",
+   "quote": "Sand is used to make each mold, at a ratio of about 5.5 tons of sand to one ton of cast product.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "claim": "Ferrous foundries source about 85% of metal charge as scrap, which saves energy relative to primary iron.",
+   "quote": "Ferrous foundries obtain 85% of raw material as scrap, buying around 9 million tons of scrap annually (OIT, 2000b).",
+   "section": 8,
+   "page": 7
+  },
+  {
+   "claim": "Energy is the majority of foundry costs, yet the industry goal for energy reduction by 2020 is only 3-5%, limited by long furnace life.",
+   "quote": "Although energy is a majority of foundry costs, the goal for energy reduction by 2020 is only 3-5%.",
+   "section": 8,
+   "page": 9
+  },
+  {
+   "claim": "Shakeout takes 5 to 30 minutes after pouring depending on metal and size (cooling time in mold).",
+   "quote": "Depending on the metal and size, it will be hard enough for shakeout, the destruction of the mold around it, within five to 30 minutes.",
+   "section": 2,
+   "page": 3
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Foundry energy per ton saleable casting, US and UK averages (MBtu/ton; abstract)",
+   "value": "10.1 and 9.3",
+   "quote": "energy per ton of saleable cast metal (10.1 and 9.3 million Btu/ton in the US and UK)",
+   "section": 8,
+   "page": 1
+  },
+  {
+   "what": "US foundry energy 1998 (million Btu per ton saleable casting, EIA MECS; excludes die casting)",
+   "value": "14.6",
+   "quote": "used 216 trillion Btus in 1998, or 14.6 million Btu per ton of saleable casting.",
+   "section": 8,
+   "page": 3
+  },
+  {
+   "what": "Typical industry foundry energy range (million Btu per ton)",
+   "value": "13 to 15",
+   "secondary_of": "Stevenson 1995",
+   "quote": "typical industry estimates within the range of 13 to 15 million Btu per ton (Stevenson, 1995)",
+   "section": 8,
+   "page": 3
+  },
+  {
+   "what": "Mold and core preparation energy (MBtu/ton saleable casting)",
+   "value": "1.0-3.0",
+   "secondary_of": "DOE 1999",
+   "quote": "requires about 1.0-3.0 MBtu/ton saleable casting (DOE, 1999)",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "what": "Share of foundry energy in process heating (melting), % of total",
+   "value": "55%",
+   "secondary_of": "EIA 2001",
+   "quote": "show that 55% of foundry energy use is in process heating.",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "what": "Mold and coremaking share of total foundry energy",
+   "value": "20%",
+   "secondary_of": "CMC 2002",
+   "quote": "moldmaking and coremaking contribute about 20% of total energy use",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "what": "Furnace energies, MBtu/ton saleable (fuel-fired crucible 1.8-6.8, reverberatory 2.5-5.0, cupola coke 5.8, cupola NG 1.6; electric induction 4.3-4.8, arc 4.3-5.2; table column order garbled)",
+   "value": "1.8-6.8; 2.5-5.0; 5.8; 1.6; 4.3-4.8; 4.3-5.2",
+   "secondary_of": "DOE 1999",
+   "quote": "Crucible 1.8-6.8 Reverberatory 2.5-5.0 Fuel-fired Cupola (coke) 5.8 Cupola (NG) 1.6 Induction 4.3-4.8 Electric arc 4.3-5.2",
+   "section": 8,
+   "page": 5
+  },
+  {
+   "what": "Casting stage (ladle/pouring) energy, MBtu/ton",
+   "value": "0.6",
+   "secondary_of": "DOE 1999",
+   "quote": "Most of these processes are powered by electricity or natural gas and require approximately 0.6 MBtu/ton (DOE, 1999).",
+   "section": 8,
+   "page": 6
+  },
+  {
+   "what": "Sand per ton cast product (t/t)",
+   "value": "5.5",
+   "quote": "Sand is used to make each mold, at a ratio of about 5.5 tons of sand to one ton of cast product.",
+   "section": 8,
+   "page": 3
+  },
+  {
+   "what": "Ferrous scrap share of foundry raw material",
+   "value": "85%",
+   "secondary_of": "OIT 2000b",
+   "quote": "Ferrous foundries obtain 85% of raw material as scrap",
+   "section": 8,
+   "page": 7
+  },
+  {
+   "what": "Shakeout wait after pouring, minutes",
+   "value": "five to 30",
+   "quote": "hard enough for shakeout, the destruction of the mold around it, within five to 30 minutes",
+   "section": 2,
+   "page": 3
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "key": "williams2007",
+ "source_file": "sources/txt/williams2007report.txt",
+ "paper_type": "report",
+ "tier": "primary",
+ "scope": {
+  "claim": "Forged steel (AISI 1045-type, 0.45 C) vs ductile cast iron single-cylinder crankshafts from similar engines: monotonic, strain-controlled fatigue, Charpy, and load-controlled component bending fatigue tests (R = -0.2), with FEA and life prediction.",
+  "quote": "The overall objective of this study was to evaluate and compare the fatigue",
+  "page": 2
+ },
+ "limitations": [
+  {
+   "claim": "Specimens and components come from single-cylinder engine crankshafts, not multi-cylinder automotive crankshafts (product-class limit stated in Report II).",
+   "quote": "namely forged steel and ductile cast iron.",
+   "page": 2
+  },
+  {
+   "claim": "Test crankshafts were not fillet rolled; residual stresses not considered. Automotive fillets are often rolled.",
+   "quote": "The residual stress will, in a long life situation, provide\n\nbetter fatigue performance. However, residual stresses were not considered since the\n\ncrankshafts were not rolled in this case.",
+   "page": 136
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Table 2.4 gives forged steel as the base for all property ratios.",
+   "section": 5,
+   "quote": "Note: Forged steel taken as the base for all ratio calculations",
+   "page": 65
+  },
+  {
+   "claim": "Kt at the critical crankpin fillet: forged 3.94, cast 3.09 (geometry difference in the web).",
+   "section": 6,
+   "quote": "The stress concentration factor for forged steel was determined to be 3.94.",
+   "page": 130
+  },
+  {
+   "claim": "Cast iron crankshaft: nominal stress 160.7 MPa at critical location, Kt 3.09.",
+   "section": 6,
+   "quote": "critical location was determined to be 160.7 MPa and the stress concentration factor, Kt,\nwas 3.09.",
+   "page": 130
+  },
+  {
+   "claim": "Handbook q = 0.2 for cast iron (Kf 1.42) gave non-conservative life predictions; q from Peterson (0.92, Kf 2.93) was conservative.",
+   "section": 6,
+   "quote": "Using q = 0.2 resulted\nin Kf = 1.42. The results of the life predictions were excessively nonconservative when\nthis approach was used to calculate Kf.",
+   "page": 133
+  },
+  {
+   "claim": "Cast fillet radius 2.45 mm, Kf 2.93 with q 0.92.",
+   "section": 6,
+   "quote": "ductile cast iron crankshaft with a fillet radius of r = 2.45 mm resulted in Kf = 2.93.",
+   "page": 132
+  },
+  {
+   "claim": "Forged fillet radius 2.38 mm, q 0.95, Kf 3.78.",
+   "section": 6,
+   "quote": "notch factor for the forged steel crankshaft with a notch radius of r = 2.38 mm was then\ncalculated to be 3.78.",
+   "page": 132
+  },
+  {
+   "claim": "Inclusions/porosity act as internal notches in cast iron.",
+   "section": 9,
+   "quote": "Cast iron has\ninclusions and porosity which can act as notches.",
+   "page": 132
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Ultimate tensile strength forged / cast (MPa), ratio",
+   "value": "827 / 658",
+   "section": 5,
+   "quote": "Ultimate strength, Su, MPa (ksi)              827          (120)      658         (95)     0.80",
+   "page": 65
+  },
+  {
+   "what": "0.2% yield strength forged / cast (MPa)",
+   "value": "625 / 412",
+   "section": 5,
+   "quote": "Yield Strength (0.2%offset), YS, MPa\n                                              625           (91)      412         (60)     0.66",
+   "page": 65
+  },
+  {
+   "what": "E forged / cast (GPa)",
+   "value": "221 / 178",
+   "section": 5,
+   "quote": "Modulus of elasticity, E, Gpa (ksi)           221         (32,088)    178       (25,838)   0.81",
+   "page": 65
+  },
+  {
+   "what": "Elongation forged / cast (%)",
+   "value": "54% / 10%",
+   "section": 5,
+   "quote": "Percent elongation, %EL                      54%                     10%                   0.19",
+   "page": 65
+  },
+  {
+   "what": "Reduction in area forged / cast (%)",
+   "value": "58% / 6%",
+   "section": 5,
+   "quote": "Percent reduction in area, %RA               58%                      6%                   0.10",
+   "page": 65
+  },
+  {
+   "what": "Average hardness forged / cast (HRC)",
+   "value": "23 / 18",
+   "section": 5,
+   "quote": "Average Hardness, HRC                         23                      18                    0.8",
+   "page": 65
+  },
+  {
+   "what": "Basquin sigma_f' forged / cast (MPa)",
+   "value": "1124 / 927",
+   "section": 6,
+   "quote": "Fatigue strength coefficient, σf', MPa\n                                             1124           163       927",
+   "page": 65
+  },
+  {
+   "what": "Basquin b forged / cast",
+   "value": "-0.079 / -0.087",
+   "section": 6,
+   "quote": "Fatigue strength exponent, b                 -0.079                  -0.087",
+   "page": 65
+  },
+  {
+   "what": "eps_f' forged / cast",
+   "value": "0.671 / 0.202",
+   "section": 6,
+   "quote": "Fatigue ductility coefficient, εf'           0.671                   0.202",
+   "page": 65
+  },
+  {
+   "what": "c forged / cast",
+   "value": "-0.597 / -0.696",
+   "section": 6,
+   "quote": "Fatigue ductility exponent, c                -0.597                  -0.696",
+   "page": 65
+  },
+  {
+   "what": "Cyclic yield forged / cast (MPa)",
+   "value": "505 / 519",
+   "section": 6,
+   "quote": "Cyclic yield strength, YS', MPa (ksi)         505           73        519",
+   "page": 65
+  },
+  {
+   "what": "Fatigue strength at 10^6 cycles forged / cast (MPa)",
+   "value": "359 / 263",
+   "section": 6,
+   "quote": "Sf = σf'(2Nf)b at Nf = 106, MPa (ksi)         359           (52)      263",
+   "page": 65
+  },
+  {
+   "what": "Carbon wt% forged / cast",
+   "value": "0.45 / 3.44",
+   "section": 3,
+   "quote": "C        0.45              3.44\n                           Mn        0.81              0.48\n                            P       0.016             0.019",
+   "page": 62
+  },
+  {
+   "what": "Silicon wt% forged / cast",
+   "value": "0.27 / 2.38",
+   "section": 3,
+   "quote": "Si       0.27              2.38\n                           Al       0.033              0.01\n                           Cr         0.1              0.09",
+   "page": 62
+  },
+  {
+   "what": "Charpy V forged L-T at 26 C (J)",
+   "value": "62.7, 53.9",
+   "section": 5,
+   "quote": "26                6.4             62.7        60%\n                   26                5.5             53.9        50%\n                   100",
+   "page": 68
+  },
+  {
+   "what": "Charpy V forged T-L at 26 C (J)",
+   "value": "34.3, 42.2",
+   "section": 4,
+   "quote": "26                3.5             34.3        60%\n                   26                4.3             42.2        50%\n                   100",
+   "page": 68
+  },
+  {
+   "what": "Charpy V cast at 26 C (J)",
+   "value": "4.9, 4.9",
+   "section": 5,
+   "quote": "26                0.5              4.9         0%\n                   26                0.5              4.9         0%\n                   100                0.8",
+   "page": 68
+  },
+  {
+   "what": "Component test R ratio and max moment amplitude (N m)",
+   "value": "-0.2, 630",
+   "section": 6,
+   "quote": "FS-2    1.4      -0.2    630     2.67   -0.53    1.60      -1.07",
+   "page": 108
+  },
+  {
+   "what": "Forged crank FS-2 at 630 N m: cycles to 5% displacement change",
+   "value": "45,568",
+   "section": 6,
+   "quote": "630    2.67   -0.53    1.60      -1.07      44.96          98,198         29,248             45,568",
+   "page": 108
+  },
+  {
+   "what": "Cast crank CI-2 at 630 N m: cycles to 5% displacement change",
+   "value": "17,353",
+   "section": 6,
+   "quote": "CI-2    1.4      -0.2     630    2.67   -0.53    1.60      -1.07      11.43          11,504           7,132             17,353",
+   "page": 108
+  },
+  {
+   "what": "Forged crank runout at 431 N m (cycles)",
+   "value": "3,980,000",
+   "section": 6,
+   "quote": "FS-10    3       -0.2    431     1.82   -0.36    1.09      -0.73      None                      >3,980,000 Runout",
+   "page": 108
+  },
+  {
+   "what": "Cast crank CI-1 at 431 N m: cycles to 5% displacement change",
+   "value": "132,877",
+   "section": 6,
+   "quote": "CI-1    2.5      -0.2    431    1.82   -0.36    1.09      -0.73       7.62         113,043         75,200             132,877",
+   "page": 108
+  },
+  {
+   "what": "Nominal analytic stress at critical location, 630 N m: forged / cast (MPa)",
+   "value": "134.7 / 206.3",
+   "section": 6,
+   "quote": "630        134.7       118.9         140.3      206.3       187.5       218.9",
+   "page": 144
+  },
+  {
+   "what": "Cast crankshaft component fatigue strength at 1e6 cycles (moment amplitude, N m); forged 36% higher",
+   "value": "316; 36%",
+   "section": 6,
+   "page": 88,
+   "quote": "has fatigue strength of\n\n316 N-m at 106 cycles based on either the crack initiation or 5% increase in displacement\n\namplitude criteria. This suggests a 36% higher fatigue strength for the"
+  },
+  {
+   "what": "Service-life cycles of an automotive crankshaft: 120,000 miles, 50 mph, 2,500 rpm",
+   "value": "120,000 50 2,500 360",
+   "section": 6,
+   "locator": "p. 5",
+   "quote": "if the life of an automobile is 120,000 miles and has an\n\naverage speed of 50 mph and engine speed of 2,500 rpm, the engine, and crankshaft,\n\nwould need to have a life of at 360 million cycles.",
+   "page": 5
+  }
+ ]
+}

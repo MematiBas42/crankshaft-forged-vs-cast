@@ -1,0 +1,111 @@
+{
+ "key": "wei2025",
+ "source_file": "sources/txt/A_plos2025.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Accelerated resonant-bending fatigue test method for a straight-six diesel 42CrMo crankshaft: extended Kalman filter predicts remaining life from partial frequency-drop or crack-depth histories; three crankshafts, nine-group fatigue data set.",
+  "quote": "The research object in this article is a type of crankshaft from a straight-six diesel engine. The material of the crankshaft is 42CrMo, a typical kind of high strength alloy steel.",
+  "page": 9
+ },
+ "limitations": [
+  {
+   "claim": "Test-method/statistics paper, not a material comparison: no S-N constants, UTS, or forged-vs-cast data. The crankshaft is a forged-steel 42CrMo diesel part only.",
+   "quote": "The research object in this article is a type of crankshaft from a straight-six diesel engine.",
+   "page": 9
+  },
+  {
+   "claim": "Internal inconsistency: conclusions state prediction errors of at most 7% in all cases while the results text reports about 8% error for case 3 with the first training section; Table 1 lists a 29 mm main journal against an 82 mm crankpin, which looks like a transcription error.",
+   "quote": "the error generated based on the first training section (about 8%) is bigger than those based on the other two (about 5% or less)",
+   "page": 11
+  },
+  {
+   "claim": "The paper itself says EKF parameters were left at default values and only three cranks were used, so accuracy claims are untested for other designs.",
+   "quote": "the parameters of the selected EKF model was set according to the default values, which may lead to some errors of the predictions.",
+   "page": 14
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Resonant bending test is the most common crankshaft test; it is shorter than hydraulic tests (usually no more than 30% of the time per the authors).",
+   "section": 6,
+   "quote": "For the crankshaft, the most commonly used test method is the resonant bending fatigue test",
+   "page": 2
+  },
+  {
+   "claim": "Fatigue cracks initiate at the crankpin fillet and grow toward the main journal fillet; fracture surface shows striations, steps and secondary cracks, consistent with high-cycle fatigue.",
+   "section": 9,
+   "quote": "the fatigue initiates from the fillet of the crankpin and gradually propagates to the fillet of the main journal.",
+   "page": 9
+  },
+  {
+   "claim": "Resonant frequency drop of 1 Hz is the industrial failure criterion; crack depth of 10 mm marks rapid unstable growth.",
+   "section": 9,
+   "quote": "When the crack depth has reached 10 mm, the growth speed increases rapidly (the slope of the curve is nearly vertical)",
+   "page": 10
+  },
+  {
+   "claim": "Crack depth as failure criterion saves more test time than frequency drop and the predicted lives give nearly the same fatigue-limit load distribution.",
+   "section": 6,
+   "quote": "the fatigue crack length is superior to the system frequency due to the more timesaving percentage (over 20% of the experiment time can be saved to reduce the cost)",
+   "page": 14
+  },
+  {
+   "claim": "Fatigue test results show large dispersion, so high-cycle crankshaft tests need large samples and statistics (cost driver).",
+   "section": 8,
+   "quote": "the high cycle fatigue test usually requires large test sample to analyze the distribution property of the fatigue strength and corresponding statistical analysis is also indispensable.",
+   "page": 2
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Crankshaft geometry: crankpin diameter (mm) and fillet radius (mm)",
+   "value": "82 mm; 5 mm",
+   "section": 1,
+   "quote": "Crankpin diameter 82 mm Crank width 100 mm Main journal diameter 29 mm Fillet 5 mm",
+   "page": 9
+  },
+  {
+   "what": "Resonant frequency of crankshaft system vs crack depth: 0 mm and 10 mm (Hz)",
+   "value": "46.2 Hz; 45.19 Hz",
+   "section": 9,
+   "quote": "0 46.2 1 46.18 2 46.14 3 46.08 4 46.04 5 45.98 6 45.86 7 45.72 8 45.56 9 45.38 10 45.19",
+   "page": 11
+  },
+  {
+   "what": "Crack depth at which growth becomes unstable and is used as failure criterion (mm)",
+   "value": "10 mm",
+   "section": 9,
+   "quote": "When the crack depth has reached 10 mm, the growth speed increases rapidly",
+   "page": 10
+  },
+  {
+   "what": "Bending moment amplitude range in nine test groups (N·m) and cycles to failure (example pairs)",
+   "value": "5946 N·m at 282484 cycles; 5768 N·m at 5670216 cycles",
+   "section": 6,
+   "quote": "282484 5946 3842252 5616 590143 6014 564569 5891 5670216 5768 1200659 5867 242227 5965 4174462 5793 1945466 5842",
+   "page": 14
+  },
+  {
+   "what": "EKF vs particle-filter prediction error, mean (%)",
+   "value": "4.1%; 9%",
+   "section": 6,
+   "quote": "5.5% 5.1% 3 3.2% 16.6% Mean value 4.1% 9%",
+   "page": 14
+  },
+  {
+   "what": "Maximum prediction error with crack depth criterion (%)",
+   "value": "7%",
+   "section": 6,
+   "quote": "the error can be controlled within the range of no more than 7%.",
+   "page": 13
+  },
+  {
+   "what": "Share of tests in the high-cycle regime (>1e6 cycles) among nine test groups",
+   "value": "five of nine",
+   "section": 6,
+   "quote": "among the nine groups of test results, five groups belongs to the relatively higher cycle cases (over 106).",
+   "page": 13
+  }
+ ]
+}

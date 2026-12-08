@@ -1,0 +1,134 @@
+{
+ "key": "quraishi2012",
+ "source_file": "sources/txt/A_quraishi2012.txt",
+ "paper_type": "experimental",
+ "tier": "secondary",
+ "scope": {
+  "claim": "Deep-rolled forged V6/1L/2.5L crankshafts in microalloyed steels (A, B) and Q-T Cr-Mo alloy steel: Ohno rotary bending coupons plus resonant bending rig tests of crank half-cuts, strain-gauged stress, R=-1.",
+  "quote": "Two types of forged crankshaft were made by using medium carbon microalloyed steels and a Cr-Mo alloy steel.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "IJET venue; forged steels only, no cast iron. Lacks detail: chemistry table and S-N figures are not recoverable from text; residual stress itself was not measured (title promises residual stress analysis, but only strain-gauge nominal stress is reported).",
+   "quote": "A detailed map is under development of the fillet radius area in terms of the hardness distribution to confirm the effect of residual stress at different locations.",
+   "page": 7
+  },
+  {
+   "claim": "Percent improvements are inconsistent: 108% from 240 to 500 N.m (should be ~108%), but nominal stress 332->688 MPa is +107%; the '230-235%' claim uses nominal stress on rolled part against unrolled coupon strength, so it overstates the real benefit.",
+   "quote": "it is estimated that the surface nominal stress of the fatigue limit increased up to 230%~235%.",
+   "page": 7
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Fillet-area fatigue strength depends on metal-flow direction: front-end coupon with flow parallel to the surface is ~10% stronger than web coupon with perpendicular flow.",
+   "section": 4,
+   "quote": "The fatigue strength of the front-end sample is 10 % higher than that of web sample.",
+   "page": 3
+  },
+  {
+   "claim": "Authors argue forged crank design should keep metal flow parallel in the fillet.",
+   "section": 4,
+   "quote": "the design of the crankshaft should be optimized to accommodate the parallel metal flow especially in the fillet radius area where crack formation can be initiated.",
+   "page": 3
+  },
+  {
+   "claim": "Microalloyed steels reach 370-390 MPa vs 410 MPa for Q-T alloy steel in rotating bending; V above 0.15% proposed to close the gap.",
+   "section": 6,
+   "quote": "Microalloy steels show a fatigue strength ranging from 370 to 390 MPa whereas the Q-T alloy steel exhibits a fatigue strength of 410 MPa.",
+   "page": 4
+  },
+  {
+   "claim": "Rig bending fatigue limit of whole crankshafts follows the same trend as coupons.",
+   "section": 6,
+   "quote": "the bending fatigue limit of microalloyed steel is 1100~1150N.m and bending fatigue limit of alloy steel is 1200N.m.",
+   "page": 4
+  },
+  {
+   "claim": "Deep rolling raises the crankshaft bending fatigue limit by 108% (1L) and 166% (2.5L) relative to unrolled.",
+   "section": 6,
+   "quote": "Hence, the deep rolled crankshaft’s bending fatigue limit was enhanced by 108% compared to that of the groove machined crankshaft.",
+   "page": 5
+  },
+  {
+   "claim": "Most crankshaft fatigue failures are due to bending rather than torsion.",
+   "section": 9,
+   "quote": "In fact, most of the crankshafts that failed in fatigue were due to bending fatigue.",
+   "page": 4
+  }
+ ],
+ "numbers": [
+  {
+   "what": "1L crank bending fatigue limit, deep rolled (4.5 kN) vs groove machined (N.m)",
+   "value": "500 N.m; 240 N.m",
+   "section": 6,
+   "quote": "The bending fatigue limit for the deep rolled crankshaft was 500N.m whereas the bending fatigue limit for the groove machined crankshaft was 240N.m.",
+   "page": 5
+  },
+  {
+   "what": "2.5L crank bending fatigue limit, rolled (7.0 kN) vs un-rolled (N.m); improvement",
+   "value": "800 N.m; 300 N.m",
+   "section": 6,
+   "quote": "the bending fatigue limit for the rolled crankshaft was 800N.m whereas the bending fatigue limit for the un- rolled crankshaft was 300N.m.",
+   "page": 5
+  },
+  {
+   "what": "2.5L crank bending fatigue limit improvement from deep rolling",
+   "value": "166%",
+   "section": 6,
+   "quote": "Thus, the deep rolled crankshaft showed a 166% improvement as compared to that of the un-rolled version.",
+   "page": 5
+  },
+  {
+   "what": "Deep rolling loads for the 1L and 2.5L cranks (kN)",
+   "value": "4.5 kN; 7.0 kN",
+   "section": 6,
+   "quote": "The rolling loads of crankshafts are 4.5kN and 7.0kN, respectively.",
+   "page": 5
+  },
+  {
+   "what": "Fillet nominal stress at fatigue limit, 1L crank unrolled vs rolled (MPa)",
+   "value": "332 MPa; 688 MPa",
+   "section": 6,
+   "quote": "applied stress of the unrolled crank was 332MPa at a bending moment fatigue limit of 240N.m whereas the nominal stress of the rolled crank was 688MPa",
+   "page": 6
+  },
+  {
+   "what": "Rotating-bending fatigue strength, microalloyed vs Q-T alloy steel (MPa)",
+   "value": "370 to 390 MPa; 410 MPa",
+   "section": 6,
+   "quote": "Microalloy steels show a fatigue strength ranging from 370 to 390 MPa whereas the Q-T alloy steel exhibits a fatigue strength of 410 MPa.",
+   "page": 4
+  },
+  {
+   "what": "Nominal fillet stress at fatigue limit of rolled 3.3L crank (MPa), by regression",
+   "value": "1239MPa~1352MPa",
+   "section": 6,
+   "quote": "The nominal stresses are in the range of 1239MPa~1352MPa.",
+   "page": 7
+  },
+  {
+   "what": "Fatigue limit increase from deep rolling reported by Richards et al. (cited)",
+   "value": "51~63%",
+   "section": 6,
+   "secondary_of": "Richards 2004",
+   "quote": "where fatigue limit increases 51~63% after deep rolling.",
+   "page": 7
+  },
+  {
+   "what": "3.3L crank bending fatigue limit, microalloyed vs alloy steel (N.m)",
+   "value": "1100~1150 N.m; 1200 N.m",
+   "section": 6,
+   "quote": "bending fatigue limit of microalloyed steel is 1100~1150N.m and bending fatigue limit of alloy steel is 1200N.m.",
+   "page": 4
+  },
+  {
+   "what": "Hardness advantage of front-end over web coupon (HB)",
+   "value": "HB 25",
+   "section": 5,
+   "quote": "the front end sample has higher hardness of HB 25 on average than the web sample due to a faster cooling rate.",
+   "page": 3
+  }
+ ]
+}

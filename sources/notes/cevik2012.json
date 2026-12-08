@@ -1,0 +1,342 @@
+{
+ "key": "cevik2012",
+ "source_file": "sources/txt/A_cevik2012.txt",
+ "paper_type": "thesis",
+ "tier": "primary",
+ "scope": {
+  "claim": "Real five-cylinder light-commercial diesel crankshafts in as-cast shell-cast ductile iron EN-GJS 800-2 vs controlled-cooled forged micro-alloyed steel 38MnVS6, unrolled and fillet-rolled (steel at 12.5/15/20/24 kN, iron at 15 kN); resonant bending fatigue (R=-1) with staircase testing at the pin fillet, RFL/Modified-Basquin MLE statistics, 3-D FE of residual stress.",
+  "quote": "Crankshafts from two different materials, were studied; ductile cast iron EN-GJS 800-2 and micro-alloyed steel 38MnVS6.",
+  "page": 4
+ },
+ "limitations": [
+  {
+   "claim": "Stresses are FE-derived elastic local fillet stresses from a rig simulation factor (includes geometry/stress concentration), not stresses on smooth specimens; rolled strengths (~800 MPa) therefore exceed what coupons would give and are not comparable to handbook fatigue limits.",
+   "quote": "a factor, covering both the effect of geometry and stress concentration, was calculated from the analysis data.",
+   "page": 176
+  },
+  {
+   "claim": "Single crankshaft design (undercut radius 1.55 mm) and single heat/supplier of each material; unrolled-vs-rolled strengths are specific to this fillet geometry.",
+   "quote": "the optimum rolling load for 38MnVS6 crankshaft with the studied design is between 20 and 24kN.",
+   "page": 197
+  },
+  {
+   "claim": "Residual stresses are FE-computed only (no X-ray measurement), valid to 1.5 mm depth with coarsening mesh; the 24 kN reduction in peak stress may be a mesh artefact per the author. FE values are below loading-unloading estimates.",
+   "quote": "the increasing mesh size through the depth may result in such a deviation as well.",
+   "page": 180
+  },
+  {
+   "claim": "Fatigue limit reduction factors rely on literature base-material strengths (304 MPa iron, min 330 MPa steel), not measured here.",
+   "quote": "The base material fatigue strengths of EN-GJS 800-2 and 38MnVS6 obtained by standard fatigue tests are listed as typically 304MPa and minimum of 330MPa respectively in literature",
+   "page": 186
+  },
+  {
+   "claim": "Text slips: section 5.4 cites Table 3.8 for 38MnVS6 undercut data (actually Table 3.9), and 5.1.5 cites 'Figures 3.16 to 3.20' for residual-stress profiles that are Figs 4.16-4.20; no numeric impact.",
+   "quote": "According to the residual stress profiles summarized on Figures 3.16 to 3.20, the general trend is that the residual stress value increases initially",
+   "page": 177
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Unrolled: ductile iron crankshaft has higher bending fatigue strength than the 38MnVS6 steel crankshaft (27%), attributed to steel's higher notch sensitivity (undercut acts as notch).",
+   "section": 6,
+   "quote": "EN-GJS 800-2 crankshaft shows a 27% higher fatigue strength than 38MnVS6 crankshaft at the unrolled state.",
+   "page": 186
+  },
+  {
+   "claim": "Notch sensitivity explains the larger reduction factor of steel: iron's low notch sensitivity makes it less affected by the undercut.",
+   "section": 6,
+   "quote": "It is a well-known fact that notch sensitivity of steel is higher than ductile cast iron",
+   "page": 187
+  },
+  {
+   "claim": "At 15 kN fillet rolling the iron/steel gap nearly closes (iron only 1.6% higher); steel gains more from rolling because of higher plastic deformability and higher peak residual stress.",
+   "section": 6,
+   "quote": "At same fillet rolling conditions, EN-GJS 800-2 crankshaft showed 1.6% higher fatigue strength than 38MnVS6 crankshaft.",
+   "page": 188
+  },
+  {
+   "claim": "S-N curves cross: with rolling, steel lasts longer in the low-cycle region but needs lower stress for failure at high cycles (opposite to the unrolled case).",
+   "section": 6,
+   "quote": "while steel crankshaft fails at higher number of cycles in low cycle region; at high cycle fatigue region, a lower amount of stress is required for failure at the same number of cycles.",
+   "page": 188
+  },
+  {
+   "claim": "Fatigue strength of rolled steel crankshaft rises with rolling load up to 20 kN; 24 kN gives lower strength because of fillet surface irregularities (workability limit between 20 and 24 kN).",
+   "section": 6,
+   "quote": "a significant improvement was obtained by the use of local fillet rolling process and an increase of fatigue strength is observed with the increasing rolling load up to 20kN.",
+   "page": 190
+  },
+  {
+   "claim": "Surface irregularities at 24 kN act as crack initiation points; load above 20 kN not recommended for this design.",
+   "section": 6,
+   "quote": "Depending on the findings within the frame of this study, using a rolling load higher than 20kN is not recommended for this crankshaft and fillet design.",
+   "page": 197
+  },
+  {
+   "claim": "FE: steel develops higher peak compressive residual stress but ductile iron has deeper effective residual stress layer at the same 15 kN rolling load.",
+   "section": 6,
+   "quote": "although a higher amount of residual stress is developed in steel crankshaft, effective depth of residual stress is higher on ductile cast iron crankshaft, rolled under the same load",
+   "page": 180
+  },
+  {
+   "claim": "Higher rolling load mainly deepens the residual stress layer rather than raising the peak.",
+   "section": 6,
+   "quote": "main effect of increased rolling load is the increased effective depth of residual stress.",
+   "page": 181
+  },
+  {
+   "claim": "Fracture: cracks start at the pin fillet and run ~55 degrees to the axis; graphite nodules at the surface debond and initiate cracks in iron, MnS and surface irregularities in steel; multiple initiation sites.",
+   "section": 9,
+   "quote": "graphite nodules near or open to the surface can serve as stress concentration points and can de-bond from the pearlite matrix under loading.",
+   "page": 176
+  },
+  {
+   "claim": "Steel fracture surfaces show striations and cleavage in the fast fracture zone; striations not resolved on ductile iron.",
+   "section": 9,
+   "quote": "Cleavage planes were also observed on the fast fracture region of the steel crankshaft fracture surfaces which shows the brittle-type of failure.",
+   "page": 176
+  },
+  {
+   "claim": "Fillet rolling plastically deforms steel much more than iron (undercut depth change 27.0% vs 13.6%, hardness +23% vs +13%), supporting its larger improvement; pearlite grain shape in iron not visibly changed.",
+   "section": 6,
+   "quote": "a hardness increase of 13% and 23% were observed for ductile cast iron and steel crankshafts at a depth of 0.75mm for the same fillet rolling conditions",
+   "page": 194
+  },
+  {
+   "claim": "Ductile iron is the economical crankshaft route (casting) while forging is used when loads need higher strength; iron has lower E (steel 210 GPa, iron 160-180 GPa), giving lower stiffness, more vibration/noise. Context (review statement, from ref. 45/46).",
+   "section": 3,
+   "secondary_of": "Çevik 2012 refs 45,46 (Ford Otosan/Heldt)",
+   "quote": "Casting is the most economical manufacturing technique in crankshaft manufacturing whereas forging is used when the expected loads on the crankshaft require a higher strength material.",
+   "page": 73
+  },
+  {
+   "claim": "Forging route as 5 steps: rolling, preforming, finishing, clipping, calibration from continuously cast billet in closed die hot forging; micro-alloyed steel crankshafts are controlled-cooled with no Q&T.",
+   "section": 2,
+   "secondary_of": "Çevik 2012 ref 45",
+   "quote": "Forging process is applied in terms of 5 main steps with the order; rolling, preforming, finishing, clipping and calibration.",
+   "page": 71
+  },
+  {
+   "claim": "Shell moulding of iron cranks: patterns heated to 230-280 degC; four casting stages melting, Mg treatment, moulding, finishing.",
+   "section": 2,
+   "secondary_of": "Çevik 2012 ref 45",
+   "quote": "two iron patterns each with the profile of half of the crankshaft are heated to a temperature range of 230 to 280°C",
+   "page": 74
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Tensile: EN-GJS 800-2 (as cast) YS MPa, UTS MPa, elongation % (mean of 5 cranks)",
+   "value": "557 MPa; 878 MPa; 3.18 %",
+   "section": 5,
+   "quote": "GJS 800-2 557 878 3.18 38MnVS6 642 943 11.96",
+   "page": 85
+  },
+  {
+   "what": "Tensile: 38MnVS6 (controlled cooled) YS MPa, UTS MPa, elongation %",
+   "value": "642 MPa; 943 MPa; 11.96 %",
+   "section": 5,
+   "quote": "GJS 800-2 557 878 3.18 38MnVS6 642 943 11.96",
+   "page": 85
+  },
+  {
+   "what": "Brinell hardness mean, EN-GJS 800-2 crankshaft (HB), 48 measurements",
+   "value": "294.5 HB",
+   "section": 5,
+   "quote": "Table 3.5 Hardness profile of ductile cast iron crankshaft. Hardness Standard Mean Mode Median Material Deviation (HB) (HB) (HB) (HB) GJS 800-2 294.5 294 294 7.5",
+   "page": 88
+  },
+  {
+   "what": "Brinell hardness mean, 38MnVS6 crankshaft (HB), 46 measurements",
+   "value": "270.9 HB",
+   "section": 5,
+   "quote": "Table 3.6 Hardness profile of steel crankshaft. Hardness Standard Mean Mode Median Material Deviation (HB) (HB) (HB) (HB) 38MnVS6 270.9 271 271 7.3",
+   "page": 88
+  },
+  {
+   "what": "Strain hardening: K (MPa) and n, EN-GJS 800-2 vs 38MnVS6",
+   "value": "K 1964, n 0.27; K 1847, n 0.21",
+   "section": 5,
+   "quote": "GJS 800-2 1964 0.27 38MnVS6 1847 0.21",
+   "page": 87
+  },
+  {
+   "what": "Chemistry EN-GJS 800-2 (wt%): C, Si, Mn, Cu",
+   "value": "C 3.89; Si 2.20; Mn 0.58; Cu 0.96",
+   "section": 3,
+   "quote": "GJS 800-2 3.89 2.20 0.58 0.01 0.01 0.04 0.03 0.01 0.96 0.04 Rest",
+   "page": 83
+  },
+  {
+   "what": "Chemistry 38MnVS6 (wt%): C, Si, Mn, V",
+   "value": "C 0.38; Si 0.56; Mn 1.42; V 0.10",
+   "section": 3,
+   "quote": "38MnVS6 0.38 0.56 1.42 0.10 0.01 0.01 0.14 0.02 0.09 0.16 0.01 0.01 Rest",
+   "page": 84
+  },
+  {
+   "what": "Median fatigue limit (RFL, 10^7 cycle run-out, R=-1, local fillet stress), unrolled: iron vs steel (MPa)",
+   "value": "193.60 MPa; 152.70 MPa",
+   "section": 6,
+   "quote": "Median fatigue limit for ductile cast iron was measured from RFL data is 193.60MPa whereas that of steel crankshaft is 152.70MPa.",
+   "page": 186
+  },
+  {
+   "what": "Median fatigue strength at 15 kN fillet rolling: iron vs steel (MPa)",
+   "value": "806.74 MPa; 793.36 MPa",
+   "section": 6,
+   "quote": "The measured median fatigue strengths are 806.74MPa and 793.36MPa respectively for fillet rolled ductile cast iron and steel crankshafts.",
+   "page": 188
+  },
+  {
+   "what": "Fatigue strength improvement factor from 15 kN fillet rolling: iron vs steel",
+   "value": "4.16; 5.20",
+   "section": 6,
+   "quote": "fatigue strength improvement factors of 4.16 and 5.20 were calculated for ductile cast iron and steel crankshafts",
+   "page": 188
+  },
+  {
+   "what": "38MnVS6 median fatigue strength (MPa) and improvement factor vs rolling load 12.5, 15, 20, 24 kN",
+   "value": "12.5 kN 756.14 (4.95); 15 kN 793.36 (5.20); 20 kN 828.18 (5.42); 24 kN 816.93 (5.35)",
+   "section": 6,
+   "quote": "12.5 756.14 4.95 15 793.36 5.20 20 828.18 5.42 24 816.93 5.35",
+   "page": 192
+  },
+  {
+   "what": "Fatigue limit reduction factors (base material to crankshaft): iron and steel",
+   "value": "1.57; 2.16",
+   "section": 6,
+   "quote": "fatigue limit reduction factor of the two materials were calculated as 1.57 and at least 2.16 respectively for the cast iron and steel crankshafts.",
+   "page": 186
+  },
+  {
+   "what": "Run-out criterion (cycles) and resonance frequencies (Hz) iron / steel",
+   "value": "35 Hz; 40 Hz",
+   "section": 6,
+   "quote": "the resonance test frequencies for the ductile cast iron and steel specimens were observed to be approximately 35 Hertz and 40 Hertz respectively.",
+   "page": 106
+  },
+  {
+   "what": "Fatigue test run-out criterion (cycles)",
+   "value": "10 million cycles",
+   "section": 6,
+   "quote": "Test run-out criterion was selected as 10 million cycles.",
+   "page": 106
+  },
+  {
+   "what": "Peak compressive residual stress (FE) at 15 kN, iron (MPa) with depth of peak (mm)",
+   "value": "742 MPa at 0.68 mm",
+   "section": 6,
+   "quote": "The maximum (peak) compressive residual stress for EN-GJS 800-2 crankshaft rolled at 15kN was found to be 742MPa at a depth of 0.68mm.",
+   "page": 180
+  },
+  {
+   "what": "Steel residual stress: peak at 15 kN and depth (mm)",
+   "value": "870 MPa at 0.32 mm",
+   "section": 6,
+   "quote": "showed a maximum residual stress value of 870MPa at a depth of 0.32mm.",
+   "page": 180
+  },
+  {
+   "what": "Effective depth where 500 MPa residual stress is reached at 15 kN: iron vs steel (mm)",
+   "value": "1.11 mm; 0.98 mm",
+   "section": 6,
+   "quote": "500MPa of residual stress is present at a depth of 1.11mm where the same residual stress value was observed at 0.98mm for steel crankshaft.",
+   "page": 180
+  },
+  {
+   "what": "Steel FE residual stress table: peak MPa / depth mm / 500 MPa depth mm for 12.5, 15, 20, 24 kN",
+   "value": "12.5 kN 836 / 0.32 / 0.90; 15 kN 870 / 0.32 / 0.98; 20 kN 890 / 0.48 / 1.17; 24 kN 845 / 0.66 / 1.24",
+   "section": 6,
+   "quote": "38MnVS6 12.5 1057 -836 0.32 0.90 38MnVS6 15 1055 -870 0.32 0.98 38MnVS6 20 1038 -890 0.48 1.17 38MnVS6 24 1057 -845 0.66 1.24",
+   "page": 178
+  },
+  {
+   "what": "Undercut depth increase from rolling at 15 kN: iron vs steel (%)",
+   "value": "13.6 %; 27.0 %",
+   "section": 6,
+   "quote": "EN-GJS 800-2 15 0.056 13.6 0.058 4.0 38MnVS6 12.5 0.078 19.0 0.073 5.0 38MnVS6 15 0.111 27.0 0.089 6.1",
+   "page": 104
+  },
+  {
+   "what": "Micro-hardness HV0.5 at 0.75 mm below fillet, iron unrolled vs 15 kN",
+   "value": "311; 352",
+   "section": 6,
+   "quote": "Unrolled Rolled at 15kN 311 352",
+   "page": 105
+  },
+  {
+   "what": "Micro-hardness HV0.5 at 0.75 mm below fillet, steel unrolled/12.5/15/20/24 kN",
+   "value": "279 / 324 / 344 / 357 / 362",
+   "section": 6,
+   "quote": "Unrolled 12.5kN 15kN 20kN 24kN 279 324 344 357 362",
+   "page": 105
+  },
+  {
+   "what": "Undercut radius machined before rolling (mm)",
+   "value": "1.55 mm",
+   "section": 2,
+   "quote": "The undercut radius applied in this study is 1.55mm with a machining tolerance of ±0.05mm",
+   "page": 93
+  },
+  {
+   "what": "Fillet roller angle to crank axis (deg)",
+   "value": "55°",
+   "section": 2,
+   "quote": "Fillet rollers apply to the crankshaft journal at an angle 55° to crank axis.",
+   "page": 93
+  },
+  {
+   "what": "Fillet rolling speed (rpm) and crank revolutions on area Y",
+   "value": "80 rpm; 12 revolutions",
+   "section": 2,
+   "quote": "at a frequency of 80 rpm with 12 crank revolutions on area Y.",
+   "page": 94
+  },
+  {
+   "what": "Induction hardening of steel journals: austenitising temperature pin/main (degC)",
+   "value": "910°C; 800°C",
+   "section": 2,
+   "quote": "journal surfaces were heated by induction approximately to 910°C at pin journals and 800°C at main journals for austenization",
+   "page": 97
+  },
+  {
+   "what": "Induction-hardened case depth, pin/main journals (mm)",
+   "value": "1.9mm; 1.7mm",
+   "section": 2,
+   "quote": "Typical case depths of 1.9mm for pin journals and 1.7mm for main journals were obtained by this process.",
+   "page": 97
+  },
+  {
+   "what": "Induction-hardened journal hardness (HRc minimum)",
+   "value": "50HRc",
+   "section": 2,
+   "quote": "Hardness obtained by this process on the journals is minimum 50HRc.",
+   "page": 97
+  },
+  {
+   "what": "Fillet rolling compressive layer depth up to (mm) per review text",
+   "value": "5mm",
+   "section": 2,
+   "secondary_of": "Çevik 2012 ref 45",
+   "quote": "generating compressive residual stress layers in the fillets to a depth up to 5mm",
+   "page": 78
+  },
+  {
+   "what": "Tempering range after induction hardening (degC)",
+   "value": "180 to 300",
+   "section": 2,
+   "secondary_of": "Çevik 2012 ref 45",
+   "quote": "It is usually performed in a furnace in 180 to 300 °C temperature range.",
+   "page": 78
+  },
+  {
+   "what": "Spiteri's iron crank fillet-rolled at 6 kN: peak residual stress MPa at depth (cited)",
+   "value": "800MPa at 0.25mm",
+   "section": 6,
+   "secondary_of": "Spiteri et al.",
+   "quote": "the maximum compressive residual stress was calculated as 800MPa at 0.25mm from the surface of the crankshaft",
+   "page": 181
+  }
+ ]
+}

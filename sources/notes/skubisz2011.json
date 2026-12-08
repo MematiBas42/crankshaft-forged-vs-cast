@@ -1,0 +1,167 @@
+{
+ "key": "skubisz2011",
+ "source_file": "sources/txt/C_skubisz2011.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Modelling plus industrial trial: drop forging in a single finisher impression (mechanical press, 0.5-0.8 m/s) of a high-pressure-pump crankshaft (simple geometry, not an engine crank) from a special heat of 38MnSiVS6 microalloyed steel, billet at 1050 C, QForm3D FEM, TTSteel cooling model, precipitation thermodynamics (V(C,N), AlN), then direct controlled air cooling in a six-zone tunnel line; tensile, hardness and microstructure checks.",
+  "quote": "On example of high-pressure-pump crankshaft problems concerning realization of drop forging of microalloyed-steel forged shaft with thermomechanical treatment involving subsequent direct controlled",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Pump crankshaft chosen for simple geometry allowing one-stage forging; it is not a multi-throw engine crank, so flash, impression count and cooling control for real engine cranks are not demonstrated.",
+   "quote": "On account of diversified cross-sections and relatively simple geometry allowing for one-stage forging, crankshaft of geometry presented in Fig. 1 was selected to the research.",
+   "page": 3
+  },
+  {
+   "claim": "No numerical grain size, ferrite/pearlite fraction or nodule-type microstructure data are given: microstructure is shown only as Fig. 10 micrographs with a qualitative statement (grain-size values such as 61.5/96.9/70.7 um are NOT in this full text).",
+   "quote": "Both pearlite grains as well as ferrite network developed in grain boundaries during direct cooling process are finely refined.",
+   "page": 13
+  },
+  {
+   "claim": "Abstract's 'uniform fine grained microstructure regardless of cross-sectional dimensions' is not backed by the results: hardness varies several to a dozen percent (up to 18 HB) between locations.",
+   "quote": "Measurements in five characteristic locations, designated in Fig. 9 with numbers from 1 to 5, indicate several to a dozen percent discrepancies.",
+   "page": 13
+  },
+  {
+   "claim": "Tensile bars (A5) are taken from the core only; only one variant (a3) met the strength minimum and by a 2 MPa margin on UTS (822 vs 820 MPa) and 10 MPa on TYS (560 vs 550 MPa); no scatter or repeat tests.",
+   "quote": "As the tensile testing involved A5 specimens taken out from the core zone of the forged part, the final strength properties resulted from overall condition of the material in the axis.",
+   "page": 13
+  },
+  {
+   "claim": "TECHNICAL INCONSISTENCY: air-flow rates simulated are written 0, 3, 10, 25 m/s in the text but 0, 5, 10, 25 m/s in the Fig. 6 caption; conclusion quotes about 20 m/s, which is not one of the simulated values. Fatigue, impact and die-life data are not reported though impact strength was mentioned as measured.",
+   "quote": "Analysis involved variable air flow rate: 0, 3, 10 and 25 m/s.",
+   "page": 11
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Conventional route preheats medium-carbon crank forgings to about 1200 C (plasticity, tool life) and gets properties by Q&T; for microalloyed steel the start temperature was lowered to 1050 C to get finer austenite and easier cooling.",
+   "quote": "the forging temperature (forging billet preheat) in traditional process involving medium carbon steel is normally held at about 1200◦ C to provide plasticity and tool life.",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "claim": "Fast mechanical press (0.5-0.8 m/s) generates much deformation heat in high-reduction zones, a reason to lower billet temperature for microalloyed forgings.",
+   "quote": "working speed of used mechanical press of 0.5÷0.8 m/s produces excessive amount of deformation heat in areas of large reduction.",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "claim": "FEM showed 1050 C billets can be fully formed in a finisher-only impression in a single blow with suitable temperature/strain fields for direct cooling.",
+   "quote": "On the basis of numerical computations it was decided, that temperature of 1050◦ C allows completion of the forging process in finisher-only die impression.",
+   "section": 2,
+   "page": 7
+  },
+  {
+   "claim": "Deformation heating of about +20 C near the flash gutter (and up to -30 C at the cavity bottom): small temperature gradients in the one-blow forging.",
+   "quote": "The biggest, 20 degrees’ deformation-related temperature increase was observed in the vicinity of the flash gutter",
+   "section": 2,
+   "page": 7
+  },
+  {
+   "claim": "Preheating must give forgeability at a minimum number of blocker impressions yet keep some carbides undissolved to avoid grain growth.",
+   "quote": "determination of preheating temperature which must provide good forgeability as to obtain desired geometry at minimum number of blocker impressions",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Controlled-cooling schedule: 40 s air (trimming), forced-air to 600-700 C, 120 s hold for precipitation, giving fine ferrite-pearlite; two of six zones suffice.",
+   "quote": "the concept of assumed time-temperature regime was to simulate 40 sec cooling on air, standing for trimming operation, and subsequent accelerated cooling with forced air to the range 600÷700◦ C,",
+   "section": 2,
+   "page": 11
+  },
+  {
+   "claim": "First two cooling variants gave too-low strength (with very high ductility); the third met minimum strength and plasticity, exceeding elongation and reduction requirements.",
+   "quote": "In the two starting efforts (cooling variants a1 and a2, shown in Fig. 8 a), unsatisfactory mechanical properties were obtained.",
+   "section": 5,
+   "page": 12
+  },
+  {
+   "claim": "Direct-cooled microalloyed crankshaft shows visibly finer pearlite and grain-boundary ferrite than the Q&T crankshaft.",
+   "quote": "difference between grain structure after conventional Q&T (Fig. 10 a) and thermo-mechanical treatment (Fig. 10 b) are obvious.",
+   "section": 4,
+   "page": 13
+  },
+  {
+   "claim": "TMT with microalloyed steel is estimated to save about 20% of manufacturing cost in automotive forgings (uncited estimate).",
+   "quote": "It is estimated that utilization of these sort of steels with thermomechanical processing in the manufacture of automotive forged parts brought manufacture savings of about 20%.",
+   "section": 8,
+   "secondary_of": "uncited estimate in introduction",
+   "page": 2
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Required properties of high-pressure-pump crankshaft: UTS (MPa), TYS (MPa), elongation (%), area reduction (%)",
+   "value": "820, 550, 12, 22",
+   "quote": "UTS 820 MPa, TYS 550 MPa, elongation 12% and area reduction at fracture 22%.",
+   "section": 5,
+   "page": 3
+  },
+  {
+   "what": "Chemical composition of 38MnSiVS6 heat, mass%: C, Si, Mn, P, S, V, Al",
+   "value": "0.36, 0.56, 1.35, 0.008, 0.055, 0.08, 0.012",
+   "quote": "Element C Si Mn P S V Al Content, % 0.36 0.56 1.35 0.008 0.055 0.08 0.012",
+   "section": 3,
+   "page": 3
+  },
+  {
+   "what": "Billet (forging start) temperature used for microalloyed steel, deg C (conventional about 1200)",
+   "value": "1050",
+   "quote": "Here, the initial billet temperature was reduced to 1050◦ C.",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "what": "Mechanical press working speed, m/s",
+   "value": "0.5÷0.8 m/s",
+   "quote": "working speed of used mechanical press of 0.5÷0.8 m/s produces excessive amount of deformation heat",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "what": "Start of precipitation: V(C,N) and AlN, deg C",
+   "value": "1030; 820",
+   "quote": "The start precipitation temperature for V(C,N) is 1030◦ C and for AlN – is 820◦ C.",
+   "section": 4,
+   "page": 10
+  },
+  {
+   "what": "Carbonitride volume fraction: total by 600 C on slow cooling, and part formed between 800 and 600 C",
+   "value": "0.27%; 0.03%",
+   "quote": "giving volume fraction equal 0.27%. But in the temperature range of 800÷600◦ C will precipitate only 0.03% of carbinitride.",
+   "section": 4,
+   "page": 10
+  },
+  {
+   "what": "Cooling line: number of independently controlled zones, with pyrometer at each",
+   "value": "six",
+   "quote": "special tube-alike cooling line containing six cooling zones",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "what": "Industrial trial result, cooling variant a3: UTS and TYS achieved vs required minima, MPa",
+   "value": "822 and 560 vs 820 and 550",
+   "quote": "Ultimate tensile strength 822 MPa and tensile yield stress 560 MPa were reported, while the minimum values (Min) were 820 MPa and 550 MPa, respectively",
+   "section": 5,
+   "page": 12
+  },
+  {
+   "what": "Variant a3 elongation and area reduction vs required minima, %",
+   "value": "16% and 24% vs 12% and 22%",
+   "quote": "it still formed a generous surplus over required level of 12% for elongation and 22% for reduction at fracture (Fig. 8 b, Min) reaching 16% and 24%, respectively (Fig. 8 b, a3)",
+   "section": 5,
+   "page": 13
+  },
+  {
+   "what": "Hardness variation across the crankshaft after controlled air cooling (about 20 m/s forced air), HB",
+   "value": "up to 18 HB",
+   "quote": "which brought about up to 18 HB hardness variation, it produced UTS higher than 820 MPa and TYS 550 MPa.",
+   "section": 5,
+   "page": 14
+  }
+ ]
+}

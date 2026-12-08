@@ -1,0 +1,113 @@
+{
+ "key": "jiregna2020",
+ "source_file": "sources/txt/A_jiregna2020.txt",
+ "paper_type": "review",
+ "tier": "secondary",
+ "scope": {
+  "claim": "Review of crankshaft fatigue-life prediction approaches (S-N, strain-life, LEFM) and of ~8 failure case studies (train V12, V16 diesel, compressor, motor vehicle, marine, ductile-iron fillet rolling). No original data.",
+  "quote": "This paper discusses several existing approaches to predicting crankshaft fatigue life. Various analytical and experimental approaches used to predict fatigue life discussed.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Low-tier venue (IJISET). Case-study sections closely paraphrase Kakade & Pasarkar (2015, cited in the introduction), with machine-translation artefacts that change technical meaning: 'increased stiffness in the deformation zone' (hardness), 'caused by tiredness' (fatigue), 'Hard surface predicts faulty communication' (rough surface/contact), 'fragile' for brittle, 'standardized SAE 1045' (normalised). Treat as context only; cite the original papers.",
+   "quote": "The compressive residual stresses caused and the increased stiffness in the deformation zone delay the initiation and propagation of fatigue crack under cyclic charge.",
+   "page": 8
+  },
+  {
+   "claim": "Superscripts lost in the extraction: '450' stands for 45 degrees fracture-plane inclination. Section number references like 'Fig. 62', 'Fig. 73' are corrupted figure/footnote numbers.",
+   "quote": "The fracture was close to the filet area, and the shaft axis of the fracture plane was inclined to 450.",
+   "page": 4
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Stress-life (S-N) is the most commonly used approach for crankshafts because of ease of implementation and available data, but it ignores plasticity and is imprecise in low-cycle fatigue; strain-life and LEFM are the alternatives.",
+   "section": 6,
+   "quote": "The stress life approach is the most commonly employed due to its ease of implementation and variety of data available.",
+   "page": 2
+  },
+  {
+   "claim": "Review conclusion: all cases were fatigue failures with crack initiation at high stress concentrations, mainly the crankpin-web fillet.",
+   "section": 9,
+   "quote": "It is found that crack is initiated at a high-stress concentration area, which in many cases, is mainly the fillet between the crankpin and the web.",
+   "page": 14
+  },
+  {
+   "claim": "Abstract: cracks can start from stress concentration or from manufacturing defects and then propagate under cyclic loads.",
+   "section": 9,
+   "quote": "The crack initiation can occur due to high-stress concentration or as a defect during manufacture and can eventually propagate under cyclic loads.",
+   "page": 1
+  },
+  {
+   "claim": "Critical regions are cross-section changes (keyways, oil holes), sharp corners, scratches and interior cracks from manufacturing defects.",
+   "section": 9,
+   "quote": "These critical regions are the change of the cross-section region (keyways, oil holes, etc.), irregularly shaped areas like sharp corners, scratches, and interior cracks due to manufacturing defects",
+   "page": 1
+  },
+  {
+   "claim": "Reported by Cevik & Gurbuz (2013): fillet rolling raised the EN GJS 800-2 crankshaft staircase endurance limit from 201 to 811 MPa (factor 4.04).",
+   "section": 6,
+   "secondary_of": "Çevik & Gürbüz 2013",
+   "quote": "it was found that 201 MPa and 811 MPa, respectively, are the fatigue endurance limit for the unrolled and rolled crankshaft.",
+   "page": 9
+  },
+  {
+   "claim": "Reported by Fonte & de Freitas: 80-90% of life of a marine 42CrMo4+Ni+V crankshaft was spent in crack nucleation.",
+   "section": 9,
+   "secondary_of": "Fonte & de Freitas 2009",
+   "quote": "It was calculated that the time spent for crack nucleation was 80-90 percent.",
+   "page": 12
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Fillet rolling, EN GJS 800-2 crank: fatigue endurance limit unrolled and rolled (MPa) by Dixon-Mood",
+   "value": "201 MPa; 811 MPa",
+   "section": 6,
+   "secondary_of": "Çevik & Gürbüz 2013",
+   "quote": "it was found that 201 MPa and 811 MPa, respectively, are the fatigue endurance limit for the unrolled and rolled crankshaft.",
+   "page": 9
+  },
+  {
+   "what": "Fillet-rolled over unrolled fatigue strength factor",
+   "value": "4.04",
+   "section": 6,
+   "secondary_of": "Çevik & Gürbüz 2013",
+   "quote": "rolled fatigue strength is more excellent than unrolled by the 4.04 components.",
+   "page": 9
+  },
+  {
+   "what": "Staircase specimens used, rolled (24 unrolled stated in same sentence as words)",
+   "value": "26",
+   "section": 6,
+   "secondary_of": "Çevik & Gürbüz 2013",
+   "quote": "Twenty-four unrolled specimens and 26 rolled specimens were used to perform the tests for calculating fatigue life by the staircase process.",
+   "page": 9
+  },
+  {
+   "what": "SAE 1045 motor-vehicle crank nominal UTS and yield (MPa), mass (kg)",
+   "value": "625 MPa; 530 MPa; 21 kg",
+   "section": 5,
+   "secondary_of": "Fonte 2013",
+   "quote": "Its nominal tensile strength is approximately 625 MPa and yields 530 MPa. It has a weight of 21 kg and a length of 560 mm.",
+   "page": 10
+  },
+  {
+   "what": "Metkar et al.: LEFM predicted failure when crack grows from 1 to 1.5 mm (CDA predicts 5 to 6 mm)",
+   "value": "1 mm to 1.5 mm",
+   "section": 9,
+   "secondary_of": "Metkar et al. 2013",
+   "quote": "The LEFM result suggests the component failure as the crack propagates from 1 mm to 1.5 mm.",
+   "page": 3
+  },
+  {
+   "what": "Espadafor et al.: average stress as share of yield in a V16 diesel generator crank that failed after 20,000 h (%)",
+   "value": "40 percent",
+   "section": 9,
+   "secondary_of": "Espadafor 2009",
+   "quote": "The average stress received was 40 percent of the material yield",
+   "page": 7
+  }
+ ]
+}

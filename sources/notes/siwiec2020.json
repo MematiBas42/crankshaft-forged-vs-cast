@@ -1,0 +1,145 @@
+{
+ "key": "siwiec2020",
+ "source_file": "sources/txt/C_siwiec2020.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Experimental (preliminary, industrial data from ForgeX Polska): three ball-shaped 28 N hammer forgings of microalloyed 38MnVS6 steel (forged from 1250 C on a 5-t hammer, air cooled) given a double normalising treatment (910 C with fan, then 880 C in air) and tested for Re, Rm, HBW and microstructure.",
+  "quote": "Analysis was occurred based on results of the normalization process of three forgings for use in the automotive industry, ball-shaped and weight 28 N, forged from a temperature of 1250 ° C from",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Only three small ball-shaped forgings, no scatter/statistics, no crankshaft geometry, no fatigue, no numerical grain size; microstructure shown only in one micrograph pair (Fig. 2).",
+   "quote": "Aim of the study was preliminary to analyse the influence of twice the normalization process of micro-alloyed steel 38MnVS6 on its microstructure and mechanical properties.",
+   "page": 1
+  },
+  {
+   "claim": "Elongation (A5 >= 15%) and impact (KV min 27 J/cm2) are listed as requirements and a Charpy hammer is listed, but no elongation or impact results are reported; only Re, Rm and hardness are analysed.",
+   "quote": "As the part of selected subject of the work, it was analysed main, selected mechanical properties, ie. yield strength (Re, MPa), tensile strength (Rm, MPa) and hardness (HBW).",
+   "page": 3
+  },
+  {
+   "claim": "TECHNICAL: Table 2 gives required hardness as '4.51 - 3.97 HBW' (these look like Brinell indentation diameters in mm, about 178-232 HB for 10/3000, not HBW values; measured 217-252 HBW). Text says single-normalised Re of samples 1 and 3 was 431 and 424 MPa, while Table 3 gives 413 and 424 MPa. Table 3 row labels also overlap (columns for 'forging without heat treatment' are split).",
+   "quote": "Despite this, the yield strength was not achieved yet, which for samples about numbers 1 and 3 were respectively equal 431 MPa and 424 MPa.",
+   "page": 4
+  },
+  {
+   "claim": "Reported gains from double normalising are modest: Rm fell only from 751-756 (single) to 734-767 MPa (double) while Re rose from 413-478 to 463-481 MPa; one double-normalised sample (767.38 MPa) is within 3 MPa of the 770 MPa limit; hardness after double normalising is not given.",
+   "quote": "In turn, it was shown that made double normalization process was effective and allows achieved all intended mechanical properties.",
+   "page": 4
+  }
+ ],
+ "findings": [
+  {
+   "claim": "38MnVS6 is a medium-carbon Mn microalloyed (V, Al, Ti) steel for controlled cooling from forging temperature, used for automotive forgings incl. crankshafts (as claimed by authors with citations).",
+   "quote": "Therefore, it has particularly application to production the automotive components in the form of forgings [10,11], for example crankshafts [12]",
+   "section": 3,
+   "page": 1
+  },
+  {
+   "claim": "Microalloyed forgings produced under the right conditions need no normalising; normalising is only a corrective step.",
+   "quote": "forgings made of micro-alloy steel, it is important the fact that when are produced under the right conditions, they do not require normalization.",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Forging route: 105 x 105 mm cut bar heated in gas furnace at 1250 C and forged in a die on a five-ton hammer, then air cooled.",
+   "quote": "the bit of material was heated in the gas furnace at temperature 1250 °C, in a matrix on the five-ton hammer, receiving forging with a ball shape and weight 28 N, which was cooling was on free air.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "claim": "Mill material and as-forged condition exceed the Rm upper limit (770 MPa), so tensile strength is too high as forged.",
+   "quote": "incompatibilities meeting properties of tensile strength, which were exceeded 770 MPa were shown.",
+   "section": 5,
+   "page": 4
+  },
+  {
+   "claim": "A single normalising treatment brought hardness and (partly) yield into range, but yield still missed 450 MPa on two of three samples.",
+   "quote": "it was demonstrated that made one time of normalization process allow achieved only selected mechanical properties, resp. yield strength and hardness.",
+   "section": 5,
+   "page": 4
+  },
+  {
+   "claim": "Double normalising gave a homogeneous, fine-grained pearlite-ferrite microstructure and all required strength values (Re >= 450, Rm 600-770 MPa).",
+   "quote": "It was concluded that the double normalization process was allowed achieved homogeneous, fine-grained perliteferritic microstructure.",
+   "section": 4,
+   "page": 4
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Forging (billet) temperature, deg C, and hammer size",
+   "value": "1250 °C, five-ton",
+   "quote": "the bit of material was heated in the gas furnace at temperature 1250 °C, in a matrix on the five-ton hammer",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Two-step normalising: furnace temperature (deg C) and cooling, step 1 and step 2",
+   "value": "910 °C, fan 5200 rpm; 880 °C, open air",
+   "quote": "at temperatures 910 °C (cooling under the fan 5200 rpm) and 880 °C (cooling in open air)",
+   "section": 2,
+   "page": 1
+  },
+  {
+   "what": "Total normalising time per step, s (4 h 30 min)",
+   "value": "16200 seconds",
+   "quote": "Total time of normalization both in the first and second steps was 16200 seconds (i.e. 4h 30 minutes) by moving the tape every 1800 seconds",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Required properties: hardness (as printed, '4.51-3.97 HBW'), Re (MPa), Rm (MPa), A5 (%), KVmin (J/cm2)",
+   "value": "4.51 – 3.97; >= 450; 600 – 770; >= 15; 27",
+   "quote": "Hardness [HBW] Yield Strength Re [MPa] Tensile Strength Rm [MPa] Elongation A5 [%] KVmin [J/cm2] 4.51 – 3.97 ≥ 450 600 – 770 ≥ 15 27",
+   "section": 5,
+   "page": 3
+  },
+  {
+   "what": "Mill (rolled) material, samples 1-3: Re (MPa), Rm (MPa), HBW",
+   "value": "Re 578, 568, 593; Rm 822, 821, 852; HBW 234, 249, 241",
+   "quote": "Material from the smelter 1-2-3 578 – 568 - 593 822 - 821- 852 234 - 249 - 241",
+   "section": 5,
+   "page": 4
+  },
+  {
+   "what": "Yield strength Re (MPa), samples 1-3: as forged without heat treatment; after one normalising; after double normalising",
+   "value": "512, 514, 505; 413, 478, 424; 480.59, 473.5, 463.01",
+   "quote": "Forging without heat treatment 1 -2-3 512 - 514 - 505 Forging after normalization 1 -2 - 3 413 - 478 - 424 Forging after normalizing twice 1 -2 - 3 480.59 – 473.5 – 463.01",
+   "section": 5,
+   "page": 4
+  },
+  {
+   "what": "Tensile strength Rm (MPa), samples 1-3, row assignment inferred from table order: as forged; after one normalising; after double normalising",
+   "value": "825, 833, 825; 751, 752, 756; 733.83, 767.38, 741.08",
+   "quote": "825 - 833 - 825 751- 752 - 756 733.83 – 767.38 – 741.08",
+   "section": 5,
+   "page": 4
+  },
+  {
+   "what": "Hardness HBW, samples 1-3, row assignment inferred: as forged without heat treatment 249, 249, 252; after one normalising 224, 224, 217; (none given after double)",
+   "value": "249, 249, 252; 224, 224, 217",
+   "quote": "733.83 – 767.38 – 741.08 249 - 249 - 252 224 - 224 -217",
+   "section": 5,
+   "page": 4
+  },
+  {
+   "what": "Share of production cost that is machining of microalloyed steel, %",
+   "value": "50 % - 60 %",
+   "quote": "although that steel needs the mechanical machining constituting approx. 50 % - 60 % of all production costs [4]",
+   "section": 8,
+   "secondary_of": "Ebrahimi & Moshkar 2007",
+   "page": 1
+  },
+  {
+   "what": "Energy/production cost saving of microalloyed steel vs heat-treated and vs hardened steel, %",
+   "value": "30 % and 20 %",
+   "quote": "is allowed to reduce the energy and production costs [7,11,14], for example compared to heat-treated steel or hardened steel by 30 % and 20 % respectively [1].",
+   "section": 8,
+   "secondary_of": "Ding 2006",
+   "page": 1
+  }
+ ]
+}

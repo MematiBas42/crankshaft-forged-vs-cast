@@ -1,0 +1,43 @@
+{
+ "key": "doe2015",
+ "source_file": "sources/txt/D_doe2015.txt",
+ "paper_type": "government data report (DOE AMO bandwidth study)",
+ "tier": "government report",
+ "numbers": [
+  {
+   "what": "EAF steelmaking current typical onsite energy, GJ/t (gas 0.51, electricity 1.65, total 2.16)",
+   "value": "1.65",
+   "locator": "Table A3-6",
+   "page": 68,
+   "quote": "Electricity                        1.42                    1.65           Estimated from AIST 2011"
+  },
+  {
+   "what": "EAF natural gas",
+   "value": "0.51",
+   "locator": "Table A3-6",
+   "page": 68,
+   "quote": "Natural Gas                        0.44                    0.51           Estimated from AIST 2011"
+  },
+  {
+   "what": "Continuous casting onsite energy, GJ/t (gas 0.09, electricity 0.08, utilities 0.05, total 0.22)",
+   "value": "",
+   "locator": "Table A3-8",
+   "page": 68,
+   "quote": "Table A3-8. Current Typical Energy Intensity Estimate for Continuous Casting"
+  },
+  {
+   "what": "Hot rolling, section mills, onsite GJ/t (gas 2.08, utilities 0.03, electricity 0.40, total 2.51)",
+   "value": "",
+   "locator": "Table A3-9",
+   "page": 69,
+   "quote": "Section Mills\n                                                                               Based on NRC 2007 Figure 4-16\nNatural Gas                          1.79                      2.08"
+  },
+  {
+   "what": "Offsite electricity value incl. losses",
+   "value": "10,553 Btu/kWh",
+   "locator": "Table notes",
+   "page": 28,
+   "quote": "value of electricity from offsite sources including generation and transmission losses is determined to be 10,553 Btu/kWh"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "key": "hawryluk2022",
+ "source_file": "sources/txt/D_induction2022.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Industrial redesign of a pusher-type induction billet heater (3 variable-frequency sections, FEM-modelled in CEDRAT Flux, automated loading) for C45 steel charges (diameter 35 mm, 132 mm long, steering-system forgings); compared scale mass/thickness and decarburization with the older two-section constant-frequency heater; 8 h run of >5700 charges.",
+  "quote": "The main aim of the studies is to obtain a repeatable and stable temperature distribution as well as the possibility to reduce the size of decarburization and oxidation (scale) of the charge during",
+  "page": 4
+ },
+ "limitations": [
+  {
+   "claim": "Title and abstract speak of increased heating efficiency but no energy consumption (kWh/t) or electrical efficiency is reported, only temperature uniformity, scale and reject rate. For C45 charges of small diameter, not crankshaft billets (steering parts); old vs new comparison uses different charge lengths (53 vs 132 mm) and one forging vs double forging per charge.",
+   "quote": "The investigations were conducted for a double charge length (due to the consideration of forging in a multiplied-double system in the future) in respect to the solution applied so far",
+   "page": 5
+  },
+  {
+   "claim": "Internal inconsistencies: trial statistics differ between Section 3.3 (mean 1195 C, max deviation 15 C, scatter 22 C) and Conclusions (mean 1202 C, deviation 9 C, scatter 19 C); decimal comma typo '5.764 charges' versus 'over 5700'; 'scale reduced by about 1,1%' is percentage points of charge mass (2% to 0.9%), not a relative reduction; 705 kg/h is throughput, not efficiency.",
+   "quote": "During the whole test, 5.764 charges were heated, out of which 59 items were cast away due to underheating",
+   "page": 14
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Literature cited by authors: up to 3% of steel mass can become scale in heating (waste) and over 1% decarburization; scale and decarburization are the main problem of billet heating.",
+   "quote": "depending on the heating parameters, even 3% mass volume of steel can be turned into scale during heating, thus going to waste, and over 1% constitutes decarburization.",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "claim": "For large automotive series, protective atmospheres are mostly rejected for economic reasons; induction heating is chosen for efficiency, easy automation and low cost.",
+   "quote": "Unfortunately, introducing a protective atmosphere is not always possible due to the limitations resulting from the specificity of some processes realized in open space, but mostly for economic",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "claim": "Typical staged induction heating for low/medium-carbon forging steel: to 550-600 C, then 850-900 C, then rapid final heating to 1150-1250 C; shortening the final high-temperature hold reduces scale and decarburization.",
+   "quote": "rapid annealing up to the desired forging temperatures values is realized (usually 1150–1250 °C) due to the limitation in the grain growth and decarburization of the surface",
+   "section": 2,
+   "page": 6
+  },
+  {
+   "claim": "Old heater: scale 8 g on a 401 g charge (2% of mass) with 0.09-0.13 mm scale layer; new heater: 9 g on a 998 g charge (0.9% of mass), 0.02-0.04 mm fine loose scale.",
+   "quote": "the average of 8 g of material was obtained (Figure 10c), which constituted 2% of the total mass of the charge.",
+   "section": 8,
+   "page": 20
+  },
+  {
+   "claim": "Maximum decarburization depth fell from 250 um (old) to 150 um (new heater).",
+   "quote": "the decarburization in the extreme case equaled 250 µm (Figure 11a). In the case of the developed new heating technique, the decarburization in its maximal point equaled 150 µm",
+   "section": 2,
+   "page": 21
+  },
+  {
+   "claim": "Industrial 8 h trial: 5764 charges heated, 59 rejected underheated (start-up/shutdowns), 6 overheated; reject rate 1.02%; mean temperature 1199 C. Shows low heating-related material loss and stable production.",
+   "quote": "The reject rate was determined at the level of 1.02%, of which 0.1% was due to overheating.",
+   "section": 8,
+   "page": 15
+  },
+  {
+   "claim": "Overall result stated by authors: oxidation (scale) reduced by about 1.1 percentage points and decarburization by about 40% relative to the previous heater.",
+   "quote": "oxidation on the charge surface was lowered by about 1,1%, and the decarburization of the surface by as much as 40%, in respect to the solution applied so far.",
+   "section": 8,
+   "page": 22
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Maximum steel mass that can turn to scale in heating (literature statement; percent of mass)",
+   "value": "3%",
+   "secondary_of": "literature cited by authors, ref [3]",
+   "quote": "even 3% mass volume of steel can be turned into scale during heating, thus going to waste",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Forging heating temperature range used for steel charge, C",
+   "value": "1150–1250",
+   "quote": "desired forging temperatures values is realized (usually 1150–1250 °C)",
+   "section": 2,
+   "page": 6
+  },
+  {
+   "what": "Scale mass old heater: g on 401 g charge, share of charge mass",
+   "value": "8 g; 2%",
+   "quote": "the average of 8 g of material was obtained (Figure 10c), which constituted 2% of the total mass of the charge.",
+   "section": 8,
+   "page": 20
+  },
+  {
+   "what": "Scale mass new heater: g on 998 g charge, share of charge mass",
+   "value": "9 g; 0.9%",
+   "quote": "An attempt at removing the scale was made, where 9 g of material was obtained (Figure 10d), which constitutes 0.9% of the charge mass.",
+   "section": 8,
+   "page": 20
+  },
+  {
+   "what": "Scale layer thickness old heater, mm",
+   "value": "0.09–0.13 mm",
+   "quote": "scale in its surface combined form (Figure 9a) with the thickness of 0.09–0.13 mm (Figure 10a)",
+   "section": 8,
+   "page": 20
+  },
+  {
+   "what": "Scale layer thickness new heater, mm",
+   "value": "0.02–0.04 mm",
+   "quote": "The measurement showed a layer thickness of 0.02–0.04 mm (Figure 10b).",
+   "section": 8,
+   "page": 20
+  },
+  {
+   "what": "Maximum decarburization depth, old vs new heater, um",
+   "value": "250 µm; 150 µm",
+   "quote": "the decarburization in the extreme case equaled 250 µm (Figure 11a). In the case of the developed new heating technique, the decarburization in its maximal point equaled 150 µm",
+   "section": 2,
+   "page": 21
+  },
+  {
+   "what": "Reject rate over 8 h trial (of which overheating 0.1%)",
+   "value": "1.02%; 0.1%",
+   "quote": "The reject rate was determined at the level of 1.02%, of which 0.1% was due to overheating.",
+   "section": 8,
+   "page": 15
+  },
+  {
+   "what": "Simulated heater throughput, kg/h (C45 bars 35 mm diameter x 132 mm, three 600 mm sections, about 1500 Hz, 2187 A)",
+   "value": "705 kg/h",
+   "quote": "calculated heating current of 2187 A, the effect of which was efficiency at the level of 705 kg/h",
+   "section": 2,
+   "page": 7
+  },
+  {
+   "what": "Heated bar count in 15 min trial (production rate indicator)",
+   "value": "165",
+   "quote": "In the research trial lasting 15 min, 165 bars were heated to the assumed temperature.",
+   "section": 2,
+   "page": 12
+  }
+ ]
+}

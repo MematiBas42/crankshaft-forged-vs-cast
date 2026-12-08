@@ -1,0 +1,103 @@
+{
+ "key": "ciceri2010",
+ "source_file": "sources/txt/D_ciceri2010.txt",
+ "paper_type": "review",
+ "tier": "primary",
+ "scope": {
+  "claim": "Spreadsheet-style tool estimating embodied materials energy plus manufacturing energy (MJ/kg processed) from a bill of materials, validated against 9 published product LCIs (mostly electronics/appliances); compiles MJ/kg ranges for metal processes from earlier MIT theses.",
+  "quote": "This study proposes an easy-to-use methodology to estimate the materials embodied energy and manufacturing energy for a product.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Tool is a quick-check estimator for products from a BOM, not a process model of a crankshaft; authors say it only gives a sense of direction.",
+   "quote": "The proposed tool is accurate enough to give a sense of direction, which is its purpose.",
+   "page": 4
+  },
+  {
+   "claim": "Table 1 is garbled in the text extraction: the column alignment of process names, ranges and reference numbers is lost, so assigning die casting 14.9 vs forging 16.3 to a specific reference is uncertain; the single-number entries have no stated condition (part size, steel vs aluminium). Verify against the PDF figure before citing. Also the die casting/forging order in the extraction does not make clear which value belongs to which process.",
+   "quote": "Sand casting 11.6 - 15.4 [3] [6] die casting 14.9 Forging 16.3 [7] [8]",
+   "page": 2
+  },
+  {
+   "claim": "Table 1 row-to-value mapping checked on the 200 dpi PDF render (p. 2): iron casting 19-29, sand casting 11.6-15.4, die casting 14.9, forging 16.3, machining 5.3-7.5 MJ/kg processed; values are compiled from other studies (refs [3]-[9]).",
+   "quote": "Table 1 summarises these figures included in this\nmethodology.",
+   "page": 2
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Embodied energy of the material generally dominates over manufacturing-process energy in a product's materials+manufacturing energy.",
+   "quote": "In general, the embodied energy of the materials is dominant when compared to the manufacturing energy requirements to process the materials.",
+   "section": 8,
+   "page": 1
+  },
+  {
+   "claim": "Iron casting energy depends on the melting technology (cupola, heel electric induction, batch electric induction); the paper uses 19-29 MJ/kg, attributed to Jones (2007) MIT thesis.",
+   "quote": "in the case of iron casting, the range depending production melting technonologies (furnaces): Cupola melting, heel electric induction, batch electric induction.",
+   "section": 8,
+   "page": 1
+  },
+  {
+   "claim": "Conventional metal-processing energies (casting, forging, machining) roughly fall in 1-30 MJ/kg; advanced processes (e.g. waterjet) are higher because of higher processing rates.",
+   "quote": "most of these energy figures on conventional manufacturing processes for metals (with the exception of advanced processes, which have higher processing rates and therefore higher energy intensities",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "claim": "In the simplified version of the tool the authors apply 15 MJ/kg of processed material for manufacturing (as a generic figure) with materials embodied energy at the 75th percentile.",
+   "quote": "The processing energy figure of materials for each product has been taken as 15MJ/kg of material processed in general, instead of each of the individual manufacturing processing figure given in the",
+   "section": 8,
+   "page": 4
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Iron casting energy range (MJ/kg), depends on furnace type",
+   "value": "19 MJ/kg – 29 MJ/kg",
+   "secondary_of": "Jones 2007 (MIT MSc thesis, ref [3])",
+   "quote": "The value reported and used in this methodology is 19 MJ/kg – 29 MJ/kg [3].",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Table 1 conventional-process energy ranges, MJ/kg processed: machining 5.3-7.5, milling 1.3-2.6, grinding 8.8 (column alignment garbled in extraction)",
+   "value": "5.3 - 7.5; 1.3 - 2.6; 8.8",
+   "secondary_of": "Dahmus & Gutowski 2004; Baniszewski 2005 (refs [4],[5])",
+   "quote": "Machining 5.3 - 7.5 Milling 1.3 - 2.6 Grinding [4] [5] 8.8",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Table 1 sand casting energy range, MJ/kg",
+   "value": "11.6 - 15.4",
+   "secondary_of": "Dalquist & Gutowski 2004 (ref [6]); mapping from garbled table",
+   "quote": "Grinding [4] [5] 8.8 Iron Casting 19 - 29 Sand casting 11.6 - 15.4",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Table 1 die casting 14.9 and steel forging 16.3 MJ/kg (single values; mapping to refs [7] Dalquist die casting and [8] Kubo 1999 steel forging inferred from reference list order)",
+   "value": "14.9; 16.3",
+   "secondary_of": "Dalquist & Gutowski 2004 (die casting); Kubo et al. 1999 (forging)",
+   "quote": "die casting 14.9 Forging 16.3",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Table 1 finish machining energy (tool and die manufacture context, ref [9] Morrow 2004), MJ/kg",
+   "value": "24",
+   "secondary_of": "Morrow, Qi & Skerlos 2004",
+   "quote": "Forging 16.3 [7] [8] Finish Machining 24 [9]",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Generic manufacturing energy used in the simplified tool, MJ/kg of material processed",
+   "value": "15 MJ/kg",
+   "quote": "The processing energy figure of materials for each product has been taken as 15MJ/kg of material processed in general",
+   "section": 8,
+   "page": 4
+  }
+ ]
+}

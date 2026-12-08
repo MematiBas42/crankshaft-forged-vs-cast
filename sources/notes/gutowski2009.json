@@ -1,0 +1,119 @@
+{
+ "key": "gutowski2009",
+ "source_file": "sources/txt/D_gutowski2009.txt",
+ "paper_type": "review",
+ "tier": "primary",
+ "scope": {
+  "claim": "Exergy/energy analysis of 20 manufacturing processes (machining, casting incl. iron induction melting and cupola, injection moulding, EDM, waterjet, semiconductor, nano) plotting specific electrical work (MJ/kg) vs process rate; includes an exergy balance of a batch electric induction iron-melting furnace. No forging or crankshaft data.",
+  "quote": "In all, 20 processes are analyzed.",
+  "page": 2
+ },
+ "limitations": [
+  {
+   "claim": "No forging, die-casting or heat-treatment data; casting is covered only via metal melting (iron induction/cupola). Data are in a log-log figure; the underlying table is in the Supporting Information, not in the text, so only stated bounds are usable.",
+   "quote": "(Note that the data for this figure are given in the Supporting Information.)",
+   "page": 5
+  },
+  {
+   "claim": "Figure 4 electricity data exclude facility-level air handling and extra equipment; the paper itself says they may need modification to match life-cycle literature (e.g. injection moulding 3 MJ/kg electricity vs about 20 MJ/kg with all subprocesses). Electricity is not converted to primary energy in Fig. 4.",
+   "quote": "Additionally, the data in Figure 4 do not include facility level air handling and environmental conditioning",
+   "page": 6
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Conventional processes (machining, injection moulding, metal melting for casting) sit at the bottom of the specific-work plot, between the 1 MJ/kg melting-work line and about 10 MJ/kg; machine-support functions dominate machine energy at low production rates.",
+   "quote": "The processes at the bottom, between the horizontal lines, are the older, more conventional manufacturing processes such as machining, injection molding, and metal melting for casting.",
+   "section": 8,
+   "page": 5
+  },
+  {
+   "claim": "Electrical process power follows W = W0 + k*mdot: idle/support power plus a term proportional to throughput; specific work falls with production rate until it levels at 1-10 MJ/kg above about 10 kg/h. Supports the production-rate argument for unit energy.",
+   "quote": "At about 10 kg/h there is a transition to a more constant work requirement, essentially between 1 and 10 MJ/kg.",
+   "section": 8,
+   "page": 5
+  },
+  {
+   "claim": "On an automotive machining line, actual metal cutting is only a small fraction of line electricity; the rest is support equipment (coolant, hydraulics, handling), worse at low production rates.",
+   "quote": "requirement for the actual machining in terms of electricity is only 14.8% of the total.",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "claim": "The lower reference line, 1 MJ/kg, is about the minimum work needed to melt aluminium or iron; plastic deformation work (milling, machining) lies just below it.",
+   "quote": "The lower one at 1 MJ/kg is approximately equal to the minimum work required to melt either aluminum or iron.",
+   "section": 8,
+   "page": 5
+  },
+  {
+   "claim": "Exergy audit of a batch electric induction gray-iron melt: input exergy 10.43 MJ (scrap metallics 5.08, remelt 2.51, additives 1.13, electricity 1.72) for 1.0 kg of melt of 8.25 MJ exergy; degree of perfection (ηP) 0.79. Electricity is a minor part (about 16%) of input exergy.",
+   "quote": "electricity 1.72 total in 10.43 gray iron melt Useful Output 1.0 8.25 total out 8.25 degree of perfection (ηP) 0.79",
+   "section": 8,
+   "page": 6
+  },
+  {
+   "claim": "Degree of perfection of conventional processes generally lies in 0.05-0.8 (versus 1e-4 to 1e-6 for semiconductor processes).",
+   "quote": "the degree of perfection is generally in the range of 0.05-0.8 for conventional processes",
+   "section": 8,
+   "page": 6
+  },
+  {
+   "claim": "Induction iron melters draw 0.5-5 MW and the coke-fired cupola about 28 MW (exergy basis); electrical power of most processes is only 5-50 kW.",
+   "quote": "the electric induction melters use between 0.5 and 5 MW of power, and the cupola melter uses approximately 28 MW of power.",
+   "section": 8,
+   "page": 5
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Automotive machining line: share of line electricity used by actual machining (maximum)",
+   "value": "14.8%",
+   "quote": "requirement for the actual machining in terms of electricity is only 14.8% of the total.",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "what": "Minimum work to melt aluminium or iron, MJ/kg (reference line k)",
+   "value": "1 MJ/kg",
+   "quote": "The lower one at 1 MJ/kg is approximately equal to the minimum work required to melt either aluminum or iron.",
+   "section": 8,
+   "page": 5
+  },
+  {
+   "what": "Specific electrical work above ~10 kg/h process rate, MJ/kg (range)",
+   "value": "between 1 and 10 MJ/kg",
+   "quote": "At about 10 kg/h there is a transition to a more constant work requirement, essentially between 1 and 10 MJ/kg.",
+   "section": 8,
+   "page": 5
+  },
+  {
+   "what": "Typical electrical power of manufacturing equipment, kW",
+   "value": "5-50 kW",
+   "quote": "the electrical power requirements of many manufacturing processes are actually quite constrained, often in the range 5-50 kW.",
+   "section": 8,
+   "page": 4
+  },
+  {
+   "what": "Electric induction iron melter power (MW) and cupola power (MW)",
+   "value": "0.5 and 5 MW; 28 MW",
+   "quote": "the electric induction melters use between 0.5 and 5 MW of power, and the cupola melter uses approximately 28 MW of power.",
+   "section": 8,
+   "page": 5
+  },
+  {
+   "what": "Batch induction gray-iron melt exergy balance, MJ per 1.0 kg melt: electricity 1.72; total input 10.43; useful output 8.25; degree of perfection (ηP) 0.79",
+   "value": "1.72; 10.43; 8.25; 0.79",
+   "secondary_of": "Jones 2007 / Branham et al. 2008 (refs 26, 27, co-authors)",
+   "quote": "electricity 1.72 total in 10.43 gray iron melt Useful Output 1.0 8.25 total out 8.25 degree of perfection (ηP) 0.79",
+   "section": 8,
+   "page": 6
+  },
+  {
+   "what": "Degree of perfection range of conventional processes",
+   "value": "0.05-0.8",
+   "quote": "the degree of perfection is generally in the range of 0.05-0.8 for conventional processes",
+   "section": 8,
+   "page": 6
+  }
+ ]
+}

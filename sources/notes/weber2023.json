@@ -1,0 +1,75 @@
+{
+ "key": "weber2023",
+ "source_file": "sources/txt/W_weber2023.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "Heavy-section ADI planet carrier: casting simulation, local microstructure, fatigue strength vs casting modulus, topology optimisation.",
+  "locator": "Abstract",
+  "quote": "The use case of this study is a planet carrier of a wind turbine gearbox manufactured from austempered ductile cast iron ADI-GJS-1050‑6.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Heavy-section wind-turbine castings (modulus 2.5-4.2 cm), far thicker than automotive crankshaft sections; ADI grade.",
+   "locator": "4.3",
+   "quote": "Due to limited experimental validation, the maximum feedmod of 5 cm was set as the bound of the validity range.",
+   "page": 1
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Chvorinov's rule t_S = c M^2 used for solidification time prediction from the casting modulus V/S.",
+   "section": 2,
+   "locator": "3.2",
+   "quote": "Based on Chvorinov’s rule [20] the casting modulus is proportional to the solidification time:",
+   "page": 1
+  },
+  {
+   "claim": "Mould constant depends on alloy, mould material and pouring temperature; cancels in ratios for one casting.",
+   "section": 2,
+   "locator": "3.2",
+   "quote": "where *c* is a constant depending on cast alloy, mold material, and pouring temperature.",
+   "page": 1
+  },
+  {
+   "claim": "Casting modulus = volume / cooling surface.",
+   "section": 2,
+   "locator": "3.2",
+   "quote": "In contrast to the classical approach of solidification time prediction using the casting modulus, defined by the volume *V* and the cooling surface *S*",
+   "page": 1
+  },
+  {
+   "claim": "Local solidification (modulus) changes fatigue strength of the same cast iron by 11.7-16.7%.",
+   "section": 4,
+   "locator": "2 Material",
+   "quote": "With 11.7% and 16.7% change in local fatigue strength, respectively, a significant influence of local microstructure and, thus, local solidification and heat treatment can be identified.",
+   "page": 1
+  },
+  {
+   "claim": "Thin (low-modulus) regions have the highest UTS and fatigue strength.",
+   "section": 4,
+   "locator": "4.3",
+   "quote": "Highest ultimate tensile strength and fatigue strength can be observed in regions with lowest feedmods, e.g. close to the surface of the component and at the corners.",
+   "page": 1
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Cube side (mm) and casting modulus (cm)",
+   "value": "150, 200, and 250 mm (casting modules 2.5, 3.3, and 4.2 cm",
+   "section": 4,
+   "locator": "2 Material",
+   "quote": "Sampling was done using cubes of side lengths 150, 200, and 250 mm (casting modules 2.5, 3.3, and 4.2 cm, respectively)",
+   "page": 1
+  },
+  {
+   "what": "Change of fatigue strength between casting moduli (%)",
+   "value": "11.7% and 16.7%",
+   "section": 6,
+   "locator": "2 Material",
+   "quote": "With 11.7% and 16.7% change in local fatigue strength",
+   "page": 1
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "key": "deguchi2017",
+ "source_file": "sources/txt/B_deguchi2017.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "As-cast ferritic-pearlitic ductile cast iron (graphite 10.5 %, ferrite 45.3 %, pearlite 44.2 %, UTS 552 MPa); smooth and circumferentially notched (depth 10-2500 um, root radius 5 and 50 um) specimens; rotating bending (R=-1) and tension-compression (R=0.1) fatigue tests; fatigue limit defined at 10^7 cycles; area-parameter model extended to stress ratio.",
+  "quote": "The area fractions in the microstructure were 10.5% for graphite, 45.3% for ferrite and 44.2% for pearlite, respectively.",
+  "page": 3
+ },
+ "limitations": [
+  {
+   "claim": "Small laboratory specimens, one as-cast heat, electro-polished surface (about 10 um removed), artificial notches instead of real casting shrinkage or porosity; only R=-1 and 0.1 tested, so the mean-stress coefficient is based on two ratios. Not crankshaft-scale data.",
+   "quote": "Before the fatigue test, the surface layer of about 10 μm in thickness was removed from the specimens by electro-polishing.",
+   "page": 3
+  },
+  {
+   "claim": "Authors themselves note the fitted mean-stress coefficient (0.557) is much higher than the literature value for ductile iron (0.402) with no explanation; more stress ratios are needed. The extracted text drops the minus sign and Greek symbols (R=-1 appears as 'R = 1').",
+   "quote": "The reason of higher value of  is unclear at present, and it is necessary to conduct fatigue tests with other stress ratios.",
+   "page": 6
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Casting defects and graphite particles lower the fatigue strength of ductile iron below that of steels of similar static strength.",
+   "quote": "However, the fatigue strength of ductile cast irons is relatively lower than those of the steels and alloys with the same level of monotonic strength because of their peculiar microstructure",
+   "section": 6,
+   "page": 2
+  },
+  {
+   "claim": "Fatigue cracks initiated at graphite particles (at the notch root or at the smooth surface); non-propagating cracks at the fatigue limit show that the limit is the threshold for small-crack propagation, independent of notch size and stress ratio.",
+   "quote": "In the case of notched specimens, a lot of fatigue cracks initiated from graphite particles at the notch root, and they stopped the propagation before N = 107 cycles.",
+   "section": 6,
+   "page": 5
+  },
+  {
+   "claim": "Defects below a critical size (sqrt(area) about 80 um, region I) do not reduce the fatigue limit.",
+   "quote": "Defects with the area smaller than about 80 m (region I), designated herein as area 0 , are not harmful to the fatigue limit.",
+   "section": 4,
+   "page": 7
+  },
+  {
+   "claim": "For defects between about 80 and 1000 um (region II) the area-parameter model with a (1-R)/2 mean-stress term predicts the fatigue limit; for larger defects (region III) the threshold stress-intensity range becomes a material constant and conventional long-crack fracture mechanics applies.",
+   "quote": "Prediction with Eq. (3) shows a good agreement with the experimental results for the artificial defects with 80 m  area  1000 m (region II).",
+   "section": 6,
+   "page": 7
+  },
+  {
+   "claim": "Fatigue strength falls strongly with notch/defect size at both stress ratios, and a positive mean stress (R=0.1) lowers it strongly for a 100 um notch.",
+   "quote": "The fatigue strength decreases significantly with an increase in notch size at R = 1 as well as 0.1.",
+   "section": 6,
+   "page": 5
+  },
+  {
+   "claim": "Smooth-specimen fatigue limit (R=-1) is predicted from UTS by an empirical linear relation (both in MPa).",
+   "quote": "Let us recall that a predictive equation of fatigue limit for smooth specimens, w0, was rendered as:",
+   "section": 6,
+   "page": 6
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Ultimate tensile strength of the as-cast ferritic-pearlitic ductile iron (MPa)",
+   "value": "552",
+   "quote": "The ultimate tensile strength, B, was 552 MPa.",
+   "section": 5,
+   "page": 3
+  },
+  {
+   "what": "Fatigue limit (stress amplitude, 10^7 cycles) of notched specimen, notch depth 100 um: R=0.1 vs R=-1 (MPa)",
+   "value": "125, 195",
+   "quote": "the fatigue strength of notched specimen with t = 100 m at R = 0.1 (w = 125 MPa) decreased significantly compared to that of the identical specimen tested at R = 1 (w = 195 MPa)",
+   "section": 6,
+   "page": 5
+  },
+  {
+   "what": "Fatigue limit (stress amplitude, 10^7 cycles) of notched specimen, notch depth 2500 um: R=0.1 vs R=-1 (MPa)",
+   "value": "45, 52.5",
+   "quote": "t = 2500 m at R = 0.1 (w = 45 MPa) was slightly lower than that of the identical specimen tested at R = 1 (w = 52.5 MPa)",
+   "section": 6,
+   "page": 5
+  },
+  {
+   "what": "Critical defect size sqrt(area)0 below which defects do not reduce the fatigue limit (um)",
+   "value": "80",
+   "quote": "Defects with the area smaller than about 80 m (region I), designated herein as area 0 , are not harmful to the fatigue limit.",
+   "section": 4,
+   "page": 7
+  },
+  {
+   "what": "Threshold SIF range of long crack, R=-1 and R=0.1 (MPa sqrt(m))",
+   "value": "13.3, 11.6",
+   "quote": "Kth,lc = 13.3 MPa m for R = 1 and Kth,lc = 11.6",
+   "section": 6,
+   "page": 8
+  },
+  {
+   "what": "Transition defect size sqrt(area) between regions II and III: R=-1 and R=0.1 (um)",
+   "value": "1500, 3600",
+   "quote": "area >1500 m for R = 1 and area >3600 m for R = 0.1",
+   "section": 6,
+   "page": 8
+  },
+  {
+   "what": "Mean-stress coefficient alpha in region II (this paper) vs. literature value for ductile iron (secondary)",
+   "value": "0.557, 0.402",
+   "quote": "The present value of  = 0.557 is significantly higher than the value of  = 0.402 for ductile cast iron reported in the literature",
+   "section": 6,
+   "page": 6
+  },
+  {
+   "what": "Mean-stress coefficient in region III",
+   "value": "0.171",
+   "quote": "Accordingly, the different mean stress effect is expected for the region II ( = 0.557) and the region III ( = 0.171).",
+   "section": 6,
+   "page": 8
+  },
+  {
+   "what": "Defect location correction factor F_loc: surface, internal, defect touching surface (from Murakami, cited)",
+   "value": "1.43, 1.56, 1.41",
+   "quote": "being 1.43 for surface defects, 1.56 for internal defects and 1.41 for defects just in contact with the surface [14]",
+   "section": 6,
+   "secondary_of": "Murakami 2002",
+   "page": 6
+  },
+  {
+   "what": "Fatigue limit definition: runout cycles",
+   "value": "10^7",
+   "quote": "for which a specimen endured N = 107 cycles without failure",
+   "section": 6,
+   "page": 4
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "key": "ahsan2016",
+ "source_file": "sources/txt/A_ahsan2016.txt",
+ "paper_type": "modelling",
+ "tier": "secondary",
+ "scope": {
+  "claim": "FE + stress-life (HCF) fatigue comparison of a single-cylinder diesel engine crankshaft in forged steel vs ductile cast iron, using monotonic/cyclic property tables (apparently taken from Williams/Montazersadgh, cited in the references), 21 kN bending load; no physical tests.",
+  "quote": "The present paper is based on comparative studies of two crankshafts of fatigue life assessment of a single cylinder diesel engine crankshaft by using High cycle fatigue (HCF) technique",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "IJCERT low-tier venue; purely numerical, no experiment or validation. Two-column PDF extraction scrambles the property tables; row/column assignment inferred from standard order (forged steel first). Property table is not cited in-text to a source.",
+   "quote": "Finite element modeling was performed on the forged steel and the ductile cast iron crankshafts. A linear elastic analysis was used due to the high cycle",
+   "page": 3
+  },
+  {
+   "claim": "Technical error: summary says forged steel has '97% more life' than ductile iron, but the reported lives (>6.3e8 vs >1.5e7) differ by a factor ~42; 97% is the cast iron's life shortfall. Lives are lower bounds (>) from a software run, and notation '10e7' is used for 10^7.",
+   "quote": "The forged steel crankshaft has 97% more life than",
+   "page": 5
+  },
+  {
+   "claim": "Cast iron life numbers (e.g. >1.5e3 cycles with notch factor) fall in the low-cycle range at the 21 kN load, so the load level, not the material alone, drives the comparison; 21 kN load basis is not justified from engine data.",
+   "quote": "C.Fatigue life calculation with Mean stress correction , Neuber’s rule and stress concentration Results – Forged Steel Cycles to Failure > 2.9e4 Ductile Cast iron > 1.5e3",
+   "page": 4
+  }
+ ],
+ "findings": [
+  {
+   "claim": "With the stress-life approach and no mean-stress or notch correction both crankshafts exceed 1e7 cycles; life predictions are strongly influenced by notch sensitivity and mean stress correction.",
+   "section": 6,
+   "quote": "approach is strongly influenced by an notch sensitivity",
+   "page": 5
+  },
+  {
+   "claim": "Critical locations are all on fillets because of high stress gradients and stress concentration factors.",
+   "section": 1,
+   "quote": "Critical locations on the crankshaft geometry are all",
+   "page": 5
+  },
+  {
+   "claim": "Induction hardening in the fillet is credited with a 100% increase in fatigue strength (modelled, not tested).",
+   "section": 6,
+   "quote": "stresses in the fillet areas which results in 100%",
+   "page": 5
+  },
+  {
+   "claim": "Peak load occurs at crank angle 355 degrees for this engine, where only bending acts.",
+   "section": 1,
+   "quote": "angle of 355 degrees for this specific engine. At this",
+   "page": 5
+  },
+  {
+   "claim": "Forged steel is stronger and stiffer than ductile cast iron in the property table (E, YS, Su).",
+   "section": 5,
+   "quote": "Average Hardness, HRC 23 18 Modulus of Elasticity, E , GPa 221 178 Yield Strength (0.2 % Offset), YS, MPa 625 412 Ultimate Strength, Su, MPa 827 658",
+   "page": 2
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Forged steel vs cast iron: average hardness HRC; E (GPa); YS (MPa); Su (MPa)",
+   "value": "HRC 23 / 18; E 221 / 178; YS 625 / 412; Su 827 / 658",
+   "section": 5,
+   "quote": "Average Hardness, HRC 23 18 Modulus of Elasticity, E , GPa 221 178 Yield Strength (0.2 % Offset), YS, MPa 625 412 Ultimate Strength, Su, MPa 827 658",
+   "page": 2
+  },
+  {
+   "what": "Fatigue strength Sf=σf'(2N)^b at Nf=1e6 (MPa), forged steel then cast iron (column order inferred)",
+   "value": "359 MPa; 263 MPa",
+   "section": 6,
+   "quote": "Sf = σf΄(2N) at Nf = 10 MPa 359 263",
+   "page": 3
+  },
+  {
+   "what": "Cycles to failure, 21 kN, no mean-stress/Neuber/Kf, forged steel then ductile iron",
+   "value": ">1.0e7; >1.0e7",
+   "section": 6,
+   "quote": "Cycle to Failure Forged Steel Ductile cast iron > 1.0e7 > 1.0e7",
+   "page": 4
+  },
+  {
+   "what": "Cycles to failure, mean stress correction + Neuber, no Kf: forged steel then ductile iron",
+   "value": ">1.17e5; >1.9e3",
+   "section": 6,
+   "quote": "Cycle of failure >1.17e5 >1.9e3",
+   "page": 4
+  },
+  {
+   "what": "Cycles to failure, mean stress correction + Neuber + Kf: forged steel then ductile iron",
+   "value": ">2.9e4; >1.5e3",
+   "section": 6,
+   "quote": "Cycles to Failure > 2.9e4 Ductile Cast iron > 1.5e3",
+   "page": 4
+  },
+  {
+   "what": "Cycles to failure with induction hardening: forged steel then ductile iron",
+   "value": ">6.3e8; >1.5e7",
+   "section": 6,
+   "quote": "Ductile > 6.3e8 Cast iron > 1.5e7",
+   "page": 5
+  },
+  {
+   "what": "Mesh sizes at fillets (mm): global and local",
+   "value": "5 mm; 0.25 mm",
+   "section": 6,
+   "quote": "element size of 5mm and local element size of 0.25 mm at the fillets where the stresses are higher due to stresses concentrations.",
+   "page": 3
+  }
+ ]
+}

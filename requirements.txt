@@ -1,0 +1,12 @@
+# Direct dependencies, pinned to the versions the tests were run with (Python 3.12).
+build123d==0.13.0
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+numpy-stl==4.1.4
+pillow==13.0.0
+markdown==3.11.4
+weasyprint==70.0
+python-docx==1.2.0
+pypandoc-binary==1.17
+pytest==9.2.0

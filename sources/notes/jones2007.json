@@ -1,0 +1,85 @@
+{
+ "key": "jones2007",
+ "source_file": "sources/txt/W_jones2007.txt",
+ "paper_type": "thesis (plant data + input-output model)",
+ "tier": "primary",
+ "scope": {
+  "claim": "Iron (ductile) foundry energy and material flows from partner-foundry data, three melting technologies, extended boundary incl. coke and pig iron.",
+  "locator": "Abstract",
+  "quote": "Findings show that energy and \nthe associated carbon dioxide emissions vary widely with melting technology and the relative \nbenefits depend on where the boundaries are drawn in the analysis.",
+  "page": 1
+ },
+ "findings": [
+  {
+   "claim": "Melting is the most energy-intensive foundry step.",
+   "section": 7,
+   "locator": "Abstract",
+   "quote": "The most energy intensive step is melting",
+   "page": 1
+  },
+  {
+   "claim": "Electricity converted to primary energy with the DOE factor 11.08 MJ/kWh (grid efficiency ~32.5%).",
+   "section": 7,
+   "locator": "Ch. 3, heel induction case, p. 87",
+   "quote": "In order to account for the primary energy in \nthis analysis, the DOE factor of 11.08 MJ/kwh is used to convert from electricity use at the \nfoundry to primary energy inputs.",
+   "page": 1
+  },
+  {
+   "claim": "Ductile iron part yield assumed 65% (larger risers than grey iron).",
+   "section": 7,
+   "locator": "Ch. 2 facility data, p. 46-53",
+   "quote": "In this analysis we assume a 65% part yield for \nductile iron parts.",
+   "page": 1
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Foundry-level primary energy per kg shipped, MJ/kg (cupola, heel induction, batch induction)",
+   "value": "15.61 29.03 19.56",
+   "section": 7,
+   "locator": "Table 2.15, p. 57",
+   "quote": "Foundry Subtotal 15.61 29.03 19.56",
+   "page": 1
+  },
+  {
+   "what": "Extended-boundary primary energy per kg shipped incl. coking and pig iron, MJ/kg",
+   "value": "23.76 29.09 19.62",
+   "section": 7,
+   "locator": "Table 2.15, p. 57",
+   "quote": "Totals 23.76 100.00% 29.09 100.00% 19.62 100.00%",
+   "page": 1
+  },
+  {
+   "what": "Electricity to primary energy factor, MJ/kWh",
+   "value": "11.08",
+   "section": 7,
+   "locator": "p. 87",
+   "quote": "In order to account for the primary energy in \nthis analysis, the DOE factor of 11.08 MJ/kwh is used to convert from electricity use at the \nfoundry to primary energy inputs.",
+   "page": 1
+  },
+  {
+   "what": "Actual melt rate, t/h (cupola, induction)",
+   "value": "24 10.5",
+   "section": 8,
+   "locator": "Table 3.3, p. 84",
+   "quote": "Actual Melt Rate tonnes/hr 24 10.5 Foundry Partners",
+   "page": 84
+  },
+  {
+   "what": "Cupola melt rate limited by moulding line",
+   "value": "",
+   "section": 8,
+   "locator": "p. 84",
+   "quote": "However, they do not have the molding \nline capability to produce at this rate and therefore, their actual melt rate is reported to be \napproximately 24 tonnes/hour.",
+   "page": 84
+  }
+ ],
+ "limitations": [
+  {
+   "claim": "Result depends on boundary choice and on 2-3 partner foundries; US grid mix circa 2000.",
+   "locator": "Abstract",
+   "quote": "Findings show that energy and \nthe associated carbon dioxide emissions vary widely with melting technology and the relative \nbenefits depend on where the boundaries are drawn in the analysis.",
+   "page": 1
+  }
+ ]
+}

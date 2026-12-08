@@ -1,0 +1,135 @@
+{
+ "key": "turek2025",
+ "source_file": "sources/txt/D_materials2025.txt",
+ "paper_type": "review",
+ "tier": "primary",
+ "scope": {
+  "claim": "Review of methods for lengthening hot forging die life (tool steel choice, heat treatment, surface engineering, hardfacing, regeneration, simulation) combined with the authors' Glinik forge-plant experience: dies from 42CrMo4 with zone hardfacing (wires F-812, F-818, UTOP-38) vs conventional 37CrMoV5-1 dies on hydraulic presses LZK 1000/1600, LKM 2500.",
+  "quote": "The review is based on extensive literature data, including recent publications and the authors’ own research, which has been implemented under industrial conditions at the modern forging facility in",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Die-life counts come from three die sets per variant at one plant for unspecified forgings; the Figure 8 caption labels (a) 42CrMo4 alone and (b) 42CrMo4 with X37CrMoV5-1 weld, which contradicts the text (a = 42CrMo4 with hard-facing, b = 37CrMoV5-1 conventional dies). Units of the counts are not stated in the text (caption: n = number of completed forgings).",
+   "quote": "(a) made entirely of steel 42CrMo4; (b) composed of 42CrMo4 base material with welded working surfaces made of X37CrMoV5-1 steel.",
+   "page": 20
+  },
+  {
+   "claim": "Discussion states quantitative economic claims (regeneration up to 60% cheaper than new dies, ROI after 2-3 production batches, Six Sigma 35% variability reduction) with no data, method or reference in the body; treat as unsupported. Tool-cost shares are literature statements without references to part type; no crankshaft data.",
+   "quote": "Economic analyses show that regeneration methods are up to 60% more costeffective than producing new dies, with return on investment typically achieved after only 2–3 production batches.",
+   "page": 25
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Die/tool wear generates significant costs; tool cost share of total production cost is about 14-16%, up to 31% for small series, and up to 42% when replacement downtime/unexpected failure is included.",
+   "quote": "tool costs are estimated to account for as much as 14–16% of total production costs and, in extreme cases, in the case of small production series, even 31%.",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "claim": "The dominant wear mechanism of die inserts is abrasive wear (about 70%), others being plastic deformation and thermo-mechanical fatigue.",
+   "quote": "The basic mechanism of destruction of the working surfaces of die inserts in forging processes is abrasive wear—approximately 70%.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "claim": "Die surface temperature in contact with hot metal is typically 200-400 C and up to 600 C locally; the authors' dies must be controlled/cooled to avoid overheating.",
+   "quote": "The surface temperature of the tools in contact with the metal is usually between 200 and 400 °C and can locally reach up to 600 °C.",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "claim": "Industrial comparison: 42CrMo4 dies with zone hard-facing reached about 10,000-11,000 forgings (10,160, 10,010, 11,000) against about 3,400-3,600 for conventional 37CrMoV5-1 dies (3500, 3405, 3589), i.e. roughly three times die life; authors summarise as 200-300% durability increase.",
+   "quote": "The durability of the dies (Figure 8) made of 42CrMo4 steel with hard-working surfaces was (a) 10,160, 10,010, and 11,000, while for 37CrMoV5-1 steel (b) 3500, 3405, and 3589.",
+   "section": 2,
+   "page": 19
+  },
+  {
+   "claim": "Authors' summary: replacing X37CrMoV5-1 hot-work steel with 42CrMo4 plus surfacing increased tool durability by 200-300% in Glinik trials, attributed to zone surfacing (F-812 for thermo-mechanical fatigue, F-818 for abrasive wear). Cheaper base steel is an economic argument (hot-work tool steel price from alloying content).",
+   "quote": "Industrial trials in Forge Plant “Glinik” (Poland) have shown that this strategy can increase the durability of the tool by 200–300%.",
+   "section": 8,
+   "page": 24
+  },
+  {
+   "claim": "Burnishing of punches under production conditions gave 30-40% longer service life; changing tool steel to Unimax gave +150% durability under one-time forging; 50H2N2MF instead of 55NiCrMo4 gave only 2-3% on hammer dies.",
+   "quote": "Operational tests confirmed that the service life of burnished punches was approximately 30–40% longer compared to that of conventional unprocessed tools.",
+   "section": 2,
+   "page": 14
+  },
+  {
+   "claim": "The authors point to high labor intensity of die making and high price of hot-work tool steel as economic drivers for die-material choice.",
+   "quote": "economic considerations, especially the high labor intensity of making forging dies and the significant amount of tool materials used, dictate the need to solve several design and technological",
+   "section": 8,
+   "page": 3
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Tool cost share of total production cost, normal series (%)",
+   "value": "14–16%",
+   "secondary_of": "literature cited by authors",
+   "quote": "tool costs are estimated to account for as much as 14–16% of total production costs",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Tool cost share of production cost in small series (%) and including replacement downtime/failure (%)",
+   "value": "31%; 42%",
+   "secondary_of": "literature cited by authors",
+   "quote": "production series, even 31%. In reality, taking into account the time needed to replace worn-out tooling or in the case of unexpected tool destruction, these costs can increase to as much as 42%.",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Abrasive wear share as die-insert destruction mechanism",
+   "value": "approximately 70%",
+   "secondary_of": "ref [34]",
+   "quote": "abrasive wear—approximately 70%",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Die life, 42CrMo4 with zone hardfacing, three die sets (number of forgings, unit per Fig. 8 caption)",
+   "value": "10,160; 10,010; 11,000",
+   "quote": "made of 42CrMo4 steel with hard-working surfaces was (a) 10,160, 10,010, and 11,000",
+   "section": 2,
+   "page": 19
+  },
+  {
+   "what": "Die life, conventional 37CrMoV5-1 hot-work steel dies, three die sets",
+   "value": "3500; 3405; 3589",
+   "quote": "while for 37CrMoV5-1 steel (b) 3500, 3405, and 3589.",
+   "section": 2,
+   "page": 19
+  },
+  {
+   "what": "Reported durability increase of dies by 42CrMo4 + zone surfacing (authors' summary, %)",
+   "value": "200–300%",
+   "quote": "this strategy can increase the durability of the tool by 200–300%.",
+   "section": 8,
+   "page": 24
+  },
+  {
+   "what": "Service life gain of burnished punches (%)",
+   "value": "30–40%",
+   "quote": "the service life of burnished punches was approximately 30–40% longer compared to that of conventional unprocessed tools.",
+   "section": 2,
+   "page": 14
+  },
+  {
+   "what": "Durability gain on changing X37CrMoV5-1 to Unimax under one-time forging (%)",
+   "value": "150%",
+   "quote": "they obtained an increase in durability of 150%",
+   "section": 2,
+   "page": 10
+  },
+  {
+   "what": "Die surface temperature in service, C (usual range and local maximum)",
+   "value": "200 and 400 °C; 600 °C",
+   "quote": "The surface temperature of the tools in contact with the metal is usually between 200 and 400 °C and can locally reach up to 600 °C.",
+   "section": 2,
+   "page": 4
+  }
+ ]
+}

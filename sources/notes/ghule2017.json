@@ -1,0 +1,93 @@
+{
+ "key": "ghule2017",
+ "source_file": "sources/txt/A_ghule2017.txt",
+ "paper_type": "modelling",
+ "tier": "secondary",
+ "scope": {
+  "claim": "Analytical + MATLAB design calculation of a 4-cylinder 2596 cc diesel crankshaft in 38MnVS6 microalloyed forging steel (crankpin diameter, equivalent twisting moment); no fatigue test or FEA, no cast comparison.",
+  "quote": "In this work MATLAB (Matrix Laboratory) has been used to design 4 cylinder crankshaft of 2596cc diesel engine.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Conference/low-tier venue; despite the 'Fatigue Failure' title, only a static crankpin sizing calculation is carried out, and the verification is only 'MATLAB equals hand calculation' with no error figures. FEA/CAE comparison is deferred to future work. Section on sintered Nb and PM steels is irrelevant to forged crankshafts.",
+   "quote": "Analysis of crankshaft will be done in CAE software. Comparison of the MATLAB results will be done with the analysis results obtained from CAE software.",
+   "page": 7
+  },
+  {
+   "claim": "38MnVS6 UTS is 940 MPa here but 880 MPa in Kousadikar & Prabhu Gaunkar 2014 for the same grade/modulus/yield; the grade's properties vary by source. 'High-cycle' is defined with the notation 'N >10e5' and '10e7' (should be 10^5, 10^7).",
+   "quote": "High-cycle fatigue involves a large number of cycles (N >10e5 cycles) and an elastically applied stress.",
+   "page": 3
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Fillet is the usual fatigue crack site: stress concentration at fillet root under combustion bending load initiates cracks.",
+   "section": 1,
+   "quote": "There are many sources of failures in the engine; one of the most common crankshaft failures is fatigue at the fillet areas due to bending load causes by the combustion.",
+   "page": 1
+  },
+  {
+   "claim": "Microalloyed steels (V, Nb, Ti) are described as an economical alternative to medium-carbon steel; grain refinement under thermo-mechanical processing raises strength.",
+   "section": 3,
+   "quote": "Micro alloyed steels have been gaining popularity as an economical alternative to the medium carbon steel.",
+   "page": 2
+  },
+  {
+   "claim": "Design rule for fatigue life: fillet radius between journals and webs should be as large as possible, at least 5% of journal diameter; highest-stress areas are fillets and oil bore outlets.",
+   "section": 6,
+   "quote": "between journals and webs should be as large as possible but not less than 5% of the journal diameter.",
+   "page": 4
+  },
+  {
+   "claim": "Fatigue assessment may account for forging method, mean stress and fillet surface hardening, shot peening or cold rolling including depth of treatment.",
+   "section": 6,
+   "quote": "considering the influence of material strength, forging method, mean stress, and when applicable also fillet surface hardening, shot penning or cold rolling including the influence of the depth of",
+   "page": 4
+  },
+  {
+   "claim": "Goodman is the conservative mean-stress relation commonly used; ductile-metal data lie nearer Gerber, notched data nearer Goodman.",
+   "section": 6,
+   "quote": "because of the scatter in fatigue data and the fact that notched data fall closer to the Goodman line, the more conservative Goodman relationship is often used in practice.",
+   "page": 4
+  }
+ ],
+ "numbers": [
+  {
+   "what": "38MnVS6 yield strength (MPa) and ultimate tensile strength (MPa)",
+   "value": "550 MPa; 940 MPa",
+   "section": 5,
+   "quote": "Yield strength (MPa) 550 Ultimate tensile strength (MPa) 940",
+   "page": 2
+  },
+  {
+   "what": "Crankpin diameter from design calc (mm)",
+   "value": "52 mm",
+   "section": 1,
+   "quote": "Diameter of the crankpin = 52 mm",
+   "page": 6
+  },
+  {
+   "what": "Share of mechanical service failures attributed to fatigue (cited ASM)",
+   "value": "90%",
+   "section": 9,
+   "secondary_of": "ASM International 2008",
+   "quote": "It has been estimated that fatigue contributes to approximately 90% of all mechanical service failures",
+   "page": 2
+  },
+  {
+   "what": "Engine max power (kW @ rpm) and max gas pressure (bar)",
+   "value": "60kW; 3600 rpm",
+   "section": 1,
+   "quote": "Maximum power 80 HP (60kW) @ 3600 rpm",
+   "page": 4
+  },
+  {
+   "what": "Fillet radius minimum as fraction of journal diameter (%)",
+   "value": "5%",
+   "section": 6,
+   "quote": "as large as possible but not less than 5% of the journal diameter.",
+   "page": 4
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+name,value,unit,material_or_route,source,page,note
+Su_forged,827,MPa,forged steel,williams2007,,Table 2.4
+Su_cast,658,MPa,ductile iron,williams2007,,Table 2.4
+YS_forged,625,MPa,forged steel,williams2007,,Table 2.4
+YS_cast,412,MPa,ductile iron,williams2007,,Table 2.4
+E_forged,221,GPa,forged steel,williams2007,,Table 2.4
+E_cast,178,GPa,ductile iron,williams2007,,Table 2.4
+EL_forged,54,%,forged steel,williams2007,,Table 2.4
+EL_cast,10,%,ductile iron,williams2007,,Table 2.4
+RA_forged,58,%,forged steel,williams2007,,Table 2.4
+RA_cast,6,%,ductile iron,williams2007,,Table 2.4
+HRC_forged,23,HRC,forged steel,williams2007,,Table 2.4
+HRC_cast,18,HRC,ductile iron,williams2007,,Table 2.4
+sf_forged,1124,MPa,forged steel,williams2007,,Table 2.4 fatigue strength coefficient
+sf_cast,927,MPa,ductile iron,williams2007,,Table 2.4
+b_forged,-0.079,-,forged steel,williams2007,,Table 2.4 fatigue strength exponent
+b_cast,-0.087,-,ductile iron,williams2007,,Table 2.4
+Sf1e6_forged,359,MPa,forged steel,williams2007,,Table 2.4 at Nf = 10^6
+Sf1e6_cast,263,MPa,ductile iron,williams2007,,Table 2.4
+CVN26_forged_LT,58.3,J,forged steel,williams2007,,Table 2.7 mean of 62.7 and 53.9 at 26 C
+CVN26_forged_TL,38.25,J,forged steel,williams2007,,Table 2.7 mean of 34.3 and 42.2 at 26 C
+CVN26_cast,4.9,J,ductile iron,williams2007,,Table 2.7 both specimens 4.9 J at 26 C
+R_ratio,-0.2,-,both,williams2007,,component tests and dynamic analysis
+Kt_forged,3.94,-,forged geometry,williams2007,,critical fillet
+Kt_cast,3.09,-,cast geometry,williams2007,,critical fillet
+r_fillet_forged,2.38,mm,forged geometry,williams2007,,
+r_fillet_cast,2.45,mm,cast geometry,williams2007,,
+q_peterson_forged,0.95,-,forged steel,williams2007,,Peterson
+q_peterson_cast,0.92,-,ductile iron,williams2007,,Peterson with steel a
+q_handbook_cast,0.2,-,ductile iron,williams2007,,Shigley value shown non-conservative
+Kf_forged,3.78,-,forged,williams2007,,
+Kf_cast_high,2.93,-,cast,williams2007,,primary approach
+Kf_cast_low,1.42,-,cast,williams2007,,q = 0.2
+Sa_630_forged,140.3,MPa,forged,williams2007,,Table 4.5 critical-location stress amplitude
+Sa_630_cast,185.6,MPa,cast,williams2007,,Table 4.6
+rho_forged,7833,kg/m3,forged steel,montazersadgh2007,,Table 4.1
+rho_cast,7197,kg/m3,ductile iron,montazersadgh2007,,Table 4.1
+m_weighed_forged,3.80,kg,forged crankshaft,montazersadgh2007,77,weighed
+m_weighed_cast,3.58,kg,cast crankshaft,montazersadgh2007,77,weighed
+crank_radius,37,mm,engine,montazersadgh2007,63,Table 3.2
+cost_total_cast,38.83,USD1991,cast,montazersadgh2007,144,Table 5.9 (Nallicheri et al. 1991 as cited)
+cost_total_forged,45.48,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_total_microalloy,41.15,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_total_ADI,49.13,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_machining_cast,15.56,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_machining_forged,21.74,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_machining_microalloy,18.32,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_machining_ADI,23.26,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_fixed_cast,12.04,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_fixed_forged,17.40,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_fixed_microalloy,11.60,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_fixed_ADI,18.03,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_variable_cast,26.79,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_variable_forged,28.08,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_variable_microalloy,26.56,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_variable_ADI,31.09,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_materials_cast,17.44,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_materials_forged,13.99,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_materials_microalloy,15.06,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_materials_ADI,16.02,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_tooling_cast,2.76,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_tooling_forged,3.54,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_tooling_microalloy,2.90,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_tooling_ADI,3.84,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_labor_cast,6.69,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_labor_forged,12.54,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_labor_microalloy,10.33,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_labor_ADI,12.09,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_capital_cast,7.33,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_capital_forged,10.34,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_capital_microalloy,8.73,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_capital_ADI,11.32,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_maintenance_cast,1.72,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_maintenance_forged,2.27,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_maintenance_microalloy,1.91,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_maintenance_ADI,2.56,USD1991,ADI,montazersadgh2007,144,Table 5.9
+cost_other_cast,2.88,USD1991,cast,montazersadgh2007,144,Table 5.9
+cost_other_forged,2.89,USD1991,forged,montazersadgh2007,144,Table 5.9
+cost_other_microalloy,2.22,USD1991,microalloy forged,montazersadgh2007,144,Table 5.9
+cost_other_ADI,3.29,USD1991,ADI,montazersadgh2007,144,Table 5.9
+part_mass_cost_model,14.79,kg,automotive crankshaft,montazersadgh2007,143,32.6 lb part in Nallicheri model
+die_life_forged,15000,parts,forged,montazersadgh2007,143,Table 5.7
+die_life_microalloy,20000,parts,microalloy forged,montazersadgh2007,144,Table 5.8
+energy_iron_casting_lo,19,MJ/kg,cast,ciceri2010,2,Table 1 (cupola/induction melting; compiled from ref [3]) verified on PDF render
+energy_iron_casting_hi,29,MJ/kg,cast,ciceri2010,2,Table 1
+energy_sand_casting_lo,11.6,MJ/kg,cast,ciceri2010,2,Table 1 ref [6]
+energy_sand_casting_hi,15.4,MJ/kg,cast,ciceri2010,2,Table 1 ref [6]
+energy_forging,16.3,MJ/kg,forged,ciceri2010,2,Table 1 ref [8]
+energy_machining_lo,5.3,MJ/kg,both,ciceri2010,2,Table 1 ref [4] per kg processed
+energy_machining_hi,7.5,MJ/kg,both,ciceri2010,2,Table 1 ref [4]
+energy_foundry_cupola,15.61,MJ/kg shipped,cast,jones2007,57,Table 2.15 foundry subtotal primary energy ductile iron
+energy_foundry_heel_induction,29.03,MJ/kg shipped,cast,jones2007,57,Table 2.15
+energy_foundry_batch_induction,19.56,MJ/kg shipped,cast,jones2007,57,Table 2.15
+grid_primary_factor,11.08,MJ/kWh,both,jones2007,87,DOE factor grid efficiency 32.5%
+part_yield_ductile_iron,0.65,-,cast,jones2007,53,assumed part yield ductile iron
+forging_heating_kwh_per_kg,0.440,kWh/kg heated,forged,ciupitu2015,457,Table 1 OMTAS conventional forging
+forging_net_mass_ref,7,kg,forged,ciupitu2015,457,Table 1
+forging_gross_mass_ref,10.8,kg,forged,ciupitu2015,457,Table 1 conventional (flash 54%)
+rolling_factor_cast,4.16,-,ductile iron EN-GJS-800-2,cevik2012,188,15 kN fillet rolling improvement factor (local fillet stress R=-1)
+rolling_factor_steel,5.20,-,38MnVS6,cevik2012,188,15 kN
+Sf_rolled_cast_cevik,806.74,MPa,EN-GJS-800-2,cevik2012,188,median fatigue strength 15 kN rolled
+Sf_rolled_steel_cevik,793.36,MPa,38MnVS6,cevik2012,188,median fatigue strength 15 kN rolled
+Sf_unrolled_cast_cevik,193.60,MPa,EN-GJS-800-2,cevik2012,186,median fatigue limit unrolled
+Sf_unrolled_steel_cevik,152.70,MPa,38MnVS6,cevik2012,186,median fatigue limit unrolled
+M_1e6_cast_test,316,N m,cast,williams2007,88,component fatigue strength at 1e6 from tests
+M_1e6_ratio_test,1.36,-,both,williams2007,88,forged/cast component fatigue strength at 1e6
+chat_forged_1e7,1050,N m,forged steel (surface treatment not stated),williams2007,15,Chatterley & Murrell 1998 Table 1.1 as reproduced by Williams (p. 15); bending moment amplitude at fatigue limit 1e7 cycles
+chat_ADI_unrolled_1e7,500,N m,solid ADI unrolled,williams2007,15,Chatterley & Murrell 1998 Table 1.1 as reproduced by Williams (p. 15); bending moment amplitude at fatigue limit 1e7 cycles
+chat_ADI_rolled_1e7,750,N m,solid ADI rolled (MIRA force),williams2007,15,Chatterley & Murrell 1998 Table 1.1 as reproduced by Williams (p. 15); bending moment amplitude at fatigue limit 1e7 cycles
+chat_DI7002_rolled_1e7,800,N m,solid 700/2 ductile iron rolled,williams2007,15,Chatterley & Murrell 1998 Table 1.1 as reproduced by Williams (p. 15); bending moment amplitude at fatigue limit 1e7 cycles
+pich_DI_ascast,1500,N m,ductile iron as cast no surface treatment,williams2007,15,Pichard et al. 1993 Table 1.2 as reproduced by Williams (p. 15); bending moment amplitude
+pich_DI_rolled,2935,N m,ductile iron as cast fillet rolled 8000 N,williams2007,15,Pichard et al. 1993 Table 1.2 as reproduced by Williams (p. 15); bending moment amplitude
+pich_DI_alloyed_nitrided,2230,N m,alloyed ductile iron Q+T ion nitrided 4 h,williams2007,15,Pichard et al. 1993 Table 1.2 as reproduced by Williams (p. 15); bending moment amplitude
+pich_1042_nitrided,3480,N m,1042 steel Q+T ion nitrided 4 h,williams2007,15,Pichard et al. 1993 Table 1.2 as reproduced by Williams (p. 15); bending moment amplitude
+pich_35MV7_rolled_9kN,3715,N m,35MV7 microalloyed steel controlled cooled fillet rolled 9000 N,williams2007,15,Pichard et al. 1993 Table 1.2 as reproduced by Williams (p. 15); bending moment amplitude
+pich_35MV7_rolled_12kN,4472,N m,35MV7 microalloyed steel controlled cooled fillet rolled 12000 N,williams2007,15,Pichard et al. 1993 Table 1.2 as reproduced by Williams (p. 15); bending moment amplitude
+pich_35MV7_nitrided,4660,N m,35MV7 controlled cooled ion nitrided 4 h,williams2007,15,Pichard et al. 1993 Table 1.2 as reproduced by Williams (p. 15); bending moment amplitude
+pich_32CDV13_nitrided,5170,N m,32CDV13 steel Q+T ion nitrided 7 h,williams2007,15,Pichard et al. 1993 Table 1.2 as reproduced by Williams (p. 15); bending moment amplitude
+sigmax_service_forged,186,MPa,forged,montazersadgh2007,84,max von Mises (signed) at critical crankpin fillet location 2; dynamic FEA at critical speed 2000 rpm
+sigmax_service_cast,195,MPa,cast,montazersadgh2007,84,same for cast crankshaft
+R_service_forged,-0.12,-,forged,montazersadgh2007,89,stress R ratio at location 2 at 2000 rpm (-0.22 at 3600 rpm)
+R_service_cast,-0.13,-,cast,montazersadgh2007,89,stress R ratio at location 2 at 2000 rpm (-0.25 at 3600 rpm)
+N_design_car,3.6e8,cycles,both,williams2007,5,120000 miles at 50 mph and 2500 rpm (automobile; test parts come from a small engine)
+N_fatigue_limit_convention,1e7,cycles,both,williams2007,15,fatigue-limit life used by Chatterley & Murrell (Table 1.1)
+bar_eaf_gas,0.51,GJ/t onsite,steel bar,doe2015,68,Table A3-6 EAF steelmaking current typical natural gas
+bar_eaf_elec,1.65,GJ/t onsite,steel bar,doe2015,68,Table A3-6 electricity
+bar_cc_gas,0.09,GJ/t onsite,steel bar,doe2015,68,Table A3-8 continuous casting natural gas
+bar_cc_elec,0.13,GJ/t onsite,steel bar,doe2015,68,Table A3-8 electricity 0.08 + plant utilities 0.05
+bar_roll_gas,2.08,GJ/t onsite,steel bar,doe2015,69,Table A3-9 section mills natural gas
+bar_roll_elec,0.43,GJ/t onsite,steel bar,doe2015,69,Table A3-9 section mills electricity 0.40 + utilities 0.03
+forge_plant_sec_toe,0.165,toe/t forgings,forged,bee2021,32,Table 13 SEC induction-heated forging units FY22 (electricity at 860 kcal/kWh: Tables 11-12 p. 30)
+toe_GJ,41.868,GJ/toe,both,bee2021,30,tonne of oil equivalent = 10^7 kcal
+forge_heating_share_lo,0.47,-,forged,bee2021,22,metal heating 47-64 % of forging-unit energy (Figure 7)
+steel_eaf_lci_primary,13.48,MJ/kg,steel bar,ciupitu2015,458,worldsteel LCI engineering steel EAF total primary energy (cross-check only)
+sigma_nom_analytical_630_forged,134.7,MPa,forged,williams2007,128,Table 4.1 analytical Mc/I at critical location for 630 N m (FEA 140.3)
+deg_alpha,0.557,-,ductile iron,deguchi2017,5,stress-ratio exponent in Eq. 3 (literature value 0.402)
+deg_alpha_lit,0.402,-,ductile iron,deguchi2017,5,literature value of alpha quoted by Deguchi
+deg_Floc_surface,1.43,-,ductile iron,deguchi2017,5,location coefficient surface defect (internal 1.56)
+deg_sqrt_area_harmless,80,um,ductile iron,deguchi2017,6,defects smaller than about 80 um do not lower the fatigue limit (region I)
+deg_sqrt_area_region2_max,1500,um,ductile iron,deguchi2017,6,region II/III transition at R=-1 (3600 um at R=0.1)
+deg_dKth_lc,13.3,MPa m^0.5,ductile iron,deguchi2017,6,long-crack threshold at R=-1 (11.6 at R=0.1)
+Sf1e6_cast_check,263,MPa,ductile iron,williams2007,88,specimen fatigue strength at 1e6 cycles (R=-1)
+spec_runout_cast,240.5,MPa,ductile iron,williams2007,51,Table 2.6 highest stress amplitude without failure (CI-3 and CI-7 run-outs at 5e6 cycles)
+spec_fail_min_cast,285.0,MPa,ductile iron,williams2007,51,Table 2.6 lowest stress amplitude with failure (CI-1 at 317014 cycles)
+fea_loc2_stress_forged,539.74,MPa,forged,williams2007,130,Table 4.3 FEA stress at location 2 for 4.45 kN
+fea_loc2_arm_forged,14.26,cm,forged,williams2007,130,Table 4.3 moment arm to location 2
+fea_loc2_stress_cast,496.86,MPa,cast,williams2007,130,Table 4.4 FEA stress at location 2 for 4.45 kN
+fea_loc2_arm_cast,12.29,cm,cast,williams2007,130,Table 4.4 moment arm to location 2
+fea_load_kN,4.45,kN,both,williams2007,130,Tables 4.3-4.4 applied load

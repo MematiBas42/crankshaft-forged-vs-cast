@@ -1,0 +1,156 @@
+{
+ "key": "benedetti2017",
+ "source_file": "sources/txt/B_benedetti2017.txt",
+ "paper_type": "experimental",
+ "tier": "primary",
+ "scope": {
+  "claim": "EN-GJS-400-type ferritic ductile iron (C 3.59, Si 2.51 wt%) solidified for about 12 h in an 80 kg, 240 mm x 260 mm cylinder to mimic heavy-section (tens of tonnes) castings; tensile, rotating bending fatigue (R=-1, staircase, 5 x 10^6 cycles), fatigue crack growth (C(T), R=0.1/0.5/0.75), KIc tests, SEM fractography.",
+  "quote": "In this paper, we explore the effect of a long solidification time (12 h) on the mechanical properties of an EN-GJS-400-type ferritic ductile cast iron (DCI).",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Represents heavy-section castings (wall > 60 mm, wind-turbine scale) with chunky graphite, not the thin- to medium-section automotive crankshaft castings; single melt, 15 fatigue specimens, two fracture toughness tests, and the valid KIc requirement could not be met (K_Q reported). Fatigue crack growth comparison is limited because crack sizes in the literature data are unknown.",
+   "quote": "Apparently, the highly nonlinear stress–strain behavior displayed by cast irons makes very difficult to meet the ASTM-1820 requirement on PQ",
+   "page": 14
+  },
+  {
+   "claim": "Text extraction of this file contains duplicated, interleaved lines (garbled Tables 1, 3, 5); values were taken only from readable lines. The share of the fatigue-limit drop due to chunky graphite (14%) versus shrinkage (about 16%) is inferred from another paper's result on a similar material, not measured here.",
+   "quote": "Therefore, it can be inferred that the remaining part of the fatigue limit decrement (about 16%) observed in the present paper can be imputed to solidification defects induced by the very slow",
+   "page": 8
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Long solidification overgrows graphite nodules and partly degenerates them into chunky graphite; tensile strength and elongation drop sharply versus the EN-GJS-400-15 minimum for thick walls (> 60 mm), and the yield-to-UTS ratio approaches unity (brittle behavior).",
+   "quote": "With respect to minimum values prescribed for thick-walled (t > 60 mm) EN-GJS-400-15, the reduction in tensile strength and total elongation is equal to 20% and 75%, respectively.",
+   "section": 4,
+   "page": 1
+  },
+  {
+   "claim": "Rotating bending fatigue limit is 30 % below the EN 1563 value (from thin-walled castings), and fracture surfaces show shrinkage pores (near-surface cavities and internal pores), in graphite-free regions, at fatigue initiation.",
+   "quote": "As shown in Figure 4a,b, shrinkage defects are present on the fracture surfaces, usually in regions of nearly complete absence of graphite.",
+   "section": 6,
+   "page": 8
+  },
+  {
+   "claim": "The fatigue limit correlates with the size of the largest shrinkage pore on the fracture surface (Murakami sqrt(area) model), but shrinkage pores are not the only initiation sites; chunky graphite can also initiate cracks.",
+   "quote": "The fatigue limit is strongly correlated to the dimension of the largest shrinkage pore found on the fracture surface.",
+   "section": 6,
+   "page": 16
+  },
+  {
+   "claim": "Murakami equation (C(HV+120)/sqrt(area)^(1/6), C = 1.43 surface defect, 1.56 internal defect) with measured largest-pore areas predicts fatigue limits in agreement with the measured staircase value.",
+   "quote": "the fatigue limits corresponding to 50%, 90%, and 10% failure probabilities are estimated to be equal to 149, 161, and 143 MPa, respectively, in very good agreement with the experimental values",
+   "section": 6,
+   "page": 8
+  },
+  {
+   "claim": "Heavy-section defects (solidification cavities, poor nodularity, dross, chunky and spiky graphite) are intrinsic and are fatigue crack initiation sites; chunky graphite is the most frequent heavy-section defect, found in the thermal core.",
+   "quote": "therefore, their distribution and the morphology are of particular importance when designing against fatigue.",
+   "section": 4,
+   "page": 2
+  },
+  {
+   "claim": "Fatigue crack growth resistance is higher than normal-solidification ductile iron, especially near threshold, attributed to roughness-induced closure from chunky graphite; fracture toughness is 14 % lower.",
+   "quote": "The fracture toughness is 14% lower than that reported for DCI obtained under normal solidification conditions.",
+   "section": 6,
+   "page": 16
+  },
+  {
+   "claim": "Cooling rate and chemistry control graphite degeneration: slow cooling delays the austenite shell and lets carbon feed graphite growth; chunky graphite is favored by high Si, Ni, Ca and carbon equivalent, and by excess rare earths.",
+   "quote": "The formation of the austenitic shell is delayed at low cooling rates.",
+   "section": 4,
+   "page": 2
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Tensile reduction and elongation reduction vs EN-GJS-400-15 minimum for thick-walled castings (t > 60 mm), %",
+   "value": "20, 75",
+   "quote": "the reduction in tensile strength and total elongation is equal to 20% and 75%, respectively.",
+   "section": 5,
+   "page": 1
+  },
+  {
+   "what": "Heavy-section ductile iron (12 h solidification): yield stress 275 MPa, UTS 295 MPa, yield/UTS 0.93, total elongation 2.9 %, Brinell hardness 144, rotating-bending fatigue limit 138 MPa (5 x 10^6 cycles, R=-1)",
+   "value": "275, 295, 0.93, 2.9, 144, 138",
+   "quote": "275 ± 4 295 ± 8 0.93 2.9 ± 0.2 144 ± 2 138 ± 4",
+   "section": 5,
+   "page": 7
+  },
+  {
+   "what": "Rotating bending fatigue limit at 5 x 10^6 cycles, 50% failure probability (MPa) and standard deviation (MPa)",
+   "value": "138, 4",
+   "quote": "cycles fatigue limit (50% failure probability) equal to 138 MPa with 4 MPa standard deviation.",
+   "section": 6,
+   "page": 7
+  },
+  {
+   "what": "EN 1563 typical rotating-bending fatigue limit for this EN-GJS-400 class from thin-walled castings (MPa); present value is 30% lower",
+   "value": "195, 30",
+   "quote": "in fact the fatigue limit is 30% below the typical value of 195 MPa indicated in the European standard",
+   "section": 6,
+   "secondary_of": "EN 1563",
+   "page": 7
+  },
+  {
+   "what": "Mean and standard deviation of area of largest shrinkage pore on fracture surfaces (um2)",
+   "value": "164,000, 78,000",
+   "quote": "The mean and standard deviation of this parameter are estimated to be 164,000 and 78,000 µm2",
+   "section": 4,
+   "page": 8
+  },
+  {
+   "what": "Murakami-predicted fatigue limit at 50%, 90%, 10% failure probability from largest pore area (MPa)",
+   "value": "149, 161, 143",
+   "quote": "the fatigue limits corresponding to 50%, 90%, and 10% failure probabilities are estimated to be equal to 149, 161, and 143 MPa, respectively",
+   "section": 6,
+   "page": 8
+  },
+  {
+   "what": "Average fracture toughness K_Q of heavy-section DCI (MPa sqrt(m)); 14% lower than the literature value",
+   "value": "17.3",
+   "quote": "The average fracture toughness KQ is 17.3 MPa m",
+   "section": 6,
+   "page": 15
+  },
+  {
+   "what": "Pouring conditions: crucible preheat (C) and pouring temperature range (C)",
+   "value": "1200, 1350–1370",
+   "quote": "The crucible is preheated at 1200 ◦ C in the electric furnace, and then it is removed from the furnace and filled with the cast iron at 1350–1370 ◦ C.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Solidification time (h) and eutectic transformation time (h)",
+   "value": "12, 10",
+   "quote": "It can be noted that the solidification time is about 12 h and that the eutectic phase transformation takes approximately 10 h.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Graphite: about one third chunky; mean nodule diameter (micron)",
+   "value": "300",
+   "quote": "about 1/3 of the graphite has degenerated into chunky graphite and that the remaining fraction of spheroidal graphite has overgrown to very large nodules with a mean diameter of about 300 micron.",
+   "section": 4,
+   "page": 6
+  },
+  {
+   "what": "Fatigue limit drop due to chunky graphite in another study with 33% chunky graphite (%), and Mourujarvi's 30-40% drop for >20% chunky graphite (EN-GJS-800)",
+   "value": "33, 14",
+   "quote": "showed that the presence of 33% of chunky graphite is responsible for a fatigue limit reduction of 14%.",
+   "section": 4,
+   "secondary_of": "Foglio et al.",
+   "page": 7
+  },
+  {
+   "what": "Fatigue limit drop for 20% and more chunky graphite in normalized EN-GJS-800 (%), reported from Mourujarvi et al.",
+   "value": "20, 30-40",
+   "quote": "the increase of chunky content up to 20% and more induces a significant decrease in fatigue lifetime, with a drop of fatigue limit on the order of 30%–40%.",
+   "section": 4,
+   "secondary_of": "Mourujärvi et al.",
+   "page": 2
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "key": "montazersadgh2007",
+ "source_file": "sources/txt/montazersadgh2007report.txt",
+ "paper_type": "report",
+ "tier": "primary",
+ "scope": {
+  "claim": "FIERF Report II (Montazersadgh & Fatemi 2007): dynamic load analysis (analytical + ADAMS), ABAQUS FEA and strain-gage validation of a forged steel (AISI 1045) and a ductile cast iron crankshaft from similar single-cylinder four-stroke air-cooled gasoline engines (crank radius 37 mm, bore 89 mm, 35 bar peak gas pressure), then geometry/material/process optimization of the forged crankshaft with a literature-based cost discussion. Text findings only; image tables are in the separate _tables file.",
+  "quote": "The main objective of this study was to investigate weight and cost reduction opportunities for a forged steel crankshaft.",
+  "page": 3
+ },
+ "limitations": [
+  {
+   "claim": "Single-cylinder small-engine crankshafts (about 3.7 kg crank, 12 hp class), not multi-cylinder automotive crankshafts; the geometry optimization (18%/26% weight) is specific to this part and relies on flywheel mass being increased to keep inertia.",
+   "quote": "In this study a dynamic simulation was conducted on two crankshafts, cast iron and forged steel, from similar single cylinder four stroke engines.",
+   "page": 3
+  },
+  {
+   "claim": "Cost conclusions are not computed in this report: the cost discussion reuses Nallicheri et al. (1991) technical cost modelling (a 32.6 lb crankshaft) and 2007 steel prices; the 18% weight and cost reduction is qualitative for the cost part, and Stage II needs further analysis.",
+   "quote": "These tables show manufacturing assumptions used as the basis of cost estimation for a 32.6 lb crankshaft using hot rolled steel bar and microalloyed steel.",
+   "page": 162
+  },
+  {
+   "claim": "Internal inconsistency: Section 5.3.1.2 says fillet rolling raises fatigue strength by 40-80% (and Pichard: 87-125%), but Conclusion 10 states 165%; the 165% is not derived in the text shown. Also the residual-stress magnitude was not determined for this crankshaft (lack of experimental information), so the weight reduction of 18% depends on an assumed fillet-rolling benefit.",
+   "quote": "Due to lack of experimental information, the magnitude of the residual stress that could be induced in the studied crankshaft geometry is not identified.",
+   "page": 156
+  },
+  {
+   "claim": "Technical error: AISI 1045 is described as a 'high-strength low-alloy steel' although it is a plain medium-carbon steel; flywheel/dynamic balance assumptions and ADI ductile-iron data are from other authors. Strain gages were not placed in the fillet, so the FEA validation (within 7%) is only at the crankpin mid-section.",
+   "quote": "The reason for attaching strain gages at these locations is that the size of strain gages was not small enough to place them in the fillet areas.",
+   "page": 110
+  }
+ ],
+ "findings": [
+  {
+   "claim": "General rule stated by the report: tooling investment is higher for forging than casting, so forging is used where higher steel properties are needed; neither process has a universal economic advantage.",
+   "quote": "As a general rule, the tooling investment is higher for forging than for casting.",
+   "section": 8,
+   "page": 38
+  },
+  {
+   "claim": "Forgings are claimed to be more reliable than castings and produced without the extra process-control/inspection cost castings need; but castings may be economical depending on function and volume.",
+   "quote": "forged products are more reliable. And they are manufactured without the added costs for tighter process controls and inspection that are required for casting.",
+   "section": 8,
+   "page": 39
+  },
+  {
+   "claim": "Castings have neither grain flow nor directional strength and cannot prevent certain metallurgical defects; forge stock pre-working gives grain flow along maximum-strength directions and refines dendritic structure and segregation.",
+   "quote": "A casting has neither grain flow nor directional strength and the process cannot prevent formation of certain metallurgical defects.",
+   "section": 4,
+   "page": 39
+  },
+  {
+   "claim": "Crankshafts are hot forged because the geometry is too complex for warm or cold forging; hot-forging workpiece heating is 900-1100 C, followed by pre-form, finish, trim, coin, shot clean, machining, heat treatment and shot blasting steps.",
+   "quote": "The shaped material is heated in the furnace to the temperature of 900ºC to 1100ºC.",
+   "section": 2,
+   "page": 137
+  },
+  {
+   "claim": "Literature (Nallicheri et al. 1991, technical cost model): cast iron was the cheapest route when properties suffice; above 200,000 parts/year microalloyed forging was the most cost-effective high-performance crankshaft because of better die and machining tool life; ADI was cost effective below 180,000 parts/year.",
+   "quote": "At production volume above 200,000 parts/year, microalloyed steel forgings offered the most cost effective high performance crankshaft.",
+   "section": 8,
+   "secondary_of": "Nallicheri et al. 1991 (as cited)",
+   "page": 57
+  },
+  {
+   "claim": "Cost structure in that model: raw material about 30% and machining 47% of final cost for forged steel; microalloyed forging raw material 38% and machining 43%, with heat treatment (3.5% of forged steel cost) eliminated.",
+   "quote": "raw material was about 30% of the final cost, whereas, machining cost was 47% for the forged steel crankshaft.",
+   "section": 8,
+   "secondary_of": "Nallicheri et al. 1991 (as cited)",
+   "page": 57
+  },
+  {
+   "claim": "Microalloy steels eliminate additional heat treatment and cut forging cost 5-10%; microalloy grade cost $0.028/lb more than hot-rolled bar (March 2007) but heat-treatment savings of at least $0.15/lb offset it; 5-10% better machinability than Q&T steel.",
+   "quote": "Although microalloy grade steel, as of March 2007, is $0.028/lb more expensive than hot-rolled steel bar, the heat treatment cost savings, which are at least $0.15/lb, are large enough to offset this",
+   "section": 8,
+   "secondary_of": "Wicklund 2007 (as cited)",
+   "page": 163
+  },
+  {
+   "claim": "Critical location in both crankshafts is on the crankpin fillet (location 2); max von Mises stress 186 MPa (forged steel) and 195 MPa (cast iron) at 2000 rpm; critical engine speed is the lowest operating speed because bending load falls as inertia force rises.",
+   "quote": "the maximum von Mises stress value at location 2 for the forged steel crankshaft is 186 MPa and 195 MPa for the cast iron crankshaft at the engine speed of 2000 rpm.",
+   "section": 1,
+   "page": 107
+  },
+  {
+   "claim": "Torsion has no effect on von Mises stress range at the critical location because bending peak (crank angle 355 deg) and torsion peak do not coincide; crankshaft analysis can be simplified to bending only. At location 7 torsion raises the stress range by 16% (forged) and 18% (cast iron) at 2000 rpm.",
+   "quote": "Considering torsional load in the overall dynamic loading conditions has no effect on von Mises stress at the critically stressed location.",
+   "section": 1,
+   "page": 195
+  },
+  {
+   "claim": "FEA vs strain-gage experiment on the forged crankshaft agreed within 7%; static analysis would overestimate stresses relative to dynamic analysis.",
+   "quote": "Experimental stress and FEA results showed close agreement, within 7% difference.",
+   "section": 6,
+   "page": 195
+  },
+  {
+   "claim": "Optimization result: geometry changes (crank webs, larger crankpin oil hole 18.3 to 25.4 mm) give 18% weight reduction without changing connecting rod or block; main-bearing changes (Stage II) give 26%, needing thrust bearings and further analysis. The stress range increase of about 7% is covered by fillet-rolling residual stress; moment of inertia drops about 21%.",
+   "quote": "Geometry optimization resulted in 18% weight reduction of the forged steel crankshaft, which was achieved by changing the dimensions and geometry of the crank webs while maintaining dynamic balance",
+   "section": 7,
+   "page": 196
+  },
+  {
+   "claim": "Literature on fillet rolling and nitriding quoted by the report: fillet rolling raises fatigue limit 40% (500 kgf) to over 80% (900 kgf) (Park et al. 2001), deep rolling +83% bending fatigue strength in ductile iron (Kamimura 1985), microalloyed 35MV7 +87% and +125% with 9 and 12 kN rolling forces and +135% with short nitriding (Pichard et al. 1993). The report omits nitriding as too time-consuming.",
+   "quote": "Therefore, adding compressive residual stress on the fillet area of the current crankshaft increases its fatigue strength by 40% to 80% based on the material properties, crankshaft geometry, and",
+   "section": 6,
+   "page": 156
+  },
+  {
+   "claim": "Microalloyed steel 35MV7 behaves like quenched and tempered AISI 4142 in tensile and rotating-bending fatigue, needs no post-forging heat treatment, and has about 40% better machinability in turning and 160% in drilling; 13% final cost reduction relative to AISI 4142 (Pichard et al. 1993).",
+   "quote": "35MV7 control-cooled microalloyed steel shows similar tensile and rotating bending fatigue behavior as AISI 4142 quenched and tempered steel.",
+   "section": 3,
+   "secondary_of": "Pichard et al. 1993 (as cited)",
+   "page": 157
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Weight reduction of the forged crankshaft, Stage I (no change to block or connecting rod), %",
+   "value": "18%",
+   "quote": "resulting in 18% weight reduction, increased fatigue strength and reduced cost of the crankshaft, without changing connecting rod and/or engine block.",
+   "section": 7,
+   "page": 4
+  },
+  {
+   "what": "Weight reduction, Stage II (changes to main bearings/block), %",
+   "value": "26%",
+   "quote": "A 26% weight reduction is also possible considering changes in the main bearings and the engine block.",
+   "section": 7,
+   "page": 4
+  },
+  {
+   "what": "Original crankshaft at critical location: mean stress MPa, stress range MPa, weight kg",
+   "value": "73 MPa; 188 MPa; 3.72 kg",
+   "quote": "(73 MPa for mean stress, 188 MPa for stress range, and 3.72 kg for weight)",
+   "section": 7,
+   "page": 147
+  },
+  {
+   "what": "Max von Mises stress at critical fillet location 2 at 2000 rpm: forged steel and cast iron, MPa",
+   "value": "186 MPa; 195 MPa",
+   "quote": "the maximum von Mises stress value at location 2 for the forged steel crankshaft is 186 MPa and 195 MPa for the cast iron crankshaft at the engine speed of 2000 rpm.",
+   "section": 1,
+   "page": 107
+  },
+  {
+   "what": "Forged AISI 1045 crankshaft: yield strength MPa and fatigue strength at 10^6 cycles MPa",
+   "value": "625 MPa; 359 MPa",
+   "secondary_of": "Williams and Fatemi 2007",
+   "quote": "resulting in a yield strength of 625 MPa and fatigue strength of 359 MPa at 106 cycles (Williams and Fatemi, 2007)",
+   "section": 5,
+   "page": 137
+  },
+  {
+   "what": "Modulus of elasticity, forged steel and cast iron, GPa",
+   "value": "221; 178",
+   "secondary_of": "Williams et al. 2007",
+   "quote": "Modulus of Elasticity GPa 221 178 ksi 32,053 25,817",
+   "section": 5,
+   "page": 113
+  },
+  {
+   "what": "Mass density, forged steel and cast iron, kg/m3",
+   "value": "7833; 7197",
+   "secondary_of": "Williams et al. 2007",
+   "quote": "Poisson’s Ratio - 0.30 0.30 Mass Density kg/m3 7833 7197",
+   "section": 5,
+   "page": 113
+  },
+  {
+   "what": "Engine configuration: crank radius mm, piston diameter mm",
+   "value": "37 mm; 89 mm",
+   "quote": "Crankshaft radius 37 mm Piston diameter 89 mm",
+   "section": 1,
+   "page": 86
+  },
+  {
+   "what": "Engine maximum gas pressure, bar",
+   "value": "35 Bar",
+   "quote": "Distance of C.G. of connecting rod from crank end center 28.6 mm Maximum gas pressure 35 Bar",
+   "section": 1,
+   "page": 86
+  },
+  {
+   "what": "Heating temperature range before hot forging, C",
+   "value": "900ºC to 1100ºC",
+   "quote": "The shaped material is heated in the furnace to the temperature of 900ºC to 1100ºC.",
+   "section": 2,
+   "page": 137
+  },
+  {
+   "what": "Torsion effect on stress range at location 7, 2000 rpm: forged steel and cast iron, %",
+   "value": "16%; 18%",
+   "quote": "about 16% increase in the stress range at this location for the forged steel crankshaft, and 18% increase for the cast iron crankshaft.",
+   "section": 1,
+   "page": 110
+  },
+  {
+   "what": "FEA vs experiment difference (max), %",
+   "value": "7%",
+   "quote": "Experimental stress and FEA results showed close agreement, within 7% difference.",
+   "section": 6,
+   "page": 195
+  },
+  {
+   "what": "Crankpin oil hole enlargement 18.3 to 25.4 mm: stress range increase %, MoI reduction %",
+   "value": "18.3 mm; 25.4 mm; 7%",
+   "quote": "Increasing the hole diameter from 18.3 mm (0.72 inch) to 25.4 mm (1 inch) and reducing the crank web thickness in order to maintain dynamic balance of the crankshaft, will cause the stress range at",
+   "section": 7,
+   "page": 158
+  },
+  {
+   "what": "Operating critical stress range of the existing crankshaft at location 2, MPa (Stage II limit)",
+   "value": "210 MPa",
+   "quote": "defined as and equal to 210 MPa at location 2",
+   "section": 6,
+   "page": 160
+  },
+  {
+   "what": "Fatigue limit of crankshaft sections, bare vs fillet rolled 500 kgf vs 900 kgf (kN)",
+   "value": "10 kN; 14 kN; 18 kN",
+   "secondary_of": "Park et al. 2001",
+   "quote": "the standard bare sample has a fatigue limit of 10 kN. Fillet rolled specimens with 500 kgf load exhibit 14 kN fatigue limit, whereas with 900 kgf load more than 18 kN fatigue limit is obtained.",
+   "section": 6,
+   "page": 53
+  },
+  {
+   "what": "Optimum fillet-rolling force for crankshaft sections, kgf",
+   "value": "700~900 kgf",
+   "secondary_of": "Park et al. 2001",
+   "quote": "which was experimentally found to be 700~900 kgf rolling force for crankshaft section specimens in Park et al. study.",
+   "section": 6,
+   "page": 54
+  },
+  {
+   "what": "Recommended minimum nitriding depth, micrometre",
+   "value": "400 µm",
+   "secondary_of": "Park et al. 2001",
+   "quote": "the optimum level of nitriding depth was suggested to be at least 400 µm.",
+   "section": 6,
+   "page": 55
+  },
+  {
+   "what": "Fatigue limit increase by deep rolling of ductile iron crankshaft (bending)",
+   "value": "83%",
+   "secondary_of": "Kamimura 1985",
+   "quote": "optimum deep rolling method could increase the bending fatigue strength by 83% over conventional ductile iron crankshafts not fillet rolled.",
+   "section": 6,
+   "page": 53
+  },
+  {
+   "what": "Microalloyed 35MV7 fatigue strength gain with fillet rolling forces of 9 kN and 12 kN (base fatigue bending moment 1990 N.m)",
+   "value": "87%; 125%",
+   "secondary_of": "Pichard et al. 1993",
+   "quote": "the fatigue strength increases by 87% and 125% by fillet",
+   "section": 6,
+   "page": 156
+  },
+  {
+   "what": "Microalloyed 35MV7 fatigue limit gain with short nitriding",
+   "value": "135%",
+   "secondary_of": "Pichard et al. 1993",
+   "quote": "For short nitriding treatments, the fatigue limit of microalloyed 35MV7 steel increased by about 135%.",
+   "section": 6,
+   "page": 157
+  },
+  {
+   "what": "Production volume above which microalloyed forging is most cost effective (parts/year)",
+   "value": "200,000",
+   "secondary_of": "Nallicheri et al. 1991 (as cited)",
+   "quote": "At production volume above 200,000 parts/year, microalloyed steel forgings offered the most cost effective high performance crankshaft.",
+   "section": 8,
+   "page": 57
+  },
+  {
+   "what": "Production volume below which ADI crankshafts are cost effective (parts/year)",
+   "value": "180,000",
+   "secondary_of": "Nallicheri et al. 1991 (as cited)",
+   "quote": "ADI crankshafts were cost effective at low production runs (below 180,000 parts/year).",
+   "section": 8,
+   "page": 57
+  },
+  {
+   "what": "Cost shares in cost model: forged steel raw material 30%, machining 47%; microalloy raw material 38%, machining 43%",
+   "value": "30%; 47%; 38%; 43%",
+   "secondary_of": "Nallicheri et al. 1991 (as cited)",
+   "quote": "raw material was about 30% of the final cost, whereas, machining cost was 47% for the forged steel crankshaft. The raw material cost of the microalloyed steel forging crankshaft was 38%, which is",
+   "section": 8,
+   "page": 57
+  },
+  {
+   "what": "Heat treatment share of forged steel final cost eliminated by microalloyed steel",
+   "value": "3.5%",
+   "secondary_of": "Nallicheri et al. 1991 (as cited)",
+   "quote": "the heat treatment process was eliminated for the microalloyed steel crankshaft, which was 3.5% of the final cost of the forged steel",
+   "section": 8,
+   "page": 57
+  },
+  {
+   "what": "Finished cost reduction of micro-alloy grades vs Q&T SAE 4140 and vs Q&T SAE 1050",
+   "value": "11% to 19%; 7% to 11%",
+   "secondary_of": "Hoffmann and Turonek 1992",
+   "quote": "The micro-alloy grade could reduce the finished cost by 11% to 19% compared to a quenched and tempered alloy steel (SAE 4140), and by 7% to 11% compared to a quenched and tempered carbon steel (SAE",
+   "section": 8,
+   "page": 58
+  },
+  {
+   "what": "Final crankshaft cost reduction by replacing AISI 4142 with 35MV7 microalloyed steel",
+   "value": "13%",
+   "secondary_of": "Pichard et al. 1993",
+   "quote": "Cost reduction of 13% is obtained for the final crankshaft by replacing the traditional AISI 4142 steel with 35MV7 control-cooled microalloyed steel.",
+   "section": 8,
+   "page": 157
+  },
+  {
+   "what": "Breakdown of that 13%: savings on unfinished piece, mechanical operations, ion nitriding",
+   "value": "10%; 15%; 15%",
+   "secondary_of": "Pichard et al. 1993",
+   "quote": "10% savings on the unfinished piece, 15% saving on mechanical operations and 15% saving on ion nitriding treatment",
+   "section": 8,
+   "page": 158
+  },
+  {
+   "what": "Microalloy steel heat-treatment cost saving ($/lb) vs extra steel price ($/lb), 2007",
+   "value": "$0.028/lb; $0.15/lb",
+   "secondary_of": "Wicklund 2007",
+   "quote": "is $0.028/lb more expensive than hot-rolled steel bar, the heat treatment cost savings, which are at least $0.15/lb",
+   "section": 8,
+   "page": 163
+  },
+  {
+   "what": "Forging cost reduction from microalloyed steel eliminating heat treatment (share of final cost)",
+   "value": "5% to 10%",
+   "secondary_of": "steel.org 2007 (web, as cited)",
+   "quote": "the microalloyed steel can effectively eliminate the need for additional heat-treating, reducing the cost of forgings by 5% to 10% to the final cost",
+   "section": 8,
+   "page": 35
+  },
+  {
+   "what": "Microalloy 35MV7 vs AISI 1045: tensile strength higher by 12%, fatigue strength at 10^6 cycles higher by 21%",
+   "value": "12%; 21%",
+   "secondary_of": "Pichard et al. 1993",
+   "quote": "similar yield strengths, 12% higher tensile strength, and higher fatigue strength (by 21%)",
+   "section": 5,
+   "page": 158
+  },
+  {
+   "what": "Machinability gain of microalloyed steel: turning and drilling",
+   "value": "40%; 160%",
+   "secondary_of": "Pichard et al. 1993",
+   "quote": "the machinability of the microalloyed steel can be improved by about 40% in turning and about 160% in drilling",
+   "section": 8,
+   "page": 157
+  },
+  {
+   "what": "Crankshaft size range in literature: single cylinder 12 hp to 14-cylinder diesel (kg and tons)",
+   "value": "3.2 kg; 300 tons",
+   "quote": "The size of the crankshaft could range from 3.2 kg for a single cylinder engine with the output power of 12 hp, to 300 tons",
+   "section": 1,
+   "page": 40
+  }
+ ]
+}

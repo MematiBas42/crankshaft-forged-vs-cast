@@ -1,0 +1,131 @@
+{
+ "key": "kandrotaite2018",
+ "source_file": "sources/txt/C_kandrotaite2018.txt",
+ "paper_type": "modelling",
+ "tier": "primary",
+ "scope": {
+  "claim": "Modelling (COMSOL 5.2 FEM, 3D electromagnetic-thermal) of four-segment induction heating (1000 Hz, 6 m inductor) of 38MnVS6 microalloyed steel billets (88 and 78 mm dia., 407 mm long) before forging of automotive crankshafts, data supplied by crankshaft producer CIE LT Forge; drop-out interval 24-28 s.",
+  "quote": "This article deals with modelling of induction heating of steel billet prior to forging for automotive applications using COMSOL Multiphysics.",
+  "page": 1
+ },
+ "limitations": [
+  {
+   "claim": "Simulation only: no billet temperature measurements are reported to validate the model; the moving bar is simplified to a single continuous bar.",
+   "quote": "To simplify a calculation and to reduce solving time, there was considered a moving bar instead of number of separate involving work pieces.",
+   "page": 2
+  },
+  {
+   "claim": "Relative permeability set to 1 for the whole run, i.e. the ferromagnetic stage below the Curie point (770 C) is neglected, which affects early heating rate and skin depth.",
+   "quote": "permeability of steel was chosen μ = 1 since steel becomes nonmagnetic above Curie temperature (770 ℃)",
+   "page": 2
+  },
+  {
+   "claim": "TECHNICAL INCONSISTENCY: Table 5 gives centre temperatures at end of heating of 1104-1225 C for the 88 mm billet, below the 1250-1290 C forming temperature the paper itself calls desired (and below the 1260 C model target); only the 78 mm billet (1176-1283 C) reaches it. Conclusions nevertheless call heating 'sufficient' because only >1100 C (VC dissolution) and >200 C above Ac3 are checked. Steel is also written 38MnSV6 in one place and 38MnVS6 elsewhere.",
+   "quote": "The desired forming temperature of steel work piece in the end of inductor should be in the range of 1250 – 1290 ℃.",
+   "page": 2
+  },
+  {
+   "claim": "Microstructural evidence is a single bainite-sheaf micrograph from the customer's lab (Fig. 3); no grain size, ferrite-pearlite fraction or property data are given.",
+   "quote": "The examination of microstructure of crankshaft was performed in Customer laboratory and the results were submitted to crankshafts producer [19].",
+   "page": 3
+  }
+ ],
+ "findings": [
+  {
+   "claim": "Crankshaft forging steels are medium-carbon V-microalloyed, high-S (MCMA) grades; V precipitates as fine VC in ferrite on cooling after hot forging, giving strength without Q&T; billets are induction heated to about 1300 C.",
+   "quote": "Automotive crankshafts of MCMA steels could be produced by forging after induction heating till approximately 1300 °C.",
+   "section": 2,
+   "page": 1
+  },
+  {
+   "claim": "Customer specification does not permit martensitic or bainitic microstructures in forged crankshafts (ferrite-pearlite required); authors give hard spots, machining difficulty and lower toughness as the reason.",
+   "quote": "according requirements of automobile producer, martensitic or bainitic microstructures are not permissible",
+   "section": 4,
+   "page": 1
+  },
+  {
+   "claim": "Low heating temperature leaves undissolved V carbides and promotes bainite; high heating (1250-1300 C) gives ferrite-pearlite. Authors cite this from Hui et al.",
+   "quote": "vanadium in solid solution promotes the formation of bainite following low heating temperatures (950 – 1150 °C), whereas for high heating temperatures (1250 – 1300 °C) ferrite (ferritepearlite)",
+   "section": 4,
+   "secondary_of": "Hui 2016",
+   "page": 3
+  },
+  {
+   "claim": "Simulated heating time to reach Ac3 (810 C): 250 s for 88 mm and 225 s for 78 mm billets.",
+   "quote": "Simulation of induction heating showed that the work pieces of diameter of 88 mm and 78 mm were heated 250 s and 225 s, respectively, in order to reach Ac3 temperature.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "claim": "Surface-to-centre temperature gradient at the shortest drop-out interval (24 s) is 78 C for 88 mm and 28 C for 78 mm billets, below the recommended 100 C.",
+   "quote": "Calculated results for work piece of 88 mm diameter show that temperature gradient between work piece surface and centre at the shortest drop out interval is 78 ℃;",
+   "section": 2,
+   "page": 4
+  },
+  {
+   "claim": "Authors conclude centre temperature exceeds 1100 C (full VC dissolution, no bainite sheaves) and drop-out interval can be cut to 24 s to save cost.",
+   "quote": "Calculated results showed that the temperature of the centre part of billet has reached more than 1100 °C thus ensuring the full dissolution of vanadium carbides and allowing to prevent the formation",
+   "section": 2,
+   "page": 5
+  }
+ ],
+ "numbers": [
+  {
+   "what": "Typical induction heating temperature for crankshaft billets, deg C",
+   "value": "1300",
+   "quote": "Automotive crankshafts of MCMA steels could be produced by forging after induction heating till approximately 1300 °C.",
+   "section": 2,
+   "page": 1
+  },
+  {
+   "what": "Desired forming temperature at inductor exit, deg C",
+   "value": "1250 – 1290",
+   "quote": "The desired forming temperature of steel work piece in the end of inductor should be in the range of 1250 – 1290 ℃.",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Billet drop-out (cycle) interval of the heating line, s",
+   "value": "24 – 28",
+   "quote": "approximately every 24 – 28 seconds the properly heated work piece drops out.",
+   "section": 8,
+   "page": 2
+  },
+  {
+   "what": "Total inductor length, m",
+   "value": "6",
+   "quote": "The total length of the inductor was 6 meters.",
+   "section": 2,
+   "page": 2
+  },
+  {
+   "what": "Ac3 of 38MnVS6 (full austenite), deg C",
+   "value": "810",
+   "quote": "Transformation temperature Ac3 of micro alloyed steel 38MnSV6, above which the microstructure of heated steel fully turns to austenite, is determined to be 810 ℃ [20].",
+   "section": 3,
+   "page": 3
+  },
+  {
+   "what": "VC dissolution range in austenite (literature value cited by authors), deg C",
+   "value": "950 – 1050",
+   "quote": "It is determined that VC particles dissolves into austenite in the range of 950 – 1050 °C temperature",
+   "section": 4,
+   "secondary_of": "Glisic 2010; Kaynar 2013 and others",
+   "page": 3
+  },
+  {
+   "what": "Heating time to reach Ac3, 88 mm and 78 mm billets, s",
+   "value": "250 s and 225 s",
+   "quote": "were heated 250 s and 225 s, respectively, in order to reach Ac3 temperature.",
+   "section": 2,
+   "page": 3
+  },
+  {
+   "what": "Surface-centre gradient at 24 s drop-out: 88 mm and 78 mm billets, deg C",
+   "value": "78; 28",
+   "quote": "is 78 ℃; and for work piece of 78 mm is 28 ℃, respectively.",
+   "section": 2,
+   "page": 4
+  }
+ ]
+}
