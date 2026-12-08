@@ -572,7 +572,7 @@ window.Kit = {
             if (!w) return;
             if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(' ')); return; }
             const m = document.createElement('span'); m.className = 'wm';
-            m.style.cssText = 'display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .12em;margin:0 -.04em -.12em';
+            m.style.cssText = 'display:inline-block;overflow:hidden;vertical-align:top;padding:0 .16em .12em .06em;margin:0 -.16em -.12em -.06em';
             const i = document.createElement('span'); i.className = 'wi'; i.style.display = 'inline-block'; i.textContent = w;
             m.appendChild(i); frag.appendChild(m); words.push(i);
           });
