@@ -635,7 +635,7 @@ window.Kit = {
     return tl;
   },
   /* Turkish number format: decimal comma, thin-space thousands */
-  tr(v, dec = 0) { const s = Math.abs(v).toFixed(dec); let [i, d] = s.split('.'); i = i.replace(/\B(?=(\d{3})+(?!\d))/g, '\u202F'); return (v < 0 ? '−' : '') + i + (d ? ',' + d : ''); },
+  tr(v, dec = 0) { const s = Math.abs(v).toFixed(dec); let [i, d] = s.split('.'); i = i.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00A0'); return (v < 0 ? '−' : '') + i + (d ? ',' + d : ''); },
   lerp: (a, b, t) => a + (b - a) * t,
   clamp: (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)),
   smooth(e0, e1, x) { const t = Math.min(1, Math.max(0, (x - e0) / (e1 - e0))); return t * t * (3 - 2 * t); },
@@ -1813,24 +1813,24 @@ Deck.scene({
     tl.call(k.sfx('thud', { gain: 0.7 }), null, 0.62);
     tl.to(card, { rotation: 0, duration: 0.55, ease: 'back.out(3)' }, 0.62);
     tl.fromTo(card, { scaleY: 1, scaleX: 1 }, { scaleY: 0.94, scaleX: 1.03, duration: 0.08, ease: 'power2.out', yoyo: true, repeat: 1 }, 0.62);
-    tl.to(card.children, { opacity: 0, duration: 0.3, ease: 'power2.in' }, 1.45);
-    tl.to(card, { scale: 5.7, borderRadius: 4, backgroundColor: '#F2EDE3', boxShadow: '0px 0px 0px rgba(29,27,34,0)', duration: 0.95, ease: 'power3.inOut' }, 1.45);
-    tl.call(k.sfx('flap', { gain: 0.6 }), null, 1.5);
-    tl.set(sheet, { opacity: 1 }, 2.42);
-    tl.to(card, { opacity: 0, duration: 0.35, ease: 'power1.out' }, 2.42);
-    tl.set(card, { display: 'none' }, 2.8);
-    tl.fromTo(kick, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.8, ease: 'expo.out' }, 2.45);
-    Kit.rise(tl, h0.words, 2.55, { stagger: 0.09 });
-    tl.call(k.sfx('scribble', { gain: 0.55 }), null, 2.8);
+    tl.to(card.children, { opacity: 0, duration: 0.25, ease: 'power2.in' }, 1.2);
+    tl.to(card, { scale: 5.7, borderRadius: 4, backgroundColor: '#F2EDE3', boxShadow: '0px 0px 0px rgba(29,27,34,0)', duration: 0.75, ease: 'power3.inOut' }, 1.2);
+    tl.call(k.sfx('flap', { gain: 0.6 }), null, 1.25);
+    tl.set(sheet, { opacity: 1 }, 1.95);
+    tl.to(card, { opacity: 0, duration: 0.35, ease: 'power1.out' }, 1.95);
+    tl.set(card, { display: 'none' }, 2.3);
+    tl.fromTo(kick, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.8, ease: 'expo.out' }, 2.0);
+    Kit.rise(tl, h0.words, 2.1, { stagger: 0.09 });
+    tl.call(k.sfx('scribble', { gain: 0.55 }), null, 2.3);
     [St, Fe].forEach((B, i) => {
       const L = 4 * BS; B.frame.style.strokeDasharray = L; B.frame.style.strokeDashoffset = L;
-      tl.to(B.frame, { strokeDashoffset: 0, duration: 1.0, ease: 'power2.inOut' }, 2.8 + i * 0.18);
-      tl.set(B.frame, { strokeDasharray: 'none' }, 3.9 + i * 0.18);
-      tl.fromTo(B.bg, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'power1.out' }, 3.2 + i * 0.18);
+      tl.to(B.frame, { strokeDashoffset: 0, duration: 1.0, ease: 'power2.inOut' }, 2.3 + i * 0.18);
+      tl.set(B.frame, { strokeDasharray: 'none' }, 3.4 + i * 0.18);
+      tl.fromTo(B.bg, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'power1.out' }, 2.7 + i * 0.18);
     });
-    tl.fromTo([tagS, tagF], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.7, ease: 'expo.out', stagger: 0.15 }, 3.3);
-    tl.fromTo([nmS, nmF], { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.8, ease: 'expo.out', stagger: 0.15 }, 3.6);
-    tl.addLabel('b0', 4.9);
+    tl.fromTo([tagS, tagF], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.7, ease: 'expo.out', stagger: 0.15 }, 2.8);
+    tl.fromTo([nmS, nmF], { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.8, ease: 'expo.out', stagger: 0.15 }, 3.1);
+    tl.addLabel('b0', 4.4);
 
     // b1 — carbon is sprinkled in: 24 vs 246 dots, counters, ≈10×
     tl.call(k.source('Çevik, 2012'), null, 'b0');
@@ -2535,7 +2535,7 @@ Deck.scene({
     const brTag = k.el('div', 'tag', brW, 'SERTLİK · BRINELL İZİ'); Object.assign(brTag.style, { left: '170px', top: '256px', color: 'var(--ink)' });
 
     // ---------- Charpy machines (b4) — model coords: pivot (P.x, 400), base top y 800; each machine is scaled CS about its pivot
-    const PV = { F: { x: 500, y: 400, dir: 1 }, C: { x: 1420, y: 400, dir: -1 } }, LL = 330, CS = 1.15, PY = 388;
+    const PV = { F: { x: 500, y: 400, dir: 1 }, C: { x: 1420, y: 400, dir: -1 } }, LL = 330, CS = 1.0, PY = 388;
     const chW = layer('mv'); chW.style.opacity = 0; const csv = mkSvg(chW);
     csv.innerHTML = `<defs>
       <linearGradient id="m4arm" x1="0" x2="1"><stop offset="0" stop-color="#6B7482"/><stop offset=".45" stop-color="#E3E7ED"/><stop offset="1" stop-color="#5B6472"/></linearGradient>
@@ -2568,7 +2568,17 @@ Deck.scene({
       const sp = E('rect', { x: -9, y: -9, width: 18, height: 18, rx: 2, fill: col, stroke: '#1D1B22', 'stroke-width': 2 }, g);
       const sp2 = E('rect', { x: -9, y: -5, width: 18, height: 10, rx: 2, fill: col, stroke: '#1D1B22', 'stroke-width': 2, opacity: 0 }, g);
       // landed pieces seen lengthwise (55 mm bar = 99 px): forged = bent V, cast = two straight halves with a red fracture face
-      const rest = E('g', { opacity: 0 }, g);
+      // front-view panel (looking along the swing direction): the bar lengthwise on two anvils, striker edge above it
+      const pnl = E('g', { transform: `translate(${P.x - 170} 838)` }, csv);
+      E('rect', { x: 0, y: 0, width: 340, height: 120, rx: 16, fill: '#FBF8F1', stroke: '#1D1B22', 'stroke-width': 2.5 }, pnl);
+      const pt = E('text', { x: 18, y: 30, 'text-anchor': 'start', 'font-family': 'JetBrains Mono, monospace', 'font-size': 22, 'font-weight': 700, fill: '#4A443D' }, pnl); pt.textContent = 'ÖNDEN';
+      const bar = E('g', { transform: 'translate(170 74) scale(2.1)' }, pnl);
+      [-1, 1].forEach((sg) => E('rect', { x: sg * 62 - 9, y: 9, width: 18, height: 12, fill: 'url(#m4h2)', stroke: '#1D1B22', 'stroke-width': 1 }, bar));
+      const whole = E('g', {}, bar);
+      E('rect', { x: -50, y: -9, width: 100, height: 18, rx: 1.5, fill: col, stroke: lc, 'stroke-width': 1.1 }, whole);
+      E('path', { d: 'M-46 -5H46', stroke: '#fff', 'stroke-width': 1.2, opacity: 0.55 }, whole);
+      const wedge = E('path', { d: 'M-7 -22L7 -22L0 -10Z', fill: '#5B6472', stroke: '#1D1B22', 'stroke-width': 1.1, 'stroke-linejoin': 'round' }, bar);
+      const rest = E('g', { opacity: 0, transform: 'translate(0 -3)' }, bar);
       if (r === 'F') {
         const v = 'M-48 15L0 0L48 15';
         E('path', { d: v, stroke: lc, 'stroke-width': 21, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', fill: 'none' }, rest);
@@ -2591,14 +2601,14 @@ Deck.scene({
       E('circle', { cx: 0, cy: LL, r: 9, fill: '#2A2D35' }, pg);
       E('circle', { cx: P.x, cy: P.y, r: 13, fill: '#2A2D35', stroke: '#1D1B22', 'stroke-width': 2 }, g);
       E('circle', { cx: P.x - 4, cy: P.y - 4, r: 3.5, fill: '#fff', opacity: 0.6 }, g);
-      M[r] = { g, pg, ptr, sp, sp2, rest, gl };
+      M[r] = { g, pg, ptr, sp, sp2, rest, gl, whole, wedge, pt };
     });
     // readouts sit straight above each dial (the pendulums never swing within 50° of vertical-up)
     const rdF = k.el('div', 'rd fg', chW, `${Kit.tr(58.3, 1)} J`); Object.assign(rdF.style, { left: (PV.F.x - 160) + 'px', width: '320px', textAlign: 'center', top: '214px', opacity: 0 });
     const rdC = k.el('div', 'rd ct', chW, `${Kit.tr(4.9, 1)} J`); Object.assign(rdC.style, { left: (PV.C.x - 160) + 'px', width: '320px', textAlign: 'center', top: '214px', opacity: 0 });
     // what happened to each bar, written under its landing spot on the plate
     const okF = k.el('div', 'lbl', chW, 'eğildi'); Object.assign(okF.style, { left: (PV.F.x + 172 * CS - 100) + 'px', width: '200px', textAlign: 'center', top: '898px', opacity: 0, color: 'var(--fg-lo)' });
-    const okC = k.el('div', 'lbl', chW, 'kırıldı'); Object.assign(okC.style, { left: (PV.C.x - 175 * CS - 100) + 'px', width: '200px', textAlign: 'center', top: '898px', opacity: 0, color: 'var(--limit)' });
+    okF.style.display = 'none'; const okC = k.el('div', 'lbl', chW, 'kırıldı'); Object.assign(okC.style, { left: (PV.C.x - 175 * CS - 100) + 'px', width: '200px', textAlign: 'center', top: '898px', opacity: 0, color: 'var(--limit)' });
 
     // ---------- texts
     const kick = k.el('div', 'kick2', root, 'SORU 4 · NE KADAR SAĞLAM?'); kick.style.opacity = 0;
@@ -2741,22 +2751,23 @@ Deck.scene({
           let landed = false;
           if (!hitOn) m.sp.setAttribute('transform', `translate(${sx} ${sy})`);
           else if (after < 0) m.sp.setAttribute('transform', `translate(${sx + d * 57 * cprog} ${sy}) rotate(${d * 30 * cprog})`);
-          else { const q = Math.min(after, QL); landed = after >= QL; m.sp.setAttribute('transform', `translate(${sx + d * (57 + 72 * q)} ${sy + 380 * q * q}) rotate(${d * (30 + 300 * q)})`); }
-          m.sp.setAttribute('opacity', landed ? 0 : 1);
-          const u = landed ? cl((after - QL) / 0.3) : 0;
-          m.rest.setAttribute('opacity', landed ? 1 : 0);
-          m.rest.setAttribute('transform', `translate(${P.x + d * (144 + 72 * QL)} ${(774.5 - 10 * Math.sin(Math.PI * u) * (1 - u)).toFixed(2)})`);
+          else { const q = Math.min(after, QL); landed = after >= QL; m.sp.setAttribute('transform', `translate(${sx + d * (57 + 72 * q)} ${sy + 380 * q * q}) rotate(${d * (30 + (150 / QL) * q)})`); }
+          m.sp.setAttribute('opacity', 1);
         } else {
-          const Q1 = 0.529, Q2 = 0.336;
-          if (!hitOn) { m.sp.setAttribute('transform', `translate(${sx} ${sy})`); m.sp.setAttribute('opacity', 1); m.sp2.setAttribute('opacity', 0); m.sp.setAttribute('height', 18); m.sp.setAttribute('y', -9); m.rest.setAttribute('opacity', 0); }
+          const Q1 = 0.529, Q2 = 0.336, A1 = Math.round(520 * Q1 / 90) * 90 / Q1, A2 = Math.round(410 * Q2 / 90) * 90 / Q2;
+          if (!hitOn) { m.sp.setAttribute('transform', `translate(${sx} ${sy})`); m.sp.setAttribute('opacity', 1); m.sp2.setAttribute('opacity', 0); m.sp.setAttribute('height', 18); m.sp.setAttribute('y', -9); }
           else { const q = tc, q1 = Math.min(q, Q1), q2 = Math.min(q, Q2);
             m.sp.setAttribute('height', 10); m.sp.setAttribute('y', -5);
-            m.sp.setAttribute('transform', `translate(${sx + d * 242 * q1} ${sy - 4 - 160 * q1 + 520 * q1 * q1}) rotate(${d * 520 * q1})`);
-            m.sp2.setAttribute('transform', `translate(${sx + d * 187 * q2} ${sy + 6 - 40 * q2 + 640 * q2 * q2}) rotate(${-d * 410 * q2})`);
-            const done = q >= Q1; m.sp.setAttribute('opacity', done ? 0 : 1); m.sp2.setAttribute('opacity', done ? 0 : 1);
-            m.rest.setAttribute('opacity', done ? 1 : 0);
-            m.rest.setAttribute('transform', `translate(${P.x + d * 175} 791)`); }
+            m.sp.setAttribute('transform', `translate(${sx + d * 242 * q1} ${sy - 4 - 160 * q1 + 520 * q1 * q1}) rotate(${d * A1 * q1})`);
+            m.sp2.setAttribute('transform', `translate(${sx + d * 187 * q2} ${sy + 6 - 40 * q2 + 640 * q2 * q2}) rotate(${-d * A2 * q2})`);
+            m.sp.setAttribute('opacity', 1); m.sp2.setAttribute('opacity', 1); }
         }
+        // front-view panel: bar on anvils, striker edge closes in, then the result (latched from the hit time)
+        const ro = hitOn ? sm(0.04, 0.3, tc) : 0, wy = hitOn ? -8 * (1 - sm(0, 0.06, tc)) - 6 * ro : -8;
+        m.whole.setAttribute('opacity', (1 - ro).toFixed(3)); m.rest.setAttribute('opacity', ro.toFixed(3));
+        m.wedge.setAttribute('transform', `translate(0 ${wy.toFixed(2)})`);
+        m.pt.textContent = ro > 0.5 ? (r === 'F' ? 'EĞİLDİ' : 'KIRILDI') : 'ÖNDEN';
+        m.pt.setAttribute('fill', ro > 0.5 ? (r === 'F' ? '#8E3A0C' : '#D01F3C') : '#4A443D');
       });
     };
     const clk = { t: 0 };
@@ -2868,6 +2879,7 @@ Deck.scene({
     tl.call(k.sfx('crack', { gain: 0.8, rate: 1.4 }), null, REL + SIM.C.hit + 0.01);
     tl.fromTo(rdF, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.7, ease: 'back.out(1.6)' }, REL + 1.75);
     tl.fromTo(rdC, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.7, ease: 'back.out(1.6)' }, REL + 1.95);
+    okC.style.display = 'none';
     tl.fromTo([okC, okF], { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5, ease: 'expo.out', stagger: 0.3 }, REL + 1.2);
     tl.call(k.sfx('tick', { gain: 0.5 }), null, REL + 1.75); tl.call(k.sfx('tick', { gain: 0.5, rate: 1.2 }), null, REL + 1.95);
     {
@@ -3181,20 +3193,20 @@ Deck.scene({
     tl.to(W, { a: 360, duration: 1.25, ease: 'power2.inOut', onUpdate: drawArm }, 0.1);
     tl.call(k.sfx('whoosh', { gain: 0.8, rate: 0.7 }), null, 0.15);
     tl.set(paper, { visibility: 'visible' }, 1.36); tl.set(wipeL, { autoAlpha: 0 }, 1.36);
-    tl.to(A, { u: 1, duration: 1.2, ease: 'power3.inOut', onUpdate: drawArm }, 1.45);
-    tl.to(armM.nub, { opacity: 0, duration: 0.3 }, 1.5);
-    tl.set(armL, { autoAlpha: 0 }, 2.66);
-    tl.fromTo(armF.o, { opacity: 0 }, { opacity: 1, duration: 0.01 }, 2.66);
+    tl.to(A, { u: 1, duration: 1.2, ease: 'power3.inOut', onUpdate: drawArm }, 1.1);
+    tl.to(armM.nub, { opacity: 0, duration: 0.3 }, 1.15);
+    tl.set(armL, { autoAlpha: 0 }, 2.31);
+    tl.fromTo(armF.o, { opacity: 0 }, { opacity: 1, duration: 0.01 }, 2.31);
     armF.nub.setAttribute('opacity', 0); armC.nub.setAttribute('opacity', 0);
-    tl.fromTo(crW.F, { x: -1250 }, { x: 0, duration: 1.0, ease: 'expo.out' }, 1.7);     // starts fully off-stage (rig camera scale 1,24)
-    tl.fromTo(crW.C, { x: -1250 }, { x: 0, duration: 1.0, ease: 'expo.out' }, 1.85);
-    tl.fromTo(hwL, { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.9);
-    ['F', 'C'].forEach((r, j) => { tl.fromTo(fixG[r], { x: -300 }, { x: 0, duration: 0.9, ease: 'expo.out' }, 1.8 + j * 0.15);
-      tl.fromTo(act[r].g, { x: 400 }, { x: 0, duration: 0.9, ease: 'expo.out' }, 2.3 + j * 0.15); });
-    tl.fromTo(armC.o, { opacity: 0, y: hub.F[1] - hub.C[1] }, { opacity: 1, y: 0, duration: 0.7, ease: 'back.out(1.6)' }, 2.7);
-    tl.call(k.sfx('thud', { gain: 0.6 }), null, 2.75); tl.call(k.sfx('click', { gain: 0.6 }), null, 3.0);
-    tl.fromTo(kick, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.8, ease: 'expo.out' }, 1.5);
-    Kit.rise(tl, h0.words, 2.2, { stagger: 0.09 });
+    tl.fromTo(crW.F, { x: -1250 }, { x: 0, duration: 1.0, ease: 'expo.out' }, 1.35);     // starts fully off-stage (rig camera scale 1,24)
+    tl.fromTo(crW.C, { x: -1250 }, { x: 0, duration: 1.0, ease: 'expo.out' }, 1.5);
+    tl.fromTo(hwL, { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.55);
+    ['F', 'C'].forEach((r, j) => { tl.fromTo(fixG[r], { x: -300 }, { x: 0, duration: 0.9, ease: 'expo.out' }, 1.45 + j * 0.15);
+      tl.fromTo(act[r].g, { x: 400 }, { x: 0, duration: 0.9, ease: 'expo.out' }, 1.95 + j * 0.15); });
+    tl.fromTo(armC.o, { opacity: 0, y: hub.F[1] - hub.C[1] }, { opacity: 1, y: 0, duration: 0.7, ease: 'back.out(1.6)' }, 2.35);
+    tl.call(k.sfx('thud', { gain: 0.6 }), null, 2.4); tl.call(k.sfx('click', { gain: 0.6 }), null, 2.65);
+    tl.fromTo(kick, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.8, ease: 'expo.out' }, 1.2);
+    Kit.rise(tl, h0.words, 1.85, { stagger: 0.09 });
     gsap.set([grid, tick, yT, xT], { opacity: 0 }); gsap.set(ax, { opacity: 0 });
     tl.addLabel('b0', B0);
     tl.fromTo(clk, { t: 0 }, { t: B4, duration: B4, ease: 'none', onUpdate: () => render(clk.t) }, 0);
