@@ -138,8 +138,8 @@ window.__A = (p) => window.__ASSETS[p] || p;
   <div id="scenes"></div>
   <div id="grain"></div>
   <div id="vignette"></div>
-  <div id="steps"></div>
-  <div id="score"></div>
+  <div id="steps" class="off"></div>
+  <div id="score" class="off"></div>
   <div id="hud">
     <span id="hud-n">00 / 00</span>
     <span id="hud-bar"></span>
@@ -269,6 +269,7 @@ window.__A = (p) => window.__ASSETS[p] || p;
  */
 (() => {
   const W = 1920, H = 1080;
+  const SPEED = 1.15;   // global playback speed of beats and entrances (1 = authored speed)
   const defs = [];
   const qs = new URLSearchParams(location.search);
   const RENDER = qs.has('render');
@@ -430,7 +431,7 @@ window.__A = (p) => window.__ASSETS[p] || p;
     }
     cur.beat = 0;
     const p = prev;
-    cur.tw = cur.tl.tweenTo('b0', { ease: 'none', onComplete: () => { if (p && p === prev) { unmount(prev); prev = null; } } });
+    cur.tw = cur.tl.tweenTo('b0', { ease: 'none', timeScale: SPEED, onComplete: () => { if (p && p === prev) { unmount(prev); prev = null; } } });
     sync();
   }
 
@@ -440,7 +441,7 @@ window.__A = (p) => window.__ASSETS[p] || p;
     if (cur.tw && cur.tw.isActive()) { cur.tw.timeScale(3); return; } // impatient click: finish the beat 3x faster
     if (cur.beat < cur.labels.length - 1) {
       cur.beat++;
-      cur.tw = cur.tl.tweenTo(cur.labels[cur.beat], { ease: 'none' });
+      cur.tw = cur.tl.tweenTo(cur.labels[cur.beat], { ease: 'none' }); cur.tw.timeScale(SPEED);
       sync();
     } else enter(cur.i + 1);
   }
@@ -509,8 +510,8 @@ window.__A = (p) => window.__ASSETS[p] || p;
     defs.forEach((def, i) => {
       const nb = def._nb;
       for (let b = 0; b < nb; b++) {
-        segs.push({ i, b, start: t, play: def._dur[b], hold: (def.holds || [])[b] ?? 3 });
-        t += def._dur[b] + ((def.holds || [])[b] ?? 3);
+        segs.push({ i, b, start: t, play: def._dur[b] / SPEED, hold: (def.holds || [])[b] ?? 3 });
+        t += def._dur[b] / SPEED + ((def.holds || [])[b] ?? 3);
       }
     });
     return { segs, total: t };
@@ -547,7 +548,7 @@ window.__A = (p) => window.__ASSETS[p] || p;
         stage.dataset.hud = cur.def.hud || 'dark';
         Audio2.music(cur.def.music, T);
       }
-      const local = (seg.b ? cur.tl.labels[cur.labels[seg.b - 1]] : 0) + Math.min(T - seg.start, seg.play);
+      const local = (seg.b ? cur.tl.labels[cur.labels[seg.b - 1]] : 0) + Math.min((T - seg.start) * SPEED, seg.play * SPEED);
       cur.beat = seg.b;
       cur.tl.seek(local, false);
       if (seg.b > 0 && prev) { unmount(prev); prev = null; }
@@ -4743,7 +4744,7 @@ Deck.scene({
     const SLOT = { tough: { x: 150, y: 790 }, fat: { x: 420, y: 790 }, cost: { x: 1130, y: 790 }, energy: { x: 1400, y: 790 }, mass: { x: 835, y: 560 }, rel: { x: 835, y: 626 } };
     chips.forEach((c, i) => { gsap.set(c, { left: 0, top: 0, x: 120 + i * 120, y: 1000 }); });
     const h3 = Kit.headline(k, root, 'Darbe dövmeyi, *hacim* sferoyu seçer.', HL);
-    const DOOR = { F: { x: 120 + (700 - 362 * CS * 0.55) / 2, y: 410 }, C: { x: 1100 + (700 - 362 * CS * 0.55) / 2, y: 410 } };
+    const DOOR = { F: { x: 120 + (700 - 362 * CS * 0.8) / 2, y: 410 }, C: { x: 1100 + (700 - 362 * CS * 0.8) / 2, y: 410 } };
 
     above();
     // ---------- b4: merge
@@ -4879,8 +4880,8 @@ Deck.scene({
     tl.fromTo(doorL, { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.8, ease: 'back.out(1.4)' }, 17.8);
     tl.fromTo(doorR, { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.8, ease: 'back.out(1.4)' }, 17.95);
     // the two cranks return into their doors
-    tl.set(cF.wrap, { x: DOOR.F.x - 500, y: DOOR.F.y, scale: 0.55 }, 18.2);
-    tl.set(cC.wrap, { x: DOOR.C.x + 500, y: DOOR.C.y, scale: 0.55 }, 18.2);
+    tl.set(cF.wrap, { x: DOOR.F.x - 500, y: DOOR.F.y, scale: 0.8 }, 18.2);
+    tl.set(cC.wrap, { x: DOOR.C.x + 500, y: DOOR.C.y, scale: 0.8 }, 18.2);
     tl.to(cF.wrap, { x: DOOR.F.x, opacity: 1, duration: 0.8, ease: 'expo.out' }, 18.25);
     tl.to(cC.wrap, { x: DOOR.C.x, opacity: 1, duration: 0.8, ease: 'expo.out' }, 18.35);
     // chips lift off the score corner into one row …
